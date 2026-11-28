@@ -2144,6 +2144,20 @@
 <g:product_type>SSD-накопители</g:product_type>
 </item>
 <item>
+<g:id>IS8C294F123D</g:id>
+<title>Ssd SSD-накопитель SATA 256 GB Hiksemi (Hikvision), HS-SSD-WAVE(S) 256G, SATA 6Gb/s</title>
+<description>Ёмкость 256 ГБ · Интерфейс SATA III</description>
+<link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/724386940584-ssd-ssd-nakopitel-sata-256-gb-hiksemi-hi</link>
+<g:image_link>https://static.tildacdn.com/tila3638-6439-4064-a232-626366316561/ISEF495EA2F9_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>23000 KZT</g:price>
+<g:brand>HIKSEMI</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
+<g:product_type>SSD-накопители</g:product_type>
+</item>
+<item>
 <g:id>IS8CA92A4A5D</g:id>
 <title>SSD-накопитель AGI AI818, 1Tb PCIe Gen4, Read 4700Mb/s, Write 2800Mb/s</title>
 <description>SSD-накопитель AGI AGI1T0G43AI818-CB: Ёмкость 1000 ГБ. Цена с НДС, безналичный расчёт для организаций.</description>
@@ -2303,6 +2317,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>285000 KZT</g:price>
 <g:brand>Samsung</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
+<g:product_type>SSD-накопители</g:product_type>
+</item>
+<item>
+<g:id>IS9CAE5FFBEB</g:id>
+<title>Ssd SSD-накопитель SATA 240 GB Hiksemi (Hikvision), HS-SSD-WAVE(S) 240G, SATA 6Gb/s</title>
+<description>Ёмкость 240 ГБ · Интерфейс SATA III</description>
+<link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/280888336124-ssd-ssd-nakopitel-sata-240-gb-hiksemi-hi</link>
+<g:image_link>https://static.tildacdn.com/tila3638-6439-4064-a232-626366316561/ISEF495EA2F9_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>22000 KZT</g:price>
+<g:brand>HIKSEMI</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
@@ -2784,7 +2812,7 @@
 <item>
 <g:id>ISD6F7DCACEC</g:id>
 <title>Ssd SSD-накопитель SATA 1 TB Afox SD250-1000GN, SATA 6Gb/s</title>
-<description>Ёмкость 1 ТБ · Интерфейс SATA III</description>
+<description>Ёмкость 1 ТБ · Интерфейс SATA III · Форм-фактор 2.5″ · Скорость чтения 560 МБ/с · Скорость записи 520 МБ/с</description>
 <link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/550270647724-ssd-ssd-nakopitel-sata-1-tb-afox-sd250-1</link>
 <g:image_link>https://static.tildacdn.com/tila3761-3166-4133-a536-323436396635/IS8527F52403_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -3117,6 +3145,20 @@
 <g:brand>Apacer</g:brand>
 <g:condition>new</g:condition>
 <g:mpn>AP1TBAS721B-1</g:mpn>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
+<g:product_type>SSD-накопители</g:product_type>
+</item>
+<item>
+<g:id>ISED7518391E</g:id>
+<title>Ssd SSD-накопитель SATA 480 GB Hiksemi (Hikvision) HS-SSD-WAVE(S) 480G, SATA 6Gb/s</title>
+<description>Ёмкость 480 ГБ · Интерфейс SATA III</description>
+<link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/150357796704-ssd-ssd-nakopitel-sata-480-gb-hiksemi-hi</link>
+<g:image_link>https://static.tildacdn.com/tila3638-6439-4064-a232-626366316561/ISEF495EA2F9_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>45000 KZT</g:price>
+<g:brand>HIKSEMI</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
 <g:product_type>SSD-накопители</g:product_type>
 </item>
@@ -7523,6 +7565,19 @@
 <g:product_type>Блоки питания</g:product_type>
 </item>
 <item>
+<g:id>ISD5F1F3AD2D</g:id>
+<title>Блок питания GamerStorm PF750X R-PF750X-HD0B-WGEU</title>
+<description>Гарантия 3 года · Мощность 750 Вт · Форм-фактор ATX · Сертификат эффективности 80+ Bronze · Версия ATX ATX 2.x · Цвет Чёрный</description>
+<link>https://b2b.isoft-shop.kz/bloki-pitaniya/tproduct/176925613494-blok-pitaniya-gamerstorm-pf750x-r-pf750x</link>
+<g:image_link>https://static.tildacdn.com/tila3335-3332-4063-a336-376263643963/ISD5F1F3AD2D_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>28000 KZT</g:price>
+<g:brand>Gamerstorm</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Блоки питания</g:product_type>
+</item>
+<item>
 <g:id>ISD6FF6C8E1E</g:id>
 <title>Блок питания Gamemax VP 700W RGB M (Bronze) 2124-0650R0080</title>
 <description>Форм-фактор ATX · Мощность 700 Вт · Сертификат эффективности 80+ Bronze · Класс мощности 700–850 Вт · Гарантия 1 год · Цвет Чёрный</description>
@@ -7734,6 +7789,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>32000 KZT</g:price>
 <g:brand>Formula V</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Блоки питания</g:product_type>
+</item>
+<item>
+<g:id>ISEBE89019A5</g:id>
+<title>Блок питания GamerStorm PF800D V2 R-PF800D-HF0B-WGEU-V2</title>
+<description>Гарантия 5 лет · Мощность 800 Вт · Форм-фактор ATX · Сертификат эффективности 80+ Silver · Версия ATX ATX 3.1 · Цвет Чёрный</description>
+<link>https://b2b.isoft-shop.kz/bloki-pitaniya/tproduct/186251847974-blok-pitaniya-gamerstorm-pf800d-v2-r-pf8</link>
+<g:image_link>https://static.tildacdn.com/tila6131-3835-4936-a334-353035396632/ISEBE89019A5_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>30000 KZT</g:price>
+<g:brand>Gamerstorm</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Блоки питания</g:product_type>
@@ -14200,6 +14268,19 @@
 <g:product_type>ИБП</g:product_type>
 </item>
 <item>
+<g:id>IS7FAACE80B2</g:id>
+<title>ИБП SVC V-800-F</title>
+<description>Гарантия 1 год · Топология Линейно-интерактивный · Мощность 800 ВА / 480 Вт · Розеток 3 · Размещение Напольный · Форма выходного сигнала Ступенчатая синусоида · Время переключения 3 мс · Ёмкость батареи 12В/9Ач · Цвет Чёрный · Рабочая температура от 0 до 40 °С</description>
+<link>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/270165255764-ibp-svc-v-800-f</link>
+<g:image_link>https://static.tildacdn.com/tila3631-6631-4838-b532-323636343362/IS7FAACE80B2_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>34000 KZT</g:price>
+<g:brand>SVC</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>ИБП</g:product_type>
+</item>
+<item>
 <g:id>IS8055F225D9</g:id>
 <title>ИБП SVC RT-6KL-LCD</title>
 <description>Полная мощность 6 кВА, активная 6 кВт. Вольт-амперы показывают габарит прибора, а подключаемую технику считают по ваттам из её паспорта: их сумма не должна превышать 6 кВт. Такой запас рассчитан на стойку целиком: несколько серверов и сетевое оборудование при них. Двойное преобразование, его же называют онлайн: ток всё время идёт через выпрямитель и инвертор, поэтому напряжение на выходе держится ровным постоянно, а не только в момент пропадания света. Подключение клеммной колодкой, а не розетками. Внутри 16 батарей по 12 В на 7 А·ч. Входное напряжение принимается в пределах от 110 до 288 В: пока сеть держится в этих границах, заряд батареи не расходуется. Управление идёт по USB и RS-232: по этому каналу сервер получает команду корректно завершить работу, пока заряд ещё есть. Ставится в стандартную стойку 19 дюймов и занимает в ней 4U по высоте. Показания выводит ЖК-экран. Корпус чёрный. · Партномер: RT-6KL-LCD</description>
@@ -15904,6 +15985,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>753000 KZT</g:price>
 <g:brand>Eaton</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>ИБП</g:product_type>
+</item>
+<item>
+<g:id>ISF345E5A16A</g:id>
+<title>ИБП SVC V-1500-F-LCD</title>
+<description>Гарантия 1 год · Топология Линейно-интерактивный · Мощность 1500 ВА / 900 Вт · Розеток 3 · Интерфейс USB · Размещение Напольный · Форма выходного сигнала Ступенчатая синусоида · Время переключения 3 мс · Ёмкость батареи 12В/9Ач х 2 · Цвет Чёрный</description>
+<link>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/516518208334-ibp-svc-v-1500-f-lcd</link>
+<g:image_link>https://static.tildacdn.com/tild3232-6234-4461-a130-633163316466/ISF345E5A16A_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>62000 KZT</g:price>
+<g:brand>SVC</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>ИБП</g:product_type>
@@ -20899,6 +20993,20 @@
 <g:product_type>Карты памяти</g:product_type>
 </item>
 <item>
+<g:id>IS1D4AB7AF28</g:id>
+<title>Карта памяти Dahua DHI-TF-C100/256GB 256GB</title>
+<description>Ёмкость 256 ГБ</description>
+<link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/366720120104-karta-pamyati-dahua-dhi-tf-c100256gb-256</link>
+<g:image_link>https://static.tildacdn.com/tila6235-3466-4361-a461-313138396436/IS1D4AB7AF28_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>27000 KZT</g:price>
+<g:brand>Dahua</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; Flash Memory &gt; Memory Cards</g:google_product_category>
+<g:product_type>Карты памяти</g:product_type>
+</item>
+<item>
 <g:id>IS2310B5C954</g:id>
 <title>Карта памяти Apacer AP256GEDM1D05-R 256GB с адаптером SD</title>
 <description>Ёмкость 256 ГБ · Форм-фактор microSDXC · В комплекте Адаптер SD</description>
@@ -21134,6 +21242,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>8900 KZT</g:price>
 <g:brand>Lexar</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; Flash Memory &gt; Memory Cards</g:google_product_category>
+<g:product_type>Карты памяти</g:product_type>
+</item>
+<item>
+<g:id>IS61E37DC3C2</g:id>
+<title>Карта памяти Dahua DHI-TF-C100/128GB 128GB</title>
+<description>Ёмкость 128 ГБ</description>
+<link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/883370800584-karta-pamyati-dahua-dhi-tf-c100128gb-128</link>
+<g:image_link>https://static.tildacdn.com/tila6334-6332-4037-a532-636334306366/IS61E37DC3C2_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>14000 KZT</g:price>
+<g:brand>Dahua</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; Flash Memory &gt; Memory Cards</g:google_product_category>
@@ -21455,6 +21577,34 @@
 <g:availability>in_stock</g:availability>
 <g:price>27000 KZT</g:price>
 <g:brand>Kingston</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; Flash Memory &gt; Memory Cards</g:google_product_category>
+<g:product_type>Карты памяти</g:product_type>
+</item>
+<item>
+<g:id>ISD131E56446</g:id>
+<title>Карта памяти Dahua DHI-TF-C100/32GB 32GB</title>
+<description>Ёмкость 32 ГБ</description>
+<link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/919116195484-karta-pamyati-dahua-dhi-tf-c10032gb-32gb</link>
+<g:image_link>https://static.tildacdn.com/tila3165-3461-4332-b139-303131336264/ISD131E56446_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>4300 KZT</g:price>
+<g:brand>Dahua</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; Flash Memory &gt; Memory Cards</g:google_product_category>
+<g:product_type>Карты памяти</g:product_type>
+</item>
+<item>
+<g:id>ISD20773954F</g:id>
+<title>Карта памяти Dahua DHI-TF-C100/64GB 64GB</title>
+<description>Ёмкость 64 ГБ</description>
+<link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/481421289024-karta-pamyati-dahua-dhi-tf-c10064gb-64gb</link>
+<g:image_link>https://static.tildacdn.com/tila3138-3335-4663-a438-393830353335/ISD20773954F_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>5800 KZT</g:price>
+<g:brand>Dahua</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; Flash Memory &gt; Memory Cards</g:google_product_category>
@@ -25116,6 +25266,20 @@
 <g:product_type>Клавиатуры</g:product_type>
 </item>
 <item>
+<g:id>ISBCEA150E24</g:id>
+<title>Клавиатура MCHOSE Magnetic HE Keyboard Mix 87 Low Latency - White</title>
+<description>Тип устройства клавиатура</description>
+<link>https://b2b.isoft-shop.kz/klaviatury/tproduct/554485264944-klaviatura-mchose-magnetic-he-keyboard-m</link>
+<g:image_link>https://static.tildacdn.com/tila3734-3634-4164-a534-316633353439/ISBCEA150E24_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>40000 KZT</g:price>
+<g:brand>MCHOSE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Keyboards</g:google_product_category>
+<g:product_type>Клавиатуры</g:product_type>
+</item>
+<item>
 <g:id>ISBD0ACD12CB</g:id>
 <title>Клавиатура Ducky One X Wireless DKON2408AST3-DAUSPDOECL1AS1</title>
 <description>Тип устройства клавиатура · Подключение Беспроводное · Цвет Чёрный · Тип клавиатуры механическая · Подсветка RGB</description>
@@ -27090,6 +27254,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>54000 KZT</g:price>
 <g:brand>ANTEC</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Корпуса</g:product_type>
+</item>
+<item>
+<g:id>IS25DC245AB3</g:id>
+<title>Компьютерный корпус Cougar Duoface RGB без Б/П CGR-5ZD1B-RGB</title>
+<description>Гарантия 1 год · Форм-фактор ATX · Цвет Чёрный · Тип устройства Корпус · Макс. длина видеокарты 330 мм · Макс. высота кулера 190 мм · Интерфейс USB 3.0</description>
+<link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/983247079084-kompyuternii-korpus-cougar-duoface-rgb-b</link>
+<g:image_link>https://static.tildacdn.com/tila3932-3336-4162-b664-326633376236/IS25DC245AB3_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>37000 KZT</g:price>
+<g:brand>Cougar</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Корпуса</g:product_type>
@@ -30977,6 +31154,19 @@
 <g:product_type>МФУ</g:product_type>
 </item>
 <item>
+<g:id>IS19148F6E6D</g:id>
+<title>Монохромное МФУ Xerox VersaLink B415DN B415V_DN</title>
+<description>Тип устройства МФУ · Скорость печати 47 стр/мин · Разрешение печати 1200×1200 dpi · Лотки 650 листов · Тип сканера Двусторонний автоподатчик документов · Максимальная нагрузка 175 000 стр./мес · Рекомендуемая нагрузка 20 000 стр./мес · Разрешение сканирования 600×600 dpi · Скорость сканирования до 98 изобр./мин · Цветность ч/б</description>
+<link>https://b2b.isoft-shop.kz/mfu-lazernye-cvetnye/tproduct/642602135024-monohromnoe-mfu-xerox-versalink-b415dn-b</link>
+<g:image_link>https://static.tildacdn.com/tila3763-3332-4537-b431-656431323633/IS19148F6E6D_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>615000 KZT</g:price>
+<g:brand>Xerox</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>МФУ</g:product_type>
+</item>
+<item>
 <g:id>IS1B4A02F018</g:id>
 <title>Цветное лазерное МФУ Canon I-S MF664CDW</title>
 <description>Цветное МФУ, Canon, i-SENSYS MF664CDW, 6928C001AA, Лазерное, A4, 25 стр./мин., Подача 301 лист, Двусторонний автоподатчик документов, Сенсорный дисплей 5", 1.2 ГГц CPU, 1 ГБ RAM, USB 2.0, Ethernet 10/100/1000, Wi-Fi · Партномер: 6928C008AA</description>
@@ -31583,6 +31773,19 @@
 <g:product_type>МФУ</g:product_type>
 </item>
 <item>
+<g:id>IS81249091B3</g:id>
+<title>Монохромное лазерное МФУ Canon I-S MF465dw II 7188C007AA</title>
+<description>Тип устройства МФУ · Скорость печати 40 стр/мин · Цветность ч/б · Интерфейсы USB 2.0, Ethernet, Wi-Fi · Формат A4</description>
+<link>https://b2b.isoft-shop.kz/mfu-lazernye-cvetnye/tproduct/387809652544-monohromnoe-lazernoe-mfu-canon-i-s-mf465</link>
+<g:image_link>https://static.tildacdn.com/tila3431-3934-4836-a261-323936343764/IS81249091B3_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>235000 KZT</g:price>
+<g:brand>Canon</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>МФУ</g:product_type>
+</item>
+<item>
 <g:id>IS822936565E</g:id>
 <title>МФУ Epson XP-15000 Exp Photo, A3+, принтерсканер/копир, 5760x1440dpi, 29стр/мин, USB, C11CG43402</title>
 <description>Тип устройства МФУ · Формат A3+ · Скорость печати 29 стр/мин · Разрешение печати 5760×1440 dpi · Интерфейсы USB · Класс скорости печати от 26 стр/мин · Технология печати струйный · Цветность цветной</description>
@@ -31736,6 +31939,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>105000 KZT</g:price>
 <g:brand>Canon</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>МФУ</g:product_type>
+</item>
+<item>
+<g:id>ISA49B776194</g:id>
+<title>Цветное МФУ Lexmark CX951se 100S14894</title>
+<description>Тип устройства МФУ · Скорость печати 35 стр/мин · Разрешение печати 1200×1200 dpi · Лотки 700 листов · Тип сканера Планшетный · Максимальная нагрузка 100 000 стр./мес · Рекомендуемая нагрузка 20 000 стр./мес · Разрешение сканирования 600×600 dpi · Скорость сканирования до 200 изобр./мин · Интерфейсы USB 2.0, Ethernet, Wi-Fi</description>
+<link>https://b2b.isoft-shop.kz/mfu-lazernye-cvetnye/tproduct/577556794644-tsvetnoe-mfu-lexmark-cx951se-100s14894</link>
+<g:image_link>https://static.tildacdn.com/tila3737-6436-4337-a565-376532666538/ISA49B776194_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>1627000 KZT</g:price>
+<g:brand>Lexmark</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>МФУ</g:product_type>
@@ -32610,6 +32826,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>51000 KZT</g:price>
 <g:brand>Ubiquiti</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Networking &gt; Routers</g:google_product_category>
+<g:product_type>Маршрутизаторы (роутеры)</g:product_type>
+</item>
+<item>
+<g:id>IS29D719CF60</g:id>
+<title>Роутер Маршрутизатор VPN TP-Link ER706W</title>
+<description>Класс Wi-Fi AX3000 · Сотовая связь LTE · Портов 1</description>
+<link>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/989678310374-router-marshrutizator-vpn-tp-link-er706w</link>
+<g:image_link>https://static.tildacdn.com/tila3335-3632-4731-b731-346565333233/IS29D719CF60_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>84000 KZT</g:price>
+<g:brand>TP-Link</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Networking &gt; Routers</g:google_product_category>
@@ -33646,6 +33876,20 @@
 <g:product_type>Маршрутизаторы (роутеры)</g:product_type>
 </item>
 <item>
+<g:id>IS7F9DFFAA3B</g:id>
+<title>Роутер Маршрутизатор TP-Link TL-MR6400</title>
+<description>Роутер Маршрутизатор TP-Link TL-MR6400 (TP-Link)</description>
+<link>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/194734940194-router-marshrutizator-tp-link-tl-mr6400</link>
+<g:image_link>https://static.tildacdn.com/tila6466-3536-4266-b234-303163663433/IS7F9DFFAA3B_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>51000 KZT</g:price>
+<g:brand>TP-Link</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Networking &gt; Routers</g:google_product_category>
+<g:product_type>Маршрутизаторы (роутеры)</g:product_type>
+</item>
+<item>
 <g:id>IS80750EF148</g:id>
 <title>Маршрутизатор ASUS RT-AX53U 90IG06P0-MO3510/90IG06P0-MO3500</title>
 <description>Вид роутера Wi-Fi роутер (дом/офис) · Скорость портов 1 Гбит/с (Gigabit) · Поколение Wi-Fi Wi-Fi 6 · Класс Wi-Fi AX1800</description>
@@ -34307,6 +34551,34 @@
 <g:product_type>Маршрутизаторы (роутеры)</g:product_type>
 </item>
 <item>
+<g:id>ISA7340CEF17</g:id>
+<title>Роутер Маршрутизатор Tp-Link Archer BE700</title>
+<description>Роутер Маршрутизатор Tp-Link Archer BE700 (TP-Link)</description>
+<link>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/645862950224-router-marshrutizator-tp-link-archer-be7</link>
+<g:image_link>https://static.tildacdn.com/tila3733-6636-4134-b632-306436343761/ISA7340CEF17_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>155000 KZT</g:price>
+<g:brand>TP-Link</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Networking &gt; Routers</g:google_product_category>
+<g:product_type>Маршрутизаторы (роутеры)</g:product_type>
+</item>
+<item>
+<g:id>ISA97CAAED44</g:id>
+<title>Роутер Маршрутизатор VPN TP-Link ER8411</title>
+<description>Роутер Маршрутизатор VPN TP-Link ER8411 (TP-Link)</description>
+<link>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/327431214084-router-marshrutizator-vpn-tp-link-er8411</link>
+<g:image_link>https://static.tildacdn.com/tila3763-6637-4835-a234-386432386638/ISA97CAAED44_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>293000 KZT</g:price>
+<g:brand>TP-Link</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Networking &gt; Routers</g:google_product_category>
+<g:product_type>Маршрутизаторы (роутеры)</g:product_type>
+</item>
+<item>
 <g:id>ISA9E3D39CD7</g:id>
 <title>Маршрутизатор MikroTik CCR2004-1G-2XS-PCIe</title>
 <description>Вид роутера Корпоративный / проводной · Скорость портов 10 Гбит/с и выше · Гарантия 1 год · Тип устройства Маршрутизатор</description>
@@ -34797,6 +35069,20 @@
 <g:product_type>Маршрутизаторы (роутеры)</g:product_type>
 </item>
 <item>
+<g:id>ISCBCFAFD43C</g:id>
+<title>Роутер Маршрутизатор TP-Link Archer AX12</title>
+<description>Класс Wi-Fi AX1500 · Портов 1 · Wi-Fi 802.11a/b/g/n/ac/ax</description>
+<link>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/162439316904-router-marshrutizator-tp-link-archer-ax1</link>
+<g:image_link>https://static.tildacdn.com/tila3936-3264-4331-b366-303537333531/ISCBCFAFD43C_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>34000 KZT</g:price>
+<g:brand>TP-Link</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Networking &gt; Routers</g:google_product_category>
+<g:product_type>Маршрутизаторы (роутеры)</g:product_type>
+</item>
+<item>
 <g:id>ISCC6864DEBF</g:id>
 <title>Беспроводной маршрутизатор MikroTik RB952Ui-5ac2nD</title>
 <description>Гарантия 1 год · Вид роутера Корпоративный / проводной · Поколение Wi-Fi Wi-Fi 5 · Wi-Fi 802.11a/b/g/n/ac</description>
@@ -35027,6 +35313,20 @@
 <g:brand>H3C</g:brand>
 <g:condition>new</g:condition>
 <g:mpn>RT-MSR610</g:mpn>
+<g:google_product_category>Electronics &gt; Networking &gt; Routers</g:google_product_category>
+<g:product_type>Маршрутизаторы (роутеры)</g:product_type>
+</item>
+<item>
+<g:id>ISD76ED44D18</g:id>
+<title>Роутер Маршрутизатор Mercusys Halo H80X(2-pack)</title>
+<description>Устройств в комплекте 2</description>
+<link>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/651872467754-router-marshrutizator-mercusys-halo-h80x</link>
+<g:image_link>https://static.tildacdn.com/tila6163-6237-4261-a563-373134386562/ISD76ED44D18_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>66000 KZT</g:price>
+<g:brand>Mercusys</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Networking &gt; Routers</g:google_product_category>
 <g:product_type>Маршрутизаторы (роутеры)</g:product_type>
 </item>
@@ -41565,6 +41865,20 @@
 <g:product_type>Мониторы</g:product_type>
 </item>
 <item>
+<g:id>IS816A737E48</g:id>
+<title>Монитор iiyama ProLite T2252MSC-W2AG 21.5-inch</title>
+<description>Диагональ 21,5″ · Размер экрана до 22″ · Разрешение 1920×1080 · Яркость 250 кд/м² · Соотношение сторон 16:9 · Контрастность 1000:1 · Угол обзора 178° · Тип матрицы IPS · Частота обновления 60 Гц · Время отклика 5 мс</description>
+<link>https://b2b.isoft-shop.kz/monitory/tproduct/393883205964-monitor-iiyama-prolite-t2252msc-w2ag-215</link>
+<g:image_link>https://static.tildacdn.com/tila3863-6237-4833-a630-346334383535/IS816A737E48_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>130000 KZT</g:price>
+<g:brand>iiyama</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Video &gt; Computer Monitors</g:google_product_category>
+<g:product_type>Мониторы</g:product_type>
+</item>
+<item>
 <g:id>IS81CDF6D46E</g:id>
 <title>Монитор Xiaomi A24i</title>
 <description>A24i 2026, P24FDA-RAGL, 23.8", 1920x1080, IPS, 144 Гц, 16:9, 300 кд/м2, 1000:1, 6 мс, 178/178, 16.7 млн., DP*1, HDMI*1, DC jack*1, VESA 75*75 мм, кабель HDMI в комплекте, Чёрный</description>
@@ -42369,6 +42683,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>140000 KZT</g:price>
 <g:brand>LG</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Video &gt; Computer Monitors</g:google_product_category>
+<g:product_type>Мониторы</g:product_type>
+</item>
+<item>
+<g:id>ISB0AF95FF75</g:id>
+<title>Монитор iiyama 21.5-inch T2252MSC-B2AG</title>
+<description>Диагональ 21,5″ · Размер экрана до 22″ · Разрешение 1920×1080 · Яркость 250 кд/м² · Соотношение сторон 16:9 · Контрастность 1000:1 · Угол обзора 178° · VESA 100×100 · Тип матрицы IPS · Частота обновления 100 Гц</description>
+<link>https://b2b.isoft-shop.kz/monitory/tproduct/681308313894-monitor-iiyama-215-inch-t2252msc-b2ag</link>
+<g:image_link>https://static.tildacdn.com/tila3664-6536-4339-b532-633732623234/ISB0AF95FF75_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>129000 KZT</g:price>
+<g:brand>iiyama</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Video &gt; Computer Monitors</g:google_product_category>
@@ -56292,6 +56620,19 @@
 <g:product_type>Наушники и гарнитуры</g:product_type>
 </item>
 <item>
+<g:id>ISBFBBC83538</g:id>
+<title>Bluetooth-наушники Attack Shark L90, 40mm drivers, BT/2.4 GHz/3.5mm, Virtual 7.1, RGB, чёрные</title>
+<description>Цвет Чёрный · Тип устройства Наушники · Интерфейс 3,5 мм · Тип подключения Беспроводное</description>
+<link>https://b2b.isoft-shop.kz/naushniki/tproduct/312487899794-bluetooth-naushniki-attack-shark-l90-40m</link>
+<g:image_link>https://static.tildacdn.com/tila3835-3634-4566-a265-383139373039/ISBFBBC83538_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>22000 KZT</g:price>
+<g:brand>ATTACK SHARK</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Наушники и гарнитуры</g:product_type>
+</item>
+<item>
 <g:id>ISC02D974341</g:id>
 <title>Гарнитура Razer Kraken V3 Pro RZ04-03460100-R3M1</title>
 <description>Тип устройства Гарнитура · Цвет Чёрный · Длина кабеля 1,3 м</description>
@@ -57619,7 +57960,7 @@
 <item>
 <g:id>IS05290F565E</g:id>
 <title>Ноутбук ASUS Zenbook 14 UX3480KA-U1092W 14-inch FHD+ 60Hz Ryzen AI 5 330 16GB 256GB Win11</title>
-<description>Ёмкость 256 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Ryzen 5 · Диагональ 14″ · Частота обновления 60 Гц · Тип памяти LPDDR5X · Процессор AMD Ryzen AI 5 330 · Накопитель 256 ГБ</description>
+<description>Диагональ 14″ · Разрешение 1920×1200 · Тип матрицы OLED · Частота обновления 60 Гц · Ёмкость 256 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Ryzen 5 · Тип памяти LPDDR5X</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/786939518094-noutbuk-asus-zenbook-14-ux3480ka-u1092w</link>
 <g:image_link>https://static.tildacdn.com/tila6532-3632-4633-a531-666538626136/706418574464_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila6463-3033-4039-a133-386335366332/706418574464_2.jpg</g:additional_image_link>
@@ -58390,7 +58731,7 @@
 <item>
 <g:id>IS38522215D7</g:id>
 <title>Ноутбук ASUS Zenbook 14 UX3480KA-U1161W 14-inch FHD+ 60Hz Ryzen AI 5 330 16GB 256GB Win11</title>
-<description>Ёмкость 256 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Ryzen 5 · Диагональ 14″ · Частота обновления 60 Гц · Тип памяти LPDDR5X · Процессор AMD Ryzen AI 5 330 · Накопитель 256 ГБ</description>
+<description>Диагональ 14″ · Разрешение 1920×1200 · Тип матрицы OLED · Частота обновления 60 Гц · Ёмкость 256 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Ryzen 5 · Тип памяти LPDDR5X</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/577813519824-noutbuk-asus-zenbook-14-ux3480ka-u1161w</link>
 <g:image_link>https://static.tildacdn.com/tila6466-6163-4634-a331-623934613463/577813519824_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila6532-6130-4364-b736-363239303563/577813519824_2.jpg</g:additional_image_link>
@@ -58466,7 +58807,7 @@
 <item>
 <g:id>IS3CF3B7765C</g:id>
 <title>Ноутбук ASUS Zenbook 14 UX3480KA-U1095W 14-inch FHD+ 60Hz Ryzen AI 5 330 16GB 512GB Win11</title>
-<description>Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Ryzen 5 · Диагональ 14″ · Частота обновления 60 Гц · Тип памяти LPDDR5X · Процессор AMD Ryzen AI 5 330 · Накопитель 512 ГБ</description>
+<description>Диагональ 14″ · Разрешение 1920×1200 · Тип матрицы OLED · Частота обновления 60 Гц · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Ryzen 5 · Тип памяти LPDDR5X</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/120162454824-noutbuk-asus-zenbook-14-ux3480ka-u1095w</link>
 <g:image_link>https://static.tildacdn.com/tila6532-3632-4633-a531-666538626136/706418574464_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila6463-3033-4039-a133-386335366332/706418574464_2.jpg</g:additional_image_link>
@@ -58598,7 +58939,7 @@
 <item>
 <g:id>IS48A041E5FB</g:id>
 <title>Ноутбук MSI Crosshair A16 HX MLG Edition 16-inch QHD+ 240Hz Ryzen 9 8940HX 16GB 1TB RTX5070 Win 11 E8WGK-253KZY</title>
-<description>Ёмкость 1 ТБ · Тип памяти DDR5 · Диагональ 16″ · Видеокарта RTX 5070 · Оперативная память 16 ГБ · Операционная система Windows 11 · Частота обновления 240 Гц · Линейка процессора Ryzen 9 · Семья ОС Windows 11 · Процессор AMD Ryzen 9 8940HX</description>
+<description>Диагональ 16″ · Разрешение 2560×1600 · Тип матрицы IPS · Частота обновления 240 Гц · Ёмкость 1 ТБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Ryzen 9 · Тип памяти DDR5</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/500024691174-noutbuk-msi-crosshair-a16-hx-mlg-edition</link>
 <g:image_link>https://static.tildacdn.com/tila3161-3931-4732-b638-393430373034/500024691174_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3563-3531-4432-b433-343461633862/500024691174_2.jpg</g:additional_image_link>
@@ -58614,7 +58955,7 @@
 <item>
 <g:id>IS48B6F03F74</g:id>
 <title>Ноутбук ASUS Vivobook 15 M1502NAQ-BQ255 15.6-inch FHD 60 Hz Ryzen 5 150 16GB 512GB DOS</title>
-<description>Тип памяти DDR5 · Диагональ 15,6″ · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система без ОС · Процессор AMD Ryzen 5 150 · Разрешение 1920×1080 · Частота обновления 60 Гц · Линейка процессора Ryzen 5 · Семья ОС Без ОС</description>
+<description>Диагональ 15,6″ · Разрешение 1920×1080 · Тип матрицы IPS · Частота обновления 60 Гц · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система без ОС · Семья ОС Без ОС · Линейка процессора Ryzen 5 · Тип памяти DDR5</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/180940972044-noutbuk-asus-vivobook-15-m1502naq-bq255</link>
 <g:image_link>https://static.tildacdn.com/tila3935-6165-4337-b061-356332616332/IS48B6F03F74_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -58779,7 +59120,7 @@
 <item>
 <g:id>IS501FA17703</g:id>
 <title>Ноутбук APPLE MACBOOK AIR, 13-INCH, SILVER, MODEL A3449, M5 CHIP WITH 10C CPU, 16GB, 1TB, SSD, TWO THUNDERBOLT 4 PORTS, TOUCH ID</title>
-<description>Ёмкость 1 ТБ · Оперативная память 16 ГБ</description>
+<description>Wi-Fi Wi-Fi 7 · Диагональ 13,6″ · Разрешение 2560×1664 · Тип матрицы IPS · Ёмкость 1 ТБ · Оперативная память 16 ГБ · Операционная система macOS · Процессор Apple M5 · Накопитель 1 ТБ · Видеокарта Встроенная</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/556384355034-noutbuk-apple-macbook-air-13-inch-silver</link>
 <g:image_link>https://static.tildacdn.com/tila6432-6463-4961-b638-313832356564/IS6F11300441_1.png</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -58871,7 +59212,7 @@
 <item>
 <g:id>IS5658D63259</g:id>
 <title>Ноутбук MacBook APPLE AIR, 13-INCH, SKY BLUE, MODEL A3449, M5 CHIP WITH 10C CPU, 16GB, 1TB, SSD, TWO THUNDERBOLT 4 PORTS, TOUCH ID</title>
-<description>Ёмкость 1 ТБ · Оперативная память 16 ГБ</description>
+<description>Ёмкость 1 ТБ · Оперативная память 16 ГБ · В комплекте Адаптер питания USB-C, кабель USB-C на MagSafe 3 (2 м) · Накопитель 1 ТБ · Процессор Apple M5 · Видеокарта Встроенная · Операционная система macOS · Диагональ 13,6″ · Разрешение 2560×1664 · Ёмкость батареи 53,8 Вт·ч</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/539916231654-noutbuk-macbook-apple-air-13-inch-sky-bl</link>
 <g:image_link>https://static.tildacdn.com/tild3835-3266-4661-a266-343837383936/ISC524E1E900_1.png</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -58944,7 +59285,7 @@
 <item>
 <g:id>IS5D21A08D5E</g:id>
 <title>Ноутбук MacBook APPLE AIR, 15-INCH, MIDNIGHT, MODEL A3448, M5 CHIP WITH 10C CPU, 16GB, 512GB, SSD, TWO THUNDERBOLT 4 PORTS, TOUCH ID</title>
-<description>Ёмкость 512 ГБ · Оперативная память 16 ГБ</description>
+<description>Wi-Fi Wi-Fi 7 · Диагональ 15,3″ · Разрешение 2880×1864 · Тип матрицы IPS · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система macOS · Процессор Apple M5 · Накопитель 512 ГБ · Видеокарта Встроенная</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/623898924644-noutbuk-macbook-apple-air-15-inch-midnig</link>
 <g:image_link>https://static.tildacdn.com/tila3335-6335-4033-b735-623130653766/IS5D21A08D5E_1.png</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -58975,7 +59316,7 @@
 <item>
 <g:id>IS5FE7DED608</g:id>
 <title>Ноутбук ASUS Zenbook 14 UX3480AA-U1513W 14-inch FHD+ 60Hz Core Ultra 5 325 16GB 256GB Win11</title>
-<description>Ёмкость 256 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Core Ultra 5 · Диагональ 14″ · Частота обновления 60 Гц · Тип памяти LPDDR5X · Процессор Intel Core Ultra 5 325 · Накопитель 256 ГБ</description>
+<description>Диагональ 14″ · Разрешение 1920×1200 · Тип матрицы OLED · Частота обновления 60 Гц · Ёмкость 256 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Core Ultra 5 · Тип памяти LPDDR5X</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/792719866474-noutbuk-asus-zenbook-14-ux3480aa-u1513w</link>
 <g:image_link>https://static.tildacdn.com/tila6466-6163-4634-a331-623934613463/577813519824_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila6532-6130-4364-b736-363239303563/577813519824_2.jpg</g:additional_image_link>
@@ -59441,7 +59782,7 @@
 <item>
 <g:id>IS70FA7D57C2</g:id>
 <title>Ноутбук MSI Modern 15 F1MG-1431XKZY 15.6-inch FHD 60Hz Core 5 120U 16GB 512GB DOS</title>
-<description>Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система без ОС · Семья ОС Без ОС · Линейка процессора Core 5 · Диагональ 15,6″ · Частота обновления 60 Гц · Тип памяти DDR5 · Процессор Intel Core 5 120U · Накопитель 512 ГБ</description>
+<description>Диагональ 15,6″ · Разрешение 1920×1080 · Тип матрицы IPS · Частота обновления 60 Гц · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система без ОС · Семья ОС Без ОС · Линейка процессора Core 5 · Тип памяти DDR5</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/705207133274-noutbuk-msi-modern-15-f1mg-1431xkzy-156</link>
 <g:image_link>https://static.tildacdn.com/tila3836-3636-4337-b134-306134663532/705207133274_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3837-3636-4264-b233-626538313333/705207133274_2.jpg</g:additional_image_link>
@@ -59819,7 +60160,7 @@
 <item>
 <g:id>IS89BD6EA323</g:id>
 <title>Ноутбук ASUS Zenbook 14 UX3480AA-U1420W 14-inch FHD+ 60Hz Core Ultra 7 355 16GB 512GB Win11</title>
-<description>Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Core Ultra 7 · Диагональ 14″ · Частота обновления 60 Гц · Тип памяти LPDDR5X · Процессор Intel Core Ultra 7 355 · Накопитель 512 ГБ</description>
+<description>Диагональ 14″ · Разрешение 1920×1200 · Тип матрицы OLED · Частота обновления 60 Гц · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Core Ultra 7 · Тип памяти LPDDR5X</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/706418574464-noutbuk-asus-zenbook-14-ux3480aa-u1420w</link>
 <g:image_link>https://static.tildacdn.com/tila6532-3632-4633-a531-666538626136/706418574464_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila6463-3033-4039-a133-386335366332/706418574464_2.jpg</g:additional_image_link>
@@ -60906,7 +61247,7 @@
 <item>
 <g:id>ISD1E2594E62</g:id>
 <title>Ноутбук ASUS Zenbook 14 UX3480AA-U1586W 14-inch FHD 60Hz Core Ultra 7 355 16GB 1TB Win11</title>
-<description>Ёмкость 1 ТБ · Диагональ 14″ · Разрешение 1920×1080 · Тип матрицы OLED · Частота обновления 60 Гц · Линейка процессора Core Ultra 7 · Семья ОС Windows 11 · Оперативная память 16 ГБ · Операционная система Windows 11 · Тип памяти LPDDR5X</description>
+<description>Диагональ 14″ · Разрешение 1920×1080 · Тип матрицы OLED · Частота обновления 60 Гц · Ёмкость 1 ТБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Core Ultra 7 · Тип памяти LPDDR5X</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/494251833804-noutbuk-asus-zenbook-14-ux3480aa-u1586w</link>
 <g:image_link>https://static.tildacdn.com/tila3166-6361-4130-b031-646333343734/ISD1E2594E62_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -60985,7 +61326,7 @@
 <item>
 <g:id>ISD6ACFD41C4</g:id>
 <title>Ноутбук ASUS Zenbook 14 UX3480AA-U1560W 14-inch FHD 60Hz Core Ultra 5 325 16GB 512GB Win11</title>
-<description>Ёмкость 512 ГБ · Диагональ 14″ · Разрешение 1920×1080 · Тип матрицы OLED · Частота обновления 60 Гц · Оперативная память 16 ГБ · Операционная система Windows 11 · Линейка процессора Core Ultra 5 · Семья ОС Windows 11 · Процессор Intel Core Ultra 5 325</description>
+<description>Диагональ 14″ · Разрешение 1920×1080 · Тип матрицы OLED · Частота обновления 60 Гц · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Core Ultra 5 · Тип памяти LPDDR5X</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/950240483334-noutbuk-asus-zenbook-14-ux3480aa-u1560w</link>
 <g:image_link>https://static.tildacdn.com/tila6133-3862-4435-a161-396232396464/ISD6ACFD41C4_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -61123,7 +61464,7 @@
 <item>
 <g:id>ISDEE400A065</g:id>
 <title>Ноутбук ASUS Vivobook S16 S5652MA-TK179W 16-inch FHD+ 144Hz Core 7 350 16GB 256GB Win 11 Home</title>
-<description>Диагональ 16″ · Тип матрицы IPS · Частота обновления 144 Гц · Разрешение 1920×1200 · Ёмкость 256 ГБ · Оперативная память 16 ГБ · Процессор Intel Core 7 350 · Линейка процессора Core 7 · Накопитель 256 ГБ · Операционная система Windows 11 Home</description>
+<description>Диагональ 16″ · Разрешение 1920×1200 · Тип матрицы IPS · Частота обновления 144 Гц · Ёмкость 256 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 Home · Семья ОС Windows 11 · Линейка процессора Core 7 · Тип памяти LPDDR5X</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/710439405644-noutbuk-asus-vivobook-s16-s5652ma-tk179w</link>
 <g:image_link>https://static.tildacdn.com/tild3532-3536-4864-a231-643832316231/710439405644.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild6365-6364-4530-b466-656636356462/710439405644_2.jpg</g:additional_image_link>
@@ -61581,7 +61922,7 @@
 <item>
 <g:id>ISF68D2843D3</g:id>
 <title>Ноутбук ASUS ROG Strix G18 G815JMR-TT257W 18-inch 2.5K 300Hz Core i9 14900HX 16GB 512Gb RTX5060 Win11</title>
-<description>Диагональ 18″ · Тип матрицы IPS · Частота обновления 300 Гц · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Процессор Intel Core i9-14900HX · Линейка процессора Core i9 · Накопитель 512 ГБ · Операционная система Windows 11 · Семья ОС Windows 11</description>
+<description>Диагональ 18″ · Разрешение 2560×1600 · Тип матрицы IPS · Частота обновления 300 Гц · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Core i9 · Тип памяти DDR5</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/505818217144-noutbuk-asus-rog-strix-g18-g815jmr-tt257</link>
 <g:image_link>https://static.tildacdn.com/stor3864-3035-4165-b266-393761633133/37d4d280e14924563d38a93254c302ae.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild6130-6537-4263-b439-316664326636/505818217144.jpg</g:additional_image_link>
@@ -73402,7 +73743,7 @@
 <item>
 <g:id>IS4AFB40F6EF</g:id>
 <title>Турникет Hikvision DS-K3G200LX-R/Dm55/adapter</title>
-<description>Тип устройства Турникет</description>
+<description>Тип устройства Турникет · Пропускная способность 25 чел/мин</description>
 <link>https://b2b.isoft-shop.kz/skud-i-turnikety/tproduct/996467727424-turniket-hikvision-ds-k3g200lx-rdm55adap</link>
 <g:image_link>https://static.tildacdn.com/tila3638-3232-4232-a366-363336663036/IS4AFB40F6EF_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -73654,6 +73995,19 @@
 <g:product_type>СКУД и турникеты</g:product_type>
 </item>
 <item>
+<g:id>IS9DE024F703</g:id>
+<title>Считыватель контроля доступа Hikvision DS-K1802M</title>
+<description>Тип устройства Считыватель контроля доступа</description>
+<link>https://b2b.isoft-shop.kz/skud-i-turnikety/tproduct/606409849424-schitivatel-kontrolya-dostupa-hikvision</link>
+<g:image_link>https://static.tildacdn.com/tila6161-6664-4439-b661-353064326533/IS9DE024F703_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>12000 KZT</g:price>
+<g:brand>Hikvision</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>СКУД и турникеты</g:product_type>
+</item>
+<item>
 <g:id>ISA3ACBD833C</g:id>
 <title>Контроллер доступа Hikvision DS-K2210</title>
 <description>Тип устройства Контроллер доступа · Напряжение питания 12 В · Интерфейсы RS-485, Wiegand, TCP/IP · Рабочая температура от -40 до 70 °C</description>
@@ -73744,6 +74098,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>96000 KZT</g:price>
 <g:brand>Hikvision</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>СКУД и турникеты</g:product_type>
+</item>
+<item>
+<g:id>ISB3FF411058</g:id>
+<title>Конвертер IronLogic Z-397 (мод USB Guard)</title>
+<description>Тип устройства Конвертер</description>
+<link>https://b2b.isoft-shop.kz/skud-i-turnikety/tproduct/949351673854-konverter-ironlogic-z-397-mod-usb-guard</link>
+<g:image_link>https://static.tildacdn.com/tila6466-3566-4631-b861-623539393764/ISB3FF411058_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>31000 KZT</g:price>
+<g:brand>IronLogic</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>СКУД и турникеты</g:product_type>
@@ -74402,6 +74769,19 @@
 <g:product_type>Сетевое оборудование</g:product_type>
 </item>
 <item>
+<g:id>IS06ED93B8C6</g:id>
+<title>Коммутатор MikroTik CRS326-24S+2Q+RM</title>
+<description>Скорость 10G</description>
+<link>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/706730337234-kommutator-mikrotik-crs326-24s2qrm</link>
+<g:image_link>https://static.tildacdn.com/tila3234-6432-4137-b438-346638353530/IS06ED93B8C6_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>324000 KZT</g:price>
+<g:brand>MikroTik</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Сетевое оборудование</g:product_type>
+</item>
+<item>
 <g:id>IS07766D0E71</g:id>
 <title>Коммутатор Ubiquiti USW-Flex-2.5G-8</title>
 <description>Тип устройства Коммутатор · Скорость 2.5G · Уровень L2 · Управление Управляемый</description>
@@ -74843,6 +75223,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>201000 KZT</g:price>
 <g:brand>D-Link</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Сетевое оборудование</g:product_type>
+</item>
+<item>
+<g:id>IS153E6806AD</g:id>
+<title>Коммутатор MikroTik CSS610-8P-2S+IN</title>
+<description>Слотов SFP 2</description>
+<link>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/688873197324-kommutator-mikrotik-css610-8p-2sin</link>
+<g:image_link>https://static.tildacdn.com/tila6231-3035-4235-a530-316261366634/IS153E6806AD_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>134000 KZT</g:price>
+<g:brand>MikroTik</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Сетевое оборудование</g:product_type>
@@ -77215,6 +77608,19 @@
 <g:product_type>Сетевое оборудование</g:product_type>
 </item>
 <item>
+<g:id>IS68FAFDDE29</g:id>
+<title>Игровая приставка Nintendo Switch OLED White</title>
+<description>Игровая приставка Nintendo Switch OLED White (Nintendo)</description>
+<link>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/492903435894-igrovaya-pristavka-nintendo-switch-oled</link>
+<g:image_link>https://static.tildacdn.com/tila6634-3563-4166-a666-663638376334/IS68FAFDDE29_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>234000 KZT</g:price>
+<g:brand>Nintendo</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Сетевое оборудование</g:product_type>
+</item>
+<item>
 <g:id>IS6950A33D69</g:id>
 <title>Коммутатор MikroTik CRS310-1G-5S-4S+OUT</title>
 <description>Тип устройства Коммутатор · Портов 1 · Скорость 10/100/1000 Мбит/с · Слотов SFP 9 · Класс по числу портов До 10 портов</description>
@@ -77545,6 +77951,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>35000 KZT</g:price>
 <g:brand>Hikvision</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Сетевое оборудование</g:product_type>
+</item>
+<item>
+<g:id>IS7564E6D4B1</g:id>
+<title>Коммутатор MikroTik CRS520-4XS-16XQ-RM</title>
+<description>Коммутатор MikroTik CRS520-4XS-16XQ-RM (MikroTik)</description>
+<link>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/754073530294-kommutator-mikrotik-crs520-4xs-16xq-rm</link>
+<g:image_link>https://static.tildacdn.com/tila3739-3738-4438-b635-323363666232/IS7564E6D4B1_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>1235000 KZT</g:price>
+<g:brand>MikroTik</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Сетевое оборудование</g:product_type>
@@ -80102,6 +80521,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>97000 KZT</g:price>
 <g:brand>D-Link</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Сетевое оборудование</g:product_type>
+</item>
+<item>
+<g:id>ISD98786E682</g:id>
+<title>Коммутатор TP-Link TL-SG105PE</title>
+<description>Портов 5 · PoE Есть · Бюджет PoE 65 Вт</description>
+<link>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/211069425024-kommutator-tp-link-tl-sg105pe</link>
+<g:image_link>https://static.tildacdn.com/tila6666-6139-4265-a363-663831613130/ISD98786E682_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>24000 KZT</g:price>
+<g:brand>TP-Link</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Сетевое оборудование</g:product_type>
@@ -82864,7 +83296,7 @@
 <item>
 <g:id>IS4916E70660</g:id>
 <title>Системный блок Pulser Core i5-14400, 2.5 ГГц, H610, 16 ГБ ОЗУ, SSD 512 ГБ, без DVD, корпус ATX, БП 450 Вт</title>
-<description>Ёмкость 512 ГБ · Оперативная память 16 ГБ</description>
+<description>Ёмкость 512 ГБ · Оперативная память 16 ГБ · Процессор Intel Core i5-14400 · Накопитель 512 ГБ · Тип накопителя SSD · Блок питания 450 Вт</description>
 <link>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/991679485844-sistemnii-blok-pulser-core-i5-14400-25-g</link>
 <g:image_link>https://static.tildacdn.com/tila6666-3331-4661-b531-646230363261/IS4916E70660_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -84138,6 +84570,19 @@
 <g:product_type>Системы хранения</g:product_type>
 </item>
 <item>
+<g:id>ISC5488C2439</g:id>
+<title>Система хранения данных (сервер) Synology DS1525+</title>
+<description>Система хранения данных (сервер) Synology DS1525+ (Synology)</description>
+<link>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/158069192234-sistema-hraneniya-dannih-server-synology</link>
+<g:image_link>https://static.tildacdn.com/tila3935-3366-4136-b630-616132623365/ISC5488C2439_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>1034000 KZT</g:price>
+<g:brand>Synology</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Системы хранения</g:product_type>
+</item>
+<item>
 <g:id>ISCE7483E05F</g:id>
 <title>Система хранения данных (сервер) Synology DS620slim</title>
 <description>Отсеков 6 · Процессор Intel Celeron J3355</description>
@@ -84607,6 +85052,19 @@
 <g:product_type>Сканеры штрихкода</g:product_type>
 </item>
 <item>
+<g:id>ISD0A2507E3A</g:id>
+<title>Сканер штрих-кода SVC SP9010</title>
+<description>Сканер штрих-кода SVC SP9010 (SVC)</description>
+<link>https://b2b.isoft-shop.kz/skanery-shtrihkoda/tproduct/944101180024-skaner-shtrih-koda-svc-sp9010</link>
+<g:image_link>https://static.tildacdn.com/tila3830-6461-4330-b863-316634343338/ISD0A2507E3A_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>14120 KZT</g:price>
+<g:brand>SVC</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Сканеры штрихкода</g:product_type>
+</item>
+<item>
 <g:id>ISD891BCA3BD</g:id>
 <title>Сканер штрих-кода Honeywell HH490 (HH490-R1-1USB-1-R)</title>
 <description>Сканер штрих-кода Honeywell HH490 (HH490-R1-1USB-1-R) (Honeywell)</description>
@@ -84899,6 +85357,20 @@
 <g:product_type>Телевизоры</g:product_type>
 </item>
 <item>
+<g:id>IS6743427C31</g:id>
+<title>Телевизор SAMSUNG UE75U8000HUXCE</title>
+<description>Диагональ 75″</description>
+<link>https://b2b.isoft-shop.kz/televizory/tproduct/246420639644-televizor-samsung-ue75u8000huxce</link>
+<g:image_link>https://static.tildacdn.com/tila3839-3165-4234-a466-633136313333/IS6743427C31_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>711000 KZT</g:price>
+<g:brand>Samsung</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Video &gt; Televisions</g:google_product_category>
+<g:product_type>Телевизоры</g:product_type>
+</item>
+<item>
 <g:id>IS686B4AB3C8</g:id>
 <title>Телевизор Samsung MRE75R95HXUXCE</title>
 <description>Партномер: MRE75R95HXUXCE</description>
@@ -84977,6 +85449,20 @@
 <g:product_type>Телевизоры</g:product_type>
 </item>
 <item>
+<g:id>IS7D196781A3</g:id>
+<title>Телевизор SAMSUNG QLED QE50QN80HAUXCE</title>
+<description>Диагональ 50″ · Тип матрицы QLED</description>
+<link>https://b2b.isoft-shop.kz/televizory/tproduct/838104919734-televizor-samsung-qled-qe50qn80hauxce</link>
+<g:image_link>https://static.tildacdn.com/tila6263-6230-4839-b864-383863346535/IS7D196781A3_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>685000 KZT</g:price>
+<g:brand>Samsung</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Video &gt; Televisions</g:google_product_category>
+<g:product_type>Телевизоры</g:product_type>
+</item>
+<item>
 <g:id>IS7DC61B2E00</g:id>
 <title>Телевизор SAMSUNG QE55S95FAUXCE</title>
 <description>Партномер: QE55S95FAUXCE</description>
@@ -85035,6 +85521,20 @@
 <g:brand>Samsung</g:brand>
 <g:condition>new</g:condition>
 <g:mpn>QE50Q8FAAUXKZ</g:mpn>
+<g:google_product_category>Electronics &gt; Video &gt; Televisions</g:google_product_category>
+<g:product_type>Телевизоры</g:product_type>
+</item>
+<item>
+<g:id>ISA0A2F9B465</g:id>
+<title>Телевизор Samsung UE85U8000HUXCE</title>
+<description>Диагональ 85″</description>
+<link>https://b2b.isoft-shop.kz/televizory/tproduct/938966911654-televizor-samsung-ue85u8000huxce</link>
+<g:image_link>https://static.tildacdn.com/tila3238-3564-4037-a663-353130613566/ISA0A2F9B465_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>1119000 KZT</g:price>
+<g:brand>Samsung</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Video &gt; Televisions</g:google_product_category>
 <g:product_type>Телевизоры</g:product_type>
 </item>
@@ -85297,6 +85797,19 @@
 <g:product_type>Телевизоры</g:product_type>
 </item>
 <item>
+<g:id>IS03E1D1D13A</g:id>
+<title>Терминал сбора данных Honeywell CT32 (CT32-X0N-57S1FBG)</title>
+<description>Терминал сбора данных Honeywell CT32 (CT32-X0N-57S1FBG) (Honeywell)</description>
+<link>https://b2b.isoft-shop.kz/terminaly-sbora-dannyh/tproduct/412345527754-terminal-sbora-dannih-honeywell-ct32-ct3</link>
+<g:image_link>https://static.tildacdn.com/tila3831-3937-4838-b962-326339306234/IS03E1D1D13A_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>297270 KZT</g:price>
+<g:brand>Honeywell</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Терминалы сбора данных</g:product_type>
+</item>
+<item>
 <g:id>IS1070ABC199</g:id>
 <title>Терминал сбора данных Honeywell EDA5S (EDA5S-11AE64N21RK)</title>
 <description>Honeywell ScanPal EDA5S (EDA5S-11AE64N21RK) — терминал сбора данных на Android 11. Терминал сбора данных (ТСД) — защищённый мобильный компьютер для складского учёта, инвентаризации и приёмки товара со встроенным сканером штрихкодов. Диагональ экрана — 5,5 дюйма. Память: 4 ГБ оперативной и 64 ГБ встроенной (оперативная нужна для работы программ, встроенная хранит приложения и данные). Сканер: Honeywell S0703 Imager. Беспроводная связь: Wi-Fi, сотовая связь (WWAN), Bluetooth 5.1, NFC (Wi-Fi — беспроводная сеть; NFC — бесконтактная связь на расстоянии нескольких сантиметров; Bluetooth — связь с гарнитурой, принтером и другими устройствами). Ёмкость аккумулятора — 3060 мАч. Степень защиты — IP67. Первая цифра в обозначении IP — защита от пыли, вторая — защита от воды: чем цифра больше, тем защита выше. Подходит для торгового зала, логистики и складского учёта: приёмка, инвентаризация, сборка заказов. Разрешение экрана 1440 × 720 точек (HD); камеры 13 и 5 мегапикселей. Рассчитан на многократные падения с высоты 1,2 м на бетон (MIL-STD-810G); гарантия производителя — 1 год. Процессор Qualcomm Snapdragon SM6115 на 8 ядер (до 2,0 ГГц); сканер Honeywell S0703 для кодов 1D/2D.</description>
@@ -85462,6 +85975,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>396000 KZT</g:price>
 <g:brand>Ubiquiti</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Точки доступа Wi-Fi</g:product_type>
+</item>
+<item>
+<g:id>IS0EC8CD8958</g:id>
+<title>Wi-Fi точка доступа TP-Link EAP673</title>
+<description>Класс Wi-Fi AX5400 · Портов 1 · Wi-Fi 802.11a/b/g/n/ac/ax</description>
+<link>https://b2b.isoft-shop.kz/tochki-dostupa/tproduct/469932273234-wi-fi-tochka-dostupa-tp-link-eap673</link>
+<g:image_link>https://static.tildacdn.com/tila3439-6464-4161-b031-353866663238/IS0EC8CD8958_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>126000 KZT</g:price>
+<g:brand>TP-Link</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Точки доступа Wi-Fi</g:product_type>
@@ -86207,6 +86733,19 @@
 <g:additional_image_link>https://static.tildacdn.com/tild6531-3563-4339-b161-646238326434/473146634284_2.jpg</g:additional_image_link>
 <g:availability>in_stock</g:availability>
 <g:price>30000 KZT</g:price>
+<g:brand>TP-Link</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Точки доступа Wi-Fi</g:product_type>
+</item>
+<item>
+<g:id>IS709079FC3F</g:id>
+<title>Wi-Fi точка доступа TP-Link EAP653</title>
+<description>Класс Wi-Fi AX3000 · Портов 1 · Wi-Fi 802.11a/b/g/n/ac/ax</description>
+<link>https://b2b.isoft-shop.kz/tochki-dostupa/tproduct/690356075924-wi-fi-tochka-dostupa-tp-link-eap653</link>
+<g:image_link>https://static.tildacdn.com/tila3436-3466-4564-b062-633232343932/IS709079FC3F_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>92000 KZT</g:price>
 <g:brand>TP-Link</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -87458,6 +87997,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>121000 KZT</g:price>
 <g:brand>MikroTik</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Точки доступа Wi-Fi</g:product_type>
+</item>
+<item>
+<g:id>ISF579D3A578</g:id>
+<title>Беспроводная точка доступа Ubiquiti Wave-Nano</title>
+<description>Класс Wi-Fi AC800 · Портов 1 · Wi-Fi 802.11a/n/ac · Диапазон частот 5 ГГц</description>
+<link>https://b2b.isoft-shop.kz/tochki-dostupa/tproduct/321106615714-besprovodnaya-tochka-dostupa-ubiquiti-wa</link>
+<g:image_link>https://static.tildacdn.com/tila6563-3366-4539-b964-656265386664/ISF579D3A578_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>195000 KZT</g:price>
+<g:brand>Ubiquiti</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Точки доступа Wi-Fi</g:product_type>

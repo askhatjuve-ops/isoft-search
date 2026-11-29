@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-29 18:48">
+<yml_catalog date="2026-11-29 20:38">
 <shop>
 <name>iSoft</name>
 <company>iSoft</company>
@@ -1094,6 +1094,17 @@
 <vendor>NETAC</vendor>
 <vendorCode>IS2DE7BF7B22</vendorCode>
 <description>Интерфейс SATA III · Ёмкость 1 ТБ · Скорость записи 475 МБ/с · Скорость чтения 530 МБ/с · Форм-фактор 2.5″</description>
+</offer>
+<offer id="IS2E56B78581" available="true">
+<url>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/875137182944-ssd-ssd-nakopitel-netac-nt01sa500-480-s3</url>
+<price>48000</price>
+<currencyId>KZT</currencyId>
+<categoryId>615429773604</categoryId>
+<picture>https://static.tildacdn.com/tila3332-6263-4339-b037-396335393733/IS2E56B78581_1.jpg</picture>
+<name>Ssd SSD-накопитель Netac NT01SA500-480-S3X 480GB SATA</name>
+<vendor>NETAC</vendor>
+<vendorCode>IS2E56B78581</vendorCode>
+<description>Ёмкость 480 ГБ · Интерфейс SATA</description>
 </offer>
 <offer id="IS2E67720561" available="true">
 <url>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/956980708494-tverdotelnii-nakopitel-teamgroup-g50-tm8</url>
@@ -11717,6 +11728,17 @@
 <vendorCode>ISAAE59B5C56</vendorCode>
 <description>Интерфейс USB, RS-232 · Рабочая температура от 0 до 40 °С · Топология Линейно-интерактивный · Мощность 3000 ВА / 3000 Вт · Розеток 8 · Размещение Стоечный · Класс мощности 3 кВА · Форма выходного сигнала Чистая синусоида · Время переключения 4 мс · Типоразмер (U) 2U</description>
 </offer>
+<offer id="ISAB7FAE882B" available="true">
+<url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/523036556264-ibp-cyberpower-ols2000ert2ua</url>
+<price>292000</price>
+<currencyId>KZT</currencyId>
+<categoryId>622117808604</categoryId>
+<picture>https://static.tildacdn.com/tila3163-6663-4032-a235-396166346264/ISAB7FAE882B_1.jpg</picture>
+<name>ИБП CyberPower OLS2000ERT2Ua</name>
+<vendor>CyberPower</vendor>
+<vendorCode>ISAB7FAE882B</vendorCode>
+<description>ИБП CyberPower OLS2000ERT2Ua (CyberPower)</description>
+</offer>
 <offer id="ISAC2811BD5D" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/322251876074-ibp-svc-u-600</url>
 <price>39000</price>
@@ -16137,7 +16159,7 @@
 <name>IP видеокамера Dahua DH-IPC-HDBW2241RP-ZS-27135</name>
 <vendor>Dahua</vendor>
 <vendorCode>ISCAE8C01A8C</vendorCode>
-<description>Тип устройства IP-камера · Разрешение камеры 2 МП · Тип корпуса Купольная</description>
+<description>Тип устройства IP-камера · Тип корпуса Купольная · Разрешение камеры 2 МП</description>
 </offer>
 <offer id="ISCC69D10D22" available="true">
 <url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/478120068264-tsilindricheskaya-videokamera-dahua-dh-h</url>
@@ -26986,6 +27008,17 @@
 <vendor>Noname</vendor>
 <vendorCode>IS6A9ABBDD6B</vendorCode>
 <description>Вид роутера Корпоративный / проводной · Скорость портов 100 Мбит/с (Fast Ethernet) · Скорость 10/100 Мбит/с</description>
+</offer>
+<offer id="IS6AA0EEE265" available="true">
+<url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/648662055174-router-marshrutizator-vpn-tp-link-er7406</url>
+<price>50000</price>
+<currencyId>KZT</currencyId>
+<categoryId>424596428574</categoryId>
+<picture>https://static.tildacdn.com/tila6238-6334-4638-b163-653565386562/IS6AA0EEE265_1.jpg</picture>
+<name>Роутер Маршрутизатор VPN TP-Link ER7406</name>
+<vendor>TP-Link</vendor>
+<vendorCode>IS6AA0EEE265</vendorCode>
+<description>Роутер Маршрутизатор VPN TP-Link ER7406 (TP-Link)</description>
 </offer>
 <offer id="IS6AB5BC5FDA" available="true">
 <url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/697173818034-marshrutizator-3g4g-mobilnii-tp-link-m70</url>
@@ -45696,6 +45729,17 @@
 <vendorCode>ISD74EB70F81</vendorCode>
 <description>Тип устройства Наушники · Цвет Белый</description>
 </offer>
+<offer id="ISD79632C8A9" available="true">
+<url>https://b2b.isoft-shop.kz/naushniki/tproduct/192332068674-garnitura-hyperx-cloud-stinger-3-provodn</url>
+<price>53000</price>
+<currencyId>KZT</currencyId>
+<categoryId>813446092544</categoryId>
+<picture>https://static.tildacdn.com/tila3863-6565-4036-b761-366165613432/ISD79632C8A9_1.jpg</picture>
+<name>Гарнитура HyperX Cloud Stinger 3 проводная PC белая BS1T6AA</name>
+<vendor>HyperX</vendor>
+<vendorCode>ISD79632C8A9</vendorCode>
+<description>Тип подключения Проводное · Тип устройства Гарнитура · Цвет Белый</description>
+</offer>
 <offer id="ISD81C762D88" available="true">
 <url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/118735014304-naushniki-huawei-freearc-t0021-green-550</url>
 <price>63000</price>
@@ -47919,7 +47963,7 @@
 <name>Ноутбук DELL Pro 16 PC16255 210-BQPB, AMD Ryzen 5 PRO 230, 16GB, 512GB SSD, 16.0-inch FHD+, FgrPr, FHD, IR Cam, Mic, WLAN + BT, W11 Pro</name>
 <vendor>Dell</vendor>
 <vendorCode>IS91F17CECED</vendorCode>
-<description>Диагональ 16″ · Ёмкость 512 ГБ · Процессор AMD Ryzen 5 Pro 230 · Оперативная память 16 ГБ · Операционная система Windows 11 Pro · Подсветка клавиатуры есть · Камера IR · Семья ОС Windows 11 · Линейка процессора Ryzen 5</description>
+<description>Диагональ 16″ · Камера IR · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 Pro · Подсветка клавиатуры есть · Процессор AMD Ryzen 5 Pro 230 · Линейка процессора Ryzen 5 · Семья ОС Windows 11</description>
 </offer>
 <offer id="IS922DD740B2" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/210037477904-noutbuk-lenovo-v15-g5-irli5-13420h156-in</url>
@@ -63372,6 +63416,17 @@
 <vendorCode>ISBE83157ABE</vendorCode>
 <description>Неуправляемый: веб-интерфейса и настроек нет. Такой коммутатор работает сразу из коробки: включается в сеть и раздаёт её, настраивать в нём нечего. Восемь портов Ethernet 10/100 Мбит/с. Разъём RJ-45 — обычная витая пара, тот же коннектор, что у настольного компьютера. Запись вида 10/100 читается так: порт сам подстроится под скорость того, что в него включили, и берёт до 100 Мбит/с. Ещё два порта Ethernet 1000 Мбит/с. Камеры и точки доступа получают питание по сетевому кабелю (стандарт 802.3af/at, общий бюджет 80 Вт). PoE читается как питание по сети: данные и электричество идут по одному кабелю, и камере или точке доступа отдельная розетка на месте установки не нужна. Стандарт 802.3af отдаёт до 15,4 Вт на порт, 802.3at — до 30 Вт. Общее число делится на все порты сразу, поэтому взять его целиком может не каждое гнездо. Настольное исполнение.</description>
 </offer>
+<offer id="ISBFD3E093F5" available="true">
+<url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/886555435444-u-poe-adapter-30w-powers-unifi-poe-devic</url>
+<price>11000</price>
+<currencyId>KZT</currencyId>
+<categoryId>737078043964</categoryId>
+<picture>https://static.tildacdn.com/tila3365-3330-4339-a138-343063303062/ISBFD3E093F5_1.png</picture>
+<name>U-POE+ адаптер 30W powers UniFi PoE+ devices UBIQUITI ADAPTER 30W, REDUCE DEPENDENCY ON POE SWITCH POWER, CONTAINS RJ45 DATA INPUT</name>
+<vendor>Ubiquiti</vendor>
+<vendorCode>ISBFD3E093F5</vendorCode>
+<description>U-POE+ адаптер 30W powers UniFi PoE+ devices UBIQUITI ADAPTER 30W, REDUCE DEPENDENCY ON POE SWITCH POWER, CONTAINS RJ45 DATA INPUT (Ubiquiti)</description>
+</offer>
 <offer id="ISC03DEB9F26" available="true">
 <url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/932251511234-kommutator-bdcom-ies200-lstw1140p</url>
 <price>33000</price>
@@ -65780,7 +65835,7 @@
 <name>Системный блок Pulser Ryzen 5 7500F, 3.7 ГГц, B650, 32 ГБ ОЗУ, SSD 1 ТБ M.2, RTX 5060, 8 ГБ, без DVD, БП 600 Вт, монитор Sanc 27-inch</name>
 <vendor>Pulser</vendor>
 <vendorCode>IS05BA34C216</vendorCode>
-<description>Диагональ 27″ · Ёмкость 1 ТБ · Оперативная память 32 ГБ · Видеокарта RTX 5060</description>
+<description>Ёмкость 1 ТБ · Оперативная память 32 ГБ · Видеокарта RTX 5060 · Диагональ 27″</description>
 </offer>
 <offer id="IS06AB8BE0D3" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/761826515844-sistemnii-blok-pulser-core-i5-12400-25-g</url>
@@ -66643,7 +66698,7 @@
 <name>Системный блок Pulser Core i7-14700F, 2.1 ГГц, B760, 32 ГБ ОЗУ, SSD 1 ТБ M.2, RTX 5070, 12 ГБ, без DVD, БП 750 Вт</name>
 <vendor>Pulser</vendor>
 <vendorCode>ISD6A70EECDB</vendorCode>
-<description>Ёмкость 1 ТБ · Оперативная память 32 ГБ · Видеокарта RTX 5070 · Блок питания 750 Вт</description>
+<description>Блок питания 750 Вт · Видеокарта RTX 5070 · Ёмкость 1 ТБ · Оперативная память 32 ГБ</description>
 </offer>
 <offer id="ISD842AD5EB8" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/356646435964-sistemnii-blok-pulser-core-i7-14700f-21</url>

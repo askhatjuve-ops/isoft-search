@@ -1157,20 +1157,6 @@
 <g:product_type>SSD-накопители</g:product_type>
 </item>
 <item>
-<g:id>IS24857A1922</g:id>
-<title>Ssd SSD-накопитель Gigabyte G440E250G 250GB M.2 2280 PCIe 4.0x4</title>
-<description>Ёмкость 250 ГБ · Интерфейс PCIE 4.0 X4 · Форм-фактор M.2 2280 · Скорость чтения 3500 МБ/с · Скорость записи 1800 МБ/с</description>
-<link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/828639507534-ssd-ssd-nakopitel-gigabyte-g440e250g-250</link>
-<g:image_link>https://static.tildacdn.com/tila3637-3266-4861-a538-353266626438/IS24857A1922_1.jpg</g:image_link>
-<g:availability>in_stock</g:availability>
-<g:price>39000 KZT</g:price>
-<g:brand>Gigabyte</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
-<g:product_type>SSD-накопители</g:product_type>
-</item>
-<item>
 <g:id>IS2703189303</g:id>
 <title>NETAC SA500 2.5 SATAIII 3D NAND SSD 256GB, R/W up to 520/450MB/s</title>
 <description>Интерфейс SATA III · Ёмкость 256 ГБ · Скорость записи 450 МБ/с · Скорость чтения 520 МБ/с · Форм-фактор 2.5″ · В комплекте Краткое руководство пользователя</description>
@@ -1947,20 +1933,6 @@
 <g:additional_image_link>https://static.tildacdn.com/tild6238-3166-4533-b636-373464313739/826204185324_1.jpg</g:additional_image_link>
 <g:availability>in_stock</g:availability>
 <g:price>65000 KZT</g:price>
-<g:brand>Gigabyte</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
-<g:product_type>SSD-накопители</g:product_type>
-</item>
-<item>
-<g:id>IS83F747A2B0</g:id>
-<title>Ssd SSD-накопитель внутренний Gigabyte GSTFS31256GTND GP-GSTFS31256GTND</title>
-<description>Форм-фактор 2.5″ · Ёмкость 256 ГБ · Интерфейс SATA III · Скорость чтения 520 МБ/с · Скорость записи 500 МБ/с</description>
-<link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/494821217974-ssd-ssd-nakopitel-vnutrennii-gigabyte-gs</link>
-<g:image_link>https://static.tildacdn.com/tila3435-6361-4362-b963-653234333432/IS83F747A2B0_1.jpg</g:image_link>
-<g:availability>in_stock</g:availability>
-<g:price>26000 KZT</g:price>
 <g:brand>Gigabyte</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -3040,22 +3012,6 @@
 <g:additional_image_link>https://static.tildacdn.com/tild3036-6165-4133-b832-376132633835/907297970244_3.jpg</g:additional_image_link>
 <g:availability>in_stock</g:availability>
 <g:price>16000 KZT</g:price>
-<g:brand>NETAC</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
-<g:product_type>SSD-накопители</g:product_type>
-</item>
-<item>
-<g:id>ISF8766D4548</g:id>
-<title>NETAC SA500 2.5 SATAIII 3D NAND SSD 240GB, R/W up to 520/450MB/s</title>
-<description>Ёмкость 240 ГБ · Интерфейс SATA III · Скорость записи 450 МБ/с · Скорость чтения 520 МБ/с · Форм-фактор 2.5″</description>
-<link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/786131577534-netac-sa500-25-sataiii-3d-nand-ssd-240gb</link>
-<g:image_link>https://static.tildacdn.com/tild3136-3662-4661-b363-373834656565/907297970244.jpg</g:image_link>
-<g:additional_image_link>https://static.tildacdn.com/tild6563-3332-4234-b263-373136313939/907297970244_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://static.tildacdn.com/tild3036-6165-4133-b832-376132633835/907297970244_3.jpg</g:additional_image_link>
-<g:availability>in_stock</g:availability>
-<g:price>25000 KZT</g:price>
 <g:brand>NETAC</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -5843,6 +5799,21 @@
 <g:product_type>Блоки питания</g:product_type>
 </item>
 <item>
+<g:id>IS724B4A07A1</g:id>
+<title>Блок питания ATX Zalman, ZM850-GV3, 850W, 80 Plus Bronze, Modular</title>
+<description>Форм-фактор ATX · Мощность 850 Вт · Сертификат эффективности 80+ Bronze · Модульность Модульный · Класс мощности 700–850 Вт</description>
+<link>https://b2b.isoft-shop.kz/bloki-pitaniya/tproduct/777772637894-blok-pitaniya-atx-zalman-zm850-gv3-850w</link>
+<g:image_link>https://static.tildacdn.com/tila3539-3435-4838-a238-386432656531/777772637894_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6564-6261-4565-b530-363438353637/777772637894_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3065-3235-4063-a534-663139393731/777772637894_3.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>71000 KZT</g:price>
+<g:brand>Zalman</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Блоки питания</g:product_type>
+</item>
+<item>
 <g:id>IS7261927851</g:id>
 <title>Блок питания GamerStorm PF650X R-PF650X-HD0B-WGEU</title>
 <description>Сертификат эффективности 80+ Bronze · Мощность 650 Вт · Класс мощности 550–650 Вт · Форм-фактор ATX · Цвет Чёрный · Гарантия 3 года · Версия ATX ATX 2.x</description>
@@ -5896,6 +5867,21 @@
 <g:additional_image_link>https://static.tildacdn.com/tild3332-6266-4064-b464-326533336366/767946777264_2.jpg</g:additional_image_link>
 <g:availability>in_stock</g:availability>
 <g:price>39000 KZT</g:price>
+<g:brand>Zalman</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Блоки питания</g:product_type>
+</item>
+<item>
+<g:id>IS74E9097775</g:id>
+<title>Блок питания ATX Zalman ZM800-GV2SE, 800W, 80Plus Bronze</title>
+<description>Форм-фактор ATX · Мощность 800 Вт · Сертификат эффективности 80+ Bronze · Класс мощности 700–850 Вт</description>
+<link>https://b2b.isoft-shop.kz/bloki-pitaniya/tproduct/369232154464-blok-pitaniya-atx-zalman-zm800-gv2se-800</link>
+<g:image_link>https://static.tildacdn.com/tila6264-6666-4166-b134-633963373537/369232154464_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6562-6132-4136-b130-393666353435/369232154464_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6132-6664-4136-a435-646165393733/369232154464_3.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>40000 KZT</g:price>
 <g:brand>Zalman</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -6332,7 +6318,7 @@
 <item>
 <g:id>IS9B0476C55F</g:id>
 <title>Блок питания GamerStorm PK850D V2 R-PK850D-FF0B-WGEU-V2</title>
-<description>Блок питания GamerStorm PK850D V2 R-PK850D-FF0B-WGEU-V2 (Gamerstorm)</description>
+<description>Гарантия 5 лет · Мощность 850 Вт · Форм-фактор ATX · Сертификат эффективности 80+ Gold · Версия ATX ATX 3.1 · Цвет Чёрный</description>
 <link>https://b2b.isoft-shop.kz/bloki-pitaniya/tproduct/541087610254-blok-pitaniya-gamerstorm-pk850d-v2-r-pk8</link>
 <g:image_link>https://static.tildacdn.com/tila3833-6339-4634-b961-326533653664/541087610254_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila6665-6361-4962-a661-386565336539/541087610254_2.jpg</g:additional_image_link>
@@ -7187,7 +7173,7 @@
 <item>
 <g:id>ISD12F8C86E8</g:id>
 <title>Блок питания GamerStorm PK750D V2 R-PK750D-FF0B-WGEU-V2</title>
-<description>Блок питания GamerStorm PK750D V2 R-PK750D-FF0B-WGEU-V2 (Gamerstorm)</description>
+<description>Гарантия 5 лет · Мощность 750 Вт · Форм-фактор ATX · Сертификат эффективности 80+ Gold · Версия ATX ATX 3.1 · Цвет Чёрный</description>
 <link>https://b2b.isoft-shop.kz/bloki-pitaniya/tproduct/242457732574-blok-pitaniya-gamerstorm-pk750d-v2-r-pk7</link>
 <g:image_link>https://static.tildacdn.com/tila6237-6537-4361-a162-396639376463/242457732574_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila6162-6364-4464-a136-333930306330/242457732574_2.jpg</g:additional_image_link>
@@ -7330,19 +7316,6 @@
 <g:availability>in_stock</g:availability>
 <g:price>21000 KZT</g:price>
 <g:brand>Qudion</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Блоки питания</g:product_type>
-</item>
-<item>
-<g:id>ISD5F1F3AD2D</g:id>
-<title>Блок питания GamerStorm PF750X R-PF750X-HD0B-WGEU</title>
-<description>Гарантия 3 года · Мощность 750 Вт · Форм-фактор ATX · Сертификат эффективности 80+ Bronze · Версия ATX ATX 2.x · Цвет Чёрный</description>
-<link>https://b2b.isoft-shop.kz/bloki-pitaniya/tproduct/176925613494-blok-pitaniya-gamerstorm-pf750x-r-pf750x</link>
-<g:image_link>https://static.tildacdn.com/tila3335-3332-4063-a336-376263643963/ISD5F1F3AD2D_1.jpg</g:image_link>
-<g:availability>in_stock</g:availability>
-<g:price>28000 KZT</g:price>
-<g:brand>Gamerstorm</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Блоки питания</g:product_type>
@@ -7960,7 +7933,7 @@
 <g:additional_image_link>https://static.tildacdn.com/tild3135-6564-4135-a538-313735633666/965161078034_1.jpg</g:additional_image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3064-3937-4263-a434-636264626639/965161078034_2.jpg</g:additional_image_link>
 <g:availability>in_stock</g:availability>
-<g:price>282000 KZT</g:price>
+<g:price>289000 KZT</g:price>
 <g:brand>Palit</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -8278,7 +8251,7 @@
 <g:additional_image_link>https://static.tildacdn.com/tild3965-6330-4362-b230-383661313062/568241419194_1.jpg</g:additional_image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3839-3137-4466-a532-626265313737/568241419194_2.jpg</g:additional_image_link>
 <g:availability>in_stock</g:availability>
-<g:price>221000 KZT</g:price>
+<g:price>226000 KZT</g:price>
 <g:brand>Gigabyte</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -8641,7 +8614,7 @@
 <g:additional_image_link>https://static.tildacdn.com/tila3565-3533-4938-a336-303431313336/632062112374_2.jpg</g:additional_image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3931-6531-4335-a136-636532616564/632062112374_3.jpg</g:additional_image_link>
 <g:availability>in_stock</g:availability>
-<g:price>284000 KZT</g:price>
+<g:price>290000 KZT</g:price>
 <g:brand>Gigabyte</g:brand>
 <g:condition>new</g:condition>
 <g:mpn>GV-N3060WF2OC-12GD</g:mpn>
@@ -10951,7 +10924,7 @@
 <item>
 <g:id>IS1DD054F4D0</g:id>
 <title>Жёсткий диск Synology HAT3300-4T</title>
-<description>Форм-фактор 3.5″ · Ёмкость 4 ТБ · Класс ёмкости 3–4 ТБ</description>
+<description>Ёмкость 4 ТБ · Форм-фактор 3.5″ · Класс ёмкости 3–4 ТБ</description>
 <link>https://b2b.isoft-shop.kz/zhestkie-diski/tproduct/843305551534-zhyostkii-disk-synology-hat3300-4t</link>
 <g:image_link>https://static.tildacdn.com/stor6337-6236-4939-b331-376633623835/8860283f13c42525eb74df0d656d4694.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3262-6231-4033-a235-636634623861/843305551534_1.jpg</g:additional_image_link>
@@ -19600,20 +19573,6 @@
 <g:product_type>Камеры видеонаблюдения</g:product_type>
 </item>
 <item>
-<g:id>ISCAE8C01A8C</g:id>
-<title>IP видеокамера Dahua DH-IPC-HDBW2241RP-ZS-27135</title>
-<description>Тип устройства IP-камера · Разрешение камеры 2 МП · Тип корпуса Купольная</description>
-<link>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/467206477244-ip-videokamera-dahua-dh-ipc-hdbw2241rp-z</link>
-<g:image_link>https://static.tildacdn.com/stor3036-6362-4537-b134-623061653933/5a53aebb4e3efdd543ca2cb479674418.jpg</g:image_link>
-<g:additional_image_link>https://static.tildacdn.com/tild3332-6264-4363-a163-383164383263/467206477244_1.jpg</g:additional_image_link>
-<g:availability>in_stock</g:availability>
-<g:price>38000 KZT</g:price>
-<g:brand>Dahua</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Камеры видеонаблюдения</g:product_type>
-</item>
-<item>
 <g:id>ISCC69D10D22</g:id>
 <title>Цилиндрическая видеокамера Dahua DH-HAC-B1A21P-0280B</title>
 <description>Партномер: DH-HAC-B1A21P-0280B</description>
@@ -20253,7 +20212,7 @@
 <item>
 <g:id>IS1D4AB7AF28</g:id>
 <title>Карта памяти Dahua DHI-TF-C100/256GB 256GB</title>
-<description>Ёмкость 256 ГБ</description>
+<description>Ёмкость 256 ГБ · Форм-фактор microSD · Класс скорости C10, U3, V30</description>
 <link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/366720120104-karta-pamyati-dahua-dhi-tf-c100256gb-256</link>
 <g:image_link>https://static.tildacdn.com/tila6235-3466-4361-a461-313138396436/IS1D4AB7AF28_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -20477,7 +20436,7 @@
 <item>
 <g:id>IS61E37DC3C2</g:id>
 <title>Карта памяти Dahua DHI-TF-C100/128GB 128GB</title>
-<description>Ёмкость 128 ГБ</description>
+<description>Ёмкость 128 ГБ · Форм-фактор microSD · Класс скорости C10, U3, V30</description>
 <link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/883370800584-karta-pamyati-dahua-dhi-tf-c100128gb-128</link>
 <g:image_link>https://static.tildacdn.com/tila6334-6332-4037-a532-636334306366/IS61E37DC3C2_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -20784,7 +20743,7 @@
 <item>
 <g:id>ISD131E56446</g:id>
 <title>Карта памяти Dahua DHI-TF-C100/32GB 32GB</title>
-<description>Ёмкость 32 ГБ</description>
+<description>Ёмкость 32 ГБ · Форм-фактор microSD · Класс скорости C10, U1, V10</description>
 <link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/919116195484-karta-pamyati-dahua-dhi-tf-c10032gb-32gb</link>
 <g:image_link>https://static.tildacdn.com/tila3165-3461-4332-b139-303131336264/ISD131E56446_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -20798,7 +20757,7 @@
 <item>
 <g:id>ISD20773954F</g:id>
 <title>Карта памяти Dahua DHI-TF-C100/64GB 64GB</title>
-<description>Ёмкость 64 ГБ</description>
+<description>Ёмкость 64 ГБ · Форм-фактор microSD · Класс скорости C10, U3, V30</description>
 <link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/481421289024-karta-pamyati-dahua-dhi-tf-c10064gb-64gb</link>
 <g:image_link>https://static.tildacdn.com/tila3138-3335-4663-a438-393830353335/ISD20773954F_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -20857,7 +20816,7 @@
 <item>
 <g:id>ISE639CC3906</g:id>
 <title>Карта памяти Apacer AP128GMCSX10UB-RA 128GB</title>
-<description>Форм-фактор microSDXC · Ёмкость 128 ГБ · Класс скорости U1, V10, A1</description>
+<description>Ёмкость 128 ГБ · Форм-фактор microSDXC · Класс скорости U1, V10, A1</description>
 <link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/693790470154-karta-pamyati-apacer-ap128gmcsx10ub-ra-1</link>
 <g:image_link>https://static.tildacdn.com/stor3336-3262-4436-a261-643834653038/16225f06a845ba9fcb30845556d7530d.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild6162-6533-4863-b232-366535376537/693790470154_1.jpg</g:additional_image_link>
@@ -22113,6 +22072,20 @@
 <g:product_type>Клавиатуры</g:product_type>
 </item>
 <item>
+<g:id>IS4823A4E98A</g:id>
+<title>Клавиатура Rapoo V500PRO TM Yellow Blue</title>
+<description>Тип устройства клавиатура · Тип клавиатуры механическая · Подсветка RGB · Раскладка русская/английская · Материал Алюминий · Кнопок 104</description>
+<link>https://b2b.isoft-shop.kz/klaviatury/tproduct/448594695494-klaviatura-rapoo-v500pro-tm-yellow-blue</link>
+<g:image_link>https://static.tildacdn.com/tila6561-6330-4134-b466-383339643463/IS4823A4E98A_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>13000 KZT</g:price>
+<g:brand>Rapoo</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Keyboards</g:google_product_category>
+<g:product_type>Клавиатуры</g:product_type>
+</item>
+<item>
 <g:id>IS48AD0C26AA</g:id>
 <title>Клавиатура USB, Attack Shark M36HE, one-handed, Gateron magnetic switch, RGB, Starry White</title>
 <description>Тип устройства клавиатура · Подсветка RGB</description>
@@ -23346,6 +23319,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>22000 KZT</g:price>
 <g:brand>Acer</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Keyboards</g:google_product_category>
+<g:product_type>Клавиатуры</g:product_type>
+</item>
+<item>
+<g:id>IS7C7A158C56</g:id>
+<title>Клавиатура и мышь Rapoo 9320M Dark Grey</title>
+<description>Тип устройства комплект клавиатура и мышь · Тип клавиатуры мембранная · Раскладка русская/английская · Материал Алюминий, пластик · Разрешение сенсора 1600 dpi</description>
+<link>https://b2b.isoft-shop.kz/klaviatury/tproduct/716904136824-klaviatura-i-mish-rapoo-9320m-dark-grey</link>
+<g:image_link>https://static.tildacdn.com/tila6561-6564-4565-b230-333565663634/IS7C7A158C56_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>14000 KZT</g:price>
+<g:brand>Rapoo</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Keyboards</g:google_product_category>
@@ -26186,7 +26173,7 @@
 <item>
 <g:id>IS1513C55B12</g:id>
 <title>Компьютерный корпус HAVN HS 360 VGPU чёрный без Б/П HVN-CA-HS360-04</title>
-<description>Тип устройства Корпус · Цвет Чёрный</description>
+<description>Гарантия 1 год · Форм-фактор ATX · Цвет Чёрный · Тип устройства Корпус · Макс. длина видеокарты 433 мм · Макс. высота кулера 175 мм</description>
 <link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/994209803964-kompyuternii-korpus-havn-hs-360-vgpu-chy</link>
 <g:image_link>https://static.tildacdn.com/tila3435-6435-4164-b963-323964656139/994209803964_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3131-3437-4164-b138-626332376434/994209803964_2.jpg</g:additional_image_link>
@@ -26194,6 +26181,22 @@
 <g:availability>in_stock</g:availability>
 <g:price>130000 KZT</g:price>
 <g:brand>HAVN</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Корпуса</g:product_type>
+</item>
+<item>
+<g:id>IS1635F2D946</g:id>
+<title>Корпус Case ATX Midi-Tower Zalman P40 NAMU, (без БП), White</title>
+<description>Форм-фактор ATX · Цвет Белый</description>
+<link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/846209580984-korpus-case-atx-midi-tower-zalman-p40-na</link>
+<g:image_link>https://static.tildacdn.com/tila3832-6665-4339-a164-326563306463/846209580984_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3437-6339-4331-b766-386439396635/846209580984_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3964-3239-4065-b335-336165383162/846209580984_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3836-6335-4231-a432-353861343131/846209580984_4.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>70000 KZT</g:price>
+<g:brand>Zalman</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Корпуса</g:product_type>
@@ -26460,7 +26463,7 @@
 <item>
 <g:id>IS28598B94B0</g:id>
 <title>Компьютерный корпус Deepcool CH690 LCD без Б/П R-CH690LCD-BKNNA0D-G</title>
-<description>Тип устройства Корпус</description>
+<description>Гарантия 1 год · Форм-фактор ATX · Цвет Чёрный · Тип устройства Корпус · Макс. длина видеокарты 450 мм · Макс. высота кулера 182 мм · Интерфейс USB 3.1</description>
 <link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/319360269674-kompyuternii-korpus-deepcool-ch690-lcd-b</link>
 <g:image_link>https://static.tildacdn.com/tila6561-6261-4336-b236-336635326464/319360269674_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3264-3839-4262-b830-363631373134/319360269674_2.jpg</g:additional_image_link>
@@ -26811,9 +26814,25 @@
 <g:product_type>Корпуса</g:product_type>
 </item>
 <item>
+<g:id>IS38A05CA485</g:id>
+<title>Корпус Case ATX Midi-Tower Zalman P50 DS, (без БП), black</title>
+<description>Форм-фактор ATX · Цвет Чёрный</description>
+<link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/727029900954-korpus-case-atx-midi-tower-zalman-p50-ds</link>
+<g:image_link>https://static.tildacdn.com/tila6565-3030-4132-a638-666339666638/727029900954_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3261-3463-4235-b461-383834663432/727029900954_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6233-3163-4737-b165-356566313062/727029900954_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6361-3663-4236-b637-323539366564/727029900954_4.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>73000 KZT</g:price>
+<g:brand>Zalman</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Корпуса</g:product_type>
+</item>
+<item>
 <g:id>IS3C33F9B184</g:id>
 <title>Компьютерный корпус Deepcool CG330U 3F без Б/П R-CG330U3F-BKAGM3-G</title>
-<description>Тип устройства Корпус</description>
+<description>Гарантия 1 год · Форм-фактор Micro-ATX · Цвет Чёрный · Тип устройства Корпус · Макс. длина видеокарты 410 мм · Макс. высота кулера 176 мм · Интерфейс USB 3.0 / Type-C</description>
 <link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/828598354034-kompyuternii-korpus-deepcool-cg330u-3f-b</link>
 <g:image_link>https://static.tildacdn.com/tila3230-3936-4762-a561-323339663265/828598354034_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3364-3036-4632-a134-653130313634/828598354034_2.jpg</g:additional_image_link>
@@ -27212,6 +27231,22 @@
 <g:product_type>Корпуса</g:product_type>
 </item>
 <item>
+<g:id>IS56AE0B1895</g:id>
+<title>Корпус Case ATX Midi-Tower Zalman CHRONIX V2 White, (без БП), white CHRONIX White</title>
+<description>Форм-фактор ATX · Цвет Белый</description>
+<link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/948736426644-korpus-case-atx-midi-tower-zalman-chroni</link>
+<g:image_link>https://static.tildacdn.com/tila6363-3639-4862-b464-666364306536/948736426644_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6632-6330-4636-a663-396564373631/948736426644_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6565-6534-4766-b839-376331643565/948736426644_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6334-3436-4235-b164-363237623335/948736426644_4.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>35000 KZT</g:price>
+<g:brand>Zalman</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Корпуса</g:product_type>
+</item>
+<item>
 <g:id>IS571B616F2A</g:id>
 <title>Компьютерный корпус 1STPLAYER STEAMPUNK SP7 EMOTION VIEW Black без Б/П SP7-EV-BK</title>
 <description>Форм-фактор ATX · Цвет Чёрный · Макс. длина видеокарты 400 мм · Макс. высота кулера 185 мм · Тип устройства Корпус · Гарантия 1 год · Материал Сталь</description>
@@ -27392,6 +27427,22 @@
 <g:product_type>Корпуса</g:product_type>
 </item>
 <item>
+<g:id>IS60F612D49B</g:id>
+<title>Корпус Case ATX Midi-Tower Zalman P40 Prism Plus, (без БП), White</title>
+<description>Форм-фактор ATX · Цвет Белый</description>
+<link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/839119168774-korpus-case-atx-midi-tower-zalman-p40-pr</link>
+<g:image_link>https://static.tildacdn.com/tila6266-3863-4238-b135-646434653437/839119168774_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3532-3334-4263-b938-393336623731/839119168774_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3032-3265-4237-b561-313862623465/839119168774_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6233-6336-4264-a562-356334616336/839119168774_4.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>66000 KZT</g:price>
+<g:brand>Zalman</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Корпуса</g:product_type>
+</item>
+<item>
 <g:id>IS62A9FA4A46</g:id>
 <title>Компьютерный корпус Formula V Air Power G8 Cosmic Black без Б/П</title>
 <description>Форм-фактор ATX · Макс. длина видеокарты 420 мм · Макс. высота кулера 178 мм · Тип устройства Корпус · Гарантия 1 год · Цвет Чёрный</description>
@@ -27439,7 +27490,7 @@
 <item>
 <g:id>IS6520CE6F63</g:id>
 <title>Компьютерный корпус HAVN HS 360 чёрный без Б/П HVN-CA-HS360-02</title>
-<description>Тип устройства Корпус · Цвет Чёрный</description>
+<description>Гарантия 1 год · Форм-фактор ATX · Цвет Чёрный · Тип устройства Корпус · Макс. длина видеокарты 453 мм · Макс. высота кулера 175 мм</description>
 <link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/333862910764-kompyuternii-korpus-havn-hs-360-chyornii</link>
 <g:image_link>https://static.tildacdn.com/tila3064-3632-4435-a463-343234393832/333862910764_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3135-6662-4263-b535-326336323833/333862910764_2.jpg</g:additional_image_link>
@@ -27823,6 +27874,22 @@
 <g:product_type>Корпуса</g:product_type>
 </item>
 <item>
+<g:id>IS7B243861E7</g:id>
+<title>Корпус Case ATX Midi-Tower Zalman P40 NAMU, (без БП), black</title>
+<description>Форм-фактор ATX · Цвет Чёрный</description>
+<link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/145523668364-korpus-case-atx-midi-tower-zalman-p40-na</link>
+<g:image_link>https://static.tildacdn.com/tila3166-3464-4135-b665-303136613866/145523668364_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3636-3162-4636-b536-633434353430/145523668364_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3961-3636-4963-b065-323936636631/145523668364_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3538-3861-4665-a339-613236643066/145523668364_4.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>70000 KZT</g:price>
+<g:brand>Zalman</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Корпуса</g:product_type>
+</item>
+<item>
 <g:id>IS7C7F6CB0BD</g:id>
 <title>Компьютерный корпус Deepcool CG530U 4F WH без Б/П R-CG530U-WHAGA4-G</title>
 <description>Форм-фактор ATX · Макс. длина видеокарты 410 мм · Макс. высота кулера 160 мм · Тип устройства Корпус · Гарантия 1 год · Цвет Белый</description>
@@ -28025,7 +28092,7 @@
 <item>
 <g:id>IS8CCD735C40</g:id>
 <title>Компьютерный корпус HAVN HS 360 VGPU белый без Б/П HVN-CA-HS360-03</title>
-<description>Тип устройства Корпус · Цвет Белый</description>
+<description>Гарантия 1 год · Форм-фактор ATX · Цвет Белый · Тип устройства Корпус · Макс. длина видеокарты 433 мм · Макс. высота кулера 175 мм</description>
 <link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/240087515504-kompyuternii-korpus-havn-hs-360-vgpu-bel</link>
 <g:image_link>https://static.tildacdn.com/tila3737-3733-4231-a131-333437396564/240087515504_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila6561-6462-4563-a338-613565666663/240087515504_2.jpg</g:additional_image_link>
@@ -28179,6 +28246,22 @@
 <g:availability>in_stock</g:availability>
 <g:price>46000 KZT</g:price>
 <g:brand>Aerocool</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Корпуса</g:product_type>
+</item>
+<item>
+<g:id>IS94B1F53B01</g:id>
+<title>Корпус Case ATX Midi-Tower Zalman P60, (без БП), White</title>
+<description>Форм-фактор ATX · Цвет Белый</description>
+<link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/519485119934-korpus-case-atx-midi-tower-zalman-p60-be</link>
+<g:image_link>https://static.tildacdn.com/tila6334-6230-4363-a264-323131396239/519485119934_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3931-6537-4064-a434-346138363339/519485119934_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6434-6466-4338-b762-363934636137/519485119934_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3864-3336-4261-a162-363163306435/519485119934_4.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>79000 KZT</g:price>
+<g:brand>Zalman</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Корпуса</g:product_type>
@@ -28597,6 +28680,22 @@
 <g:availability>in_stock</g:availability>
 <g:price>45000 KZT</g:price>
 <g:brand>FSP</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Корпуса</g:product_type>
+</item>
+<item>
+<g:id>ISB0388B202B</g:id>
+<title>Корпус Case ATX Midi-Tower Zalman P50 DS, (без БП), White</title>
+<description>Форм-фактор ATX · Цвет Белый</description>
+<link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/652021159104-korpus-case-atx-midi-tower-zalman-p50-ds</link>
+<g:image_link>https://static.tildacdn.com/tila3163-3639-4339-b537-336535663966/652021159104_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6636-3330-4063-b039-303766646136/652021159104_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6162-3364-4166-b532-663534326265/652021159104_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3062-6137-4236-b162-333735306138/652021159104_4.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>73000 KZT</g:price>
+<g:brand>Zalman</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Корпуса</g:product_type>
@@ -29035,6 +29134,22 @@
 <g:product_type>Корпуса</g:product_type>
 </item>
 <item>
+<g:id>ISD2FFEA3CA6</g:id>
+<title>Корпус Case ATX Midi-Tower Zalman P60, (без БП), Black</title>
+<description>Форм-фактор ATX · Цвет Чёрный</description>
+<link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/671549092014-korpus-case-atx-midi-tower-zalman-p60-be</link>
+<g:image_link>https://static.tildacdn.com/tila3337-3137-4939-b137-643663316538/671549092014_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3766-6165-4965-b139-613437613733/671549092014_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3136-3138-4433-b334-376335393632/671549092014_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3763-3062-4432-b735-363439646238/671549092014_4.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>76000 KZT</g:price>
+<g:brand>Zalman</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Корпуса</g:product_type>
+</item>
+<item>
 <g:id>ISD31A977A00</g:id>
 <title>Компьютерный корпус Thermaltake Versa J23 TG без Б/П CA-1L6-00M1WN-00</title>
 <description>Форм-фактор ATX · Макс. длина видеокарты 310 мм · Макс. высота кулера 160 мм · Тип устройства Корпус · Гарантия 1 год · Интерфейс USB 3.0 · Материал Сталь</description>
@@ -29074,6 +29189,22 @@
 <g:availability>in_stock</g:availability>
 <g:price>38000 KZT</g:price>
 <g:brand>Formula V</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Корпуса</g:product_type>
+</item>
+<item>
+<g:id>ISD5B722C0E1</g:id>
+<title>Корпус Case ATX Midi-Tower Zalman P40 Prism Plus, (без БП), black</title>
+<description>Форм-фактор ATX · Цвет Чёрный</description>
+<link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/990448652594-korpus-case-atx-midi-tower-zalman-p40-pr</link>
+<g:image_link>https://static.tildacdn.com/tila3939-6630-4462-a131-306663636561/990448652594_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3235-6239-4137-b538-626136376137/990448652594_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3237-6633-4261-b331-653332393338/990448652594_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3138-3464-4838-b236-656266306333/990448652594_4.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>60000 KZT</g:price>
+<g:brand>Zalman</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Корпуса</g:product_type>
@@ -31862,7 +31993,7 @@
 <item>
 <g:id>IS29D719CF60</g:id>
 <title>Роутер Маршрутизатор VPN TP-Link ER706W</title>
-<description>Класс Wi-Fi AX3000 · Сотовая связь LTE · Портов 1</description>
+<description>Класс Wi-Fi AX3000 · Сотовая связь LTE · Портов 1 · Wi-Fi Wi-Fi 6</description>
 <link>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/989678310374-router-marshrutizator-vpn-tp-link-er706w</link>
 <g:image_link>https://static.tildacdn.com/tila3335-3632-4731-b731-346565333233/IS29D719CF60_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -39202,7 +39333,7 @@
 <item>
 <g:id>IS2D364760DD</g:id>
 <title>Монитор Xiaomi Gaming Monitor G25i 2026 24.5-inch P25FEB-RGGL</title>
-<description>Диагональ 24,5″ · Частота обновления 240 Гц · Время отклика 1 мс · Яркость 400 кд/м² · Тип матрицы Fast IPS · Соотношение сторон 16:9 · Угол обзора 178° · Размер экрана 24,5–26,5″</description>
+<description>Диагональ 24,5″ · Размер экрана 24,5–26,5″ · Яркость 400 кд/м² · Соотношение сторон 16:9 · Угол обзора 178° · Тип матрицы Fast IPS · Частота обновления 240 Гц · Время отклика 1 мс</description>
 <link>https://b2b.isoft-shop.kz/monitory/tproduct/871383335574-monitor-xiaomi-gaming-monitor-g25i-2026</link>
 <g:image_link>https://static.tildacdn.com/tila3562-3062-4732-b339-643761356337/871383335574_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3130-3632-4263-a564-663166333037/871383335574_2.jpg</g:additional_image_link>
@@ -41449,6 +41580,22 @@
 <g:product_type>Мониторы</g:product_type>
 </item>
 <item>
+<g:id>ISB08FD69941</g:id>
+<title>Монитор Samsung 24-inch Essential Monitor G3 LS24HG320EIXCI</title>
+<description>Диагональ 24″ · Размер экрана 23–24″</description>
+<link>https://b2b.isoft-shop.kz/monitory/tproduct/392574346434-monitor-samsung-24-inch-essential-monito</link>
+<g:image_link>https://static.tildacdn.com/tila3330-3965-4863-b836-616461613337/392574346434_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3938-3164-4330-a230-303534396161/392574346434_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3930-3537-4363-a662-626262656534/392574346434_3.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>85000 KZT</g:price>
+<g:brand>Samsung</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Video &gt; Computer Monitors</g:google_product_category>
+<g:product_type>Мониторы</g:product_type>
+</item>
+<item>
 <g:id>ISB0AF95FF75</g:id>
 <title>Монитор iiyama 21.5-inch T2252MSC-B2AG</title>
 <description>Диагональ 21,5″ · Размер экрана до 22″ · Разрешение 1920×1080 · Яркость 250 кд/м² · Соотношение сторон 16:9 · Контрастность 1000:1 · Угол обзора 178° · VESA 100×100 · Тип матрицы IPS · Частота обновления 100 Гц</description>
@@ -41636,7 +41783,7 @@
 <item>
 <g:id>ISBDF0F6ECCA</g:id>
 <title>Монитор iiyama ProGraphic HB3201UHSNP-B1 32-inch</title>
-<description>Диагональ 32″ · Разрешение 3840×2160 · Частота обновления 60 Гц · Время отклика 4 мс · Яркость 450 кд/м² · Тип матрицы IPS · Соотношение сторон 16:9 · VESA 100×100 · Контрастность 3000:1 · Угол обзора 178°</description>
+<description>Диагональ 32″ · Размер экрана 31,5–32″ · Яркость 450 кд/м² · Соотношение сторон 16:9 · Контрастность 3000:1 · Угол обзора 178° · Тип матрицы IPS · Частота обновления 60 Гц · Время отклика 4 мс · Разрешение 3840×2160</description>
 <link>https://b2b.isoft-shop.kz/monitory/tproduct/500790443104-monitor-iiyama-prographic-hb3201uhsnp-b1</link>
 <g:image_link>https://static.tildacdn.com/stor3361-6566-4136-b836-383637356332/d91fe35d62ac6b55dcf382a25dd76aac.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3939-3939-4463-b165-656532366565/500790443104.jpg</g:additional_image_link>
@@ -42248,7 +42395,7 @@
 <item>
 <g:id>ISD4B06C8F53</g:id>
 <title>Монитор LG 27G440A-B.ARUZ 27-inch/IPS/FHD/240Hz/1ms/HDMI/DP/HAS</title>
-<description>Диагональ 27″ · Разрешение 1920×1080 · Частота обновления 240 Гц · Время отклика 1 мс · Тип матрицы IPS · Размер экрана 27–29″</description>
+<description>Время отклика 1 мс · Диагональ 27″ · Разрешение 1920×1080 · Тип матрицы IPS · Частота обновления 240 Гц · Размер экрана 27–29″</description>
 <link>https://b2b.isoft-shop.kz/monitory/tproduct/990430715034-monitor-lg-27g440a-baruz-27-inchipsfhd24</link>
 <g:image_link>https://static.tildacdn.com/stor6337-6132-4263-a266-626666636565/c37f719a24289a7f41fe4dfc10ffd23b.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild6239-3463-4162-b266-616266663963/990430715034_1.jpg</g:additional_image_link>
@@ -43384,6 +43531,23 @@
 <g:product_type>Моноблоки</g:product_type>
 </item>
 <item>
+<g:id>IS0D6A85C0BC</g:id>
+<title>Моноблок PULSER C2700261D 23.8-inch FHD/IPS/Core i3-14100-3.5GHz/RAM 16GB/SSD 1TB (M.2)/no DVD</title>
+<description>Диагональ 23,8″ · Оперативная память 16 ГБ · Тип матрицы IPS</description>
+<link>https://b2b.isoft-shop.kz/monobloki/tproduct/914422174874-monoblok-pulser-c2700261d-238-inch-fhdip</link>
+<g:image_link>https://static.tildacdn.com/tila3436-3061-4139-a665-353363666637/399321727144_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3339-3438-4437-b930-653933303561/708930335704_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6433-3139-4436-a362-653336636437/708930335704_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6263-3439-4535-b666-323233633732/708930335704_4.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>410000 KZT</g:price>
+<g:brand>Pulser</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+<g:product_type>Моноблоки</g:product_type>
+</item>
+<item>
 <g:id>IS1478607237</g:id>
 <title>Моноблок HP D6QR1EA OmniStudio All-in-One Desktop 27-cu0025ci PC</title>
 <description>Диагональ 27″ · Разрешение 1920×1080 · Тип матрицы IPS · Частота обновления 100 Гц · Операционная система без ОС · Камера FHD · Линейка процессора Core 5 · Процессор Intel Core 5 210H · Оперативная память 16 ГБ · Bluetooth 5.4</description>
@@ -43438,6 +43602,24 @@
 <g:availability>in_stock</g:availability>
 <g:price>531000 KZT</g:price>
 <g:brand>ASUS</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+<g:product_type>Моноблоки</g:product_type>
+</item>
+<item>
+<g:id>IS241EC277CA</g:id>
+<title>Моноблок PULSER C2700261D 23.8-inch FHD/IPS/Core i3-14100-3.5GHz/RAM 16GB/SSD 512GB (M.2)/no DVD</title>
+<description>Диагональ 23,8″ · Оперативная память 16 ГБ · Тип матрицы IPS</description>
+<link>https://b2b.isoft-shop.kz/monobloki/tproduct/831775036244-monoblok-pulser-c2700261d-238-inch-fhdip</link>
+<g:image_link>https://static.tildacdn.com/tila3165-6361-4438-b938-363037373538/831775036244_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6132-3162-4731-a365-353063636638/831775036244_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6434-6230-4131-a136-663762633638/831775036244_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3638-6535-4665-a537-353761373234/831775036244_4.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6438-3634-4137-a566-633566646432/831775036244_5.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>385000 KZT</g:price>
+<g:brand>Pulser</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
@@ -43897,6 +44079,23 @@
 <g:availability>in_stock</g:availability>
 <g:price>397000 KZT</g:price>
 <g:brand>WINTEK</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+<g:product_type>Моноблоки</g:product_type>
+</item>
+<item>
+<g:id>ISB7E8C41D27</g:id>
+<title>Моноблок PULSER C2700261D 23.8-inch FHD/IPS/Core i5-14400-2.5GHz/RAM 16GB/SSD 1TB (M.2)/no DVD</title>
+<description>Диагональ 23,8″ · Процессор Core i5-14400 · Оперативная память 16 ГБ · Тип матрицы IPS · Линейка процессора Core i5</description>
+<link>https://b2b.isoft-shop.kz/monobloki/tproduct/100146378954-monoblok-pulser-c2700261d-238-inch-fhdip</link>
+<g:image_link>https://static.tildacdn.com/tila3436-3061-4139-a665-353363666637/399321727144_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3339-3438-4437-b930-653933303561/708930335704_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6433-3139-4436-a362-653336636437/708930335704_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6263-3439-4535-b666-323233633732/708930335704_4.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>449000 KZT</g:price>
+<g:brand>Pulser</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
@@ -45370,6 +45569,20 @@
 <g:product_type>Мыши</g:product_type>
 </item>
 <item>
+<g:id>IS2429AA80D4</g:id>
+<title>Компьютерная мышь Genius NX-7005 White</title>
+<description>Гарантия 1 год · Цвет Белый · Тип устройства мышь · Материал Пластик · Кнопок 3 · Разрешение сенсора 1200 dpi · Тип сенсора Оптический</description>
+<link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/196519276114-kompyuternaya-mish-genius-nx-7005-white</link>
+<g:image_link>https://static.tildacdn.com/tila6265-3664-4062-b262-666330656438/IS2429AA80D4_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>4500 KZT</g:price>
+<g:brand>Genius</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
+<g:product_type>Мыши</g:product_type>
+</item>
+<item>
 <g:id>IS246A3476AA</g:id>
 <title>Компьютерная мышь Genius Scorpion M300</title>
 <description>Тип устройства мышь · Подключение Проводное · Тип сенсора Оптический · Цвет Чёрный · Разрешение сенсора 2400 dpi · Гарантия 1 год · Длина кабеля 1,8 м · Назначение Игровая · Подсветка RGB</description>
@@ -45485,6 +45698,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>13000 KZT</g:price>
 <g:brand>AJAZZ</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
+<g:product_type>Мыши</g:product_type>
+</item>
+<item>
+<g:id>IS2A0CCE5F0C</g:id>
+<title>Компьютерная мышь Rapoo M100 Silent</title>
+<description>Гарантия 1 год · Цвет Серый · Тип устройства мышь · Материал Пластик · Кнопок 3 · Разрешение сенсора 1300 dpi · Подключение Беспроводное</description>
+<link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/622891637944-kompyuternaya-mish-rapoo-m100-silent</link>
+<g:image_link>https://static.tildacdn.com/tila6462-3937-4566-b334-323132643665/IS2A0CCE5F0C_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>5000 KZT</g:price>
+<g:brand>Rapoo</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
@@ -45998,6 +46225,20 @@
 <g:product_type>Мыши</g:product_type>
 </item>
 <item>
+<g:id>IS37A43A8A4E</g:id>
+<title>Компьютерная мышь Genius DX-125S чёрная DX-125S, USB Black</title>
+<description>Гарантия 1 год · Цвет Чёрный · Тип устройства мышь · Кнопок 3 · Разрешение сенсора 1200 dpi · Подключение Проводное · Длина кабеля 150 см</description>
+<link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/351416057764-kompyuternaya-mish-genius-dx-125s-chyorn</link>
+<g:image_link>https://static.tildacdn.com/tila3835-6131-4635-b838-323535623236/IS37A43A8A4E_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>2400 KZT</g:price>
+<g:brand>Genius</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
+<g:product_type>Мыши</g:product_type>
+</item>
+<item>
 <g:id>IS37FD83B9B1</g:id>
 <title>Компьютерная мышь Rapoo M308 Silent Blue</title>
 <description>Тип устройства мышь · Подключение Беспроводное · Тип сенсора Оптический · Цвет Синий · Разрешение сенсора 2400 dpi · Кнопок 7 · Гарантия 1 год · Подсветка Нет · Материал Пластик</description>
@@ -46452,6 +46693,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>800 KZT</g:price>
 <g:brand>XG</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
+<g:product_type>Мыши</g:product_type>
+</item>
+<item>
+<g:id>IS475D2E9116</g:id>
+<title>Компьютерная мышь Genius Ergo 8100S Iron Grey</title>
+<description>Гарантия 1 год · Цвет Серый · Тип устройства мышь · Подсветка Нет · Материал Пластик · Разрешение сенсора 1600 dpi · Подключение Беспроводное</description>
+<link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/532173170854-kompyuternaya-mish-genius-ergo-8100s-iro</link>
+<g:image_link>https://static.tildacdn.com/tila3739-3730-4663-b462-333232653765/IS475D2E9116_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>6100 KZT</g:price>
+<g:brand>Genius</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
@@ -48376,6 +48631,20 @@
 <g:product_type>Мыши</g:product_type>
 </item>
 <item>
+<g:id>IS82938F5B6A</g:id>
+<title>Компьютерная мышь Rapoo M160 Silent</title>
+<description>Гарантия 1 год · Цвет Чёрный · Тип устройства мышь · Кнопок 3 · Разрешение сенсора 1300 dpi · Тип сенсора Оптический</description>
+<link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/894677738164-kompyuternaya-mish-rapoo-m160-silent</link>
+<g:image_link>https://static.tildacdn.com/tila3866-3161-4163-a561-666566323563/IS82938F5B6A_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>4200 KZT</g:price>
+<g:brand>Rapoo</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
+<g:product_type>Мыши</g:product_type>
+</item>
+<item>
 <g:id>IS82D9B30222</g:id>
 <title>Мышь Logitech B100, optical, 2+1 buttons, USB, [910-003357], black</title>
 <description>Тип устройства мышь · Цвет Чёрный · Подключение Проводное · Тип сенсора Оптический · Кнопок 3</description>
@@ -48646,6 +48915,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>27000 KZT</g:price>
 <g:brand>Lenovo</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
+<g:product_type>Мыши</g:product_type>
+</item>
+<item>
+<g:id>IS8BE593A27E</g:id>
+<title>Компьютерная мышь Genius NX-7015 ROSY BROWN</title>
+<description>Гарантия 1 год · Цвет Комбинированный · Тип устройства мышь · Материал Пластик · Кнопок 3 · Разрешение сенсора 1600 dpi · Тип сенсора Оптический</description>
+<link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/125495373664-kompyuternaya-mish-genius-nx-7015-rosy-b</link>
+<g:image_link>https://static.tildacdn.com/tila3736-6430-4930-a366-633739633130/IS8BE593A27E_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>5000 KZT</g:price>
+<g:brand>Genius</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
@@ -48980,6 +49263,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>20000 KZT</g:price>
 <g:brand>Rapoo</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
+<g:product_type>Мыши</g:product_type>
+</item>
+<item>
+<g:id>IS94333D82A9</g:id>
+<title>Компьютерная мышь Genius NX-7015 Iron Gray</title>
+<description>Гарантия 1 год · Цвет Серый · Тип устройства мышь · Материал Пластик · Кнопок 3 · Разрешение сенсора 1600 dpi · Тип сенсора Оптический</description>
+<link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/304271802234-kompyuternaya-mish-genius-nx-7015-iron-g</link>
+<g:image_link>https://static.tildacdn.com/tila3635-3739-4333-b730-343666393236/IS94333D82A9_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>5200 KZT</g:price>
+<g:brand>Genius</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
@@ -49480,6 +49777,20 @@
 <g:product_type>Мыши</g:product_type>
 </item>
 <item>
+<g:id>ISA53621C4BB</g:id>
+<title>Компьютерная мышь Genius DX-120 синяя DX-120, USB Blue</title>
+<description>Гарантия 1 год · Цвет Синий · Тип устройства мышь · Материал Пластик · Кнопок 3 · Разрешение сенсора 1000 dpi · Тип сенсора Оптический · Длина кабеля 1,5 м</description>
+<link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/801527049744-kompyuternaya-mish-genius-dx-120-sinyaya</link>
+<g:image_link>https://static.tildacdn.com/tila3666-6366-4435-b039-386466336166/ISA53621C4BB_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>2200 KZT</g:price>
+<g:brand>Genius</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
+<g:product_type>Мыши</g:product_type>
+</item>
+<item>
 <g:id>ISA5798A479F</g:id>
 <title>Мышь Defender Hit MB-601 B, USB, Optical 800-1200 dpi, (52601)</title>
 <description>Тип устройства мышь · Подключение Проводное · Тип сенсора Оптический · Цвет Чёрный · Разрешение сенсора 1200 dpi · Кнопок 4 · Длина кабеля 1,5 м · Назначение Игровая</description>
@@ -49870,7 +50181,7 @@
 <item>
 <g:id>ISAF4E5ACD87</g:id>
 <title>Мышь LOGITECH G PRO X SUPERLIGHT 2 LIGHTSPEED Gaming Mouse - BLACK - 2.4GHZ - EER2</title>
-<description>Тип устройства мышь · Подключение Беспроводное · Назначение Игровая · Цвет Чёрный · Гарантия 2 года</description>
+<description>Тип устройства мышь · Цвет Чёрный · Гарантия 2 года · Подключение Беспроводное · Назначение Игровая</description>
 <link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/636144027414-mish-logitech-g-pro-x-superlight-2-light</link>
 <g:image_link>https://static.tildacdn.com/tild6531-6233-4834-b466-633339383064/885669240314.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild6432-6233-4338-a261-323038626135/885669240314_2.jpg</g:additional_image_link>
@@ -50153,6 +50464,20 @@
 <g:brand>HP</g:brand>
 <g:condition>new</g:condition>
 <g:mpn>265D9A6_1шт</g:mpn>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
+<g:product_type>Мыши</g:product_type>
+</item>
+<item>
+<g:id>ISB81EF3F69C</g:id>
+<title>Компьютерная мышь Genius NX-8006S Black</title>
+<description>Гарантия 1 год · Цвет Чёрный · Тип устройства мышь · Материал Пластик · Кнопок 3 · Разрешение сенсора 1600 dpi · Тип сенсора Оптический · Подключение Беспроводное</description>
+<link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/633953391134-kompyuternaya-mish-genius-nx-8006s-black</link>
+<g:image_link>https://static.tildacdn.com/tila3430-3263-4539-a231-303131363866/ISB81EF3F69C_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>4400 KZT</g:price>
+<g:brand>Genius</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
 <g:product_type>Мыши</g:product_type>
 </item>
@@ -51151,7 +51476,7 @@
 <item>
 <g:id>ISDBB356536E</g:id>
 <title>Мышь LOGITECH M190 Wireless Mouse - MID GREY</title>
-<description>Тип устройства мышь · Подключение Беспроводное · Кнопок 3 · Цвет Серый · Гарантия 2 года · В комплекте USB-приёмник, документация</description>
+<description>В комплекте USB-приёмник, документация · Тип устройства мышь · Гарантия 2 года · Цвет Серый · Подключение Беспроводное · Кнопок 3</description>
 <link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/532991130164-mish-logitech-m190-wireless-mouse-mid-gr</link>
 <g:image_link>https://static.tildacdn.com/tild6166-3365-4131-b061-326563613938/532991130164.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild6433-6330-4636-b837-316233333734/532991130164_2.jpg</g:additional_image_link>
@@ -52128,6 +52453,20 @@
 <g:additional_image_link>https://static.tildacdn.com/tild3761-3434-4335-a165-623039346463/781165143124_2.jpg</g:additional_image_link>
 <g:availability>in_stock</g:availability>
 <g:price>4700 KZT</g:price>
+<g:brand>Rapoo</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Mice &amp; Trackballs</g:google_product_category>
+<g:product_type>Мыши</g:product_type>
+</item>
+<item>
+<g:id>ISFAFB39D276</g:id>
+<title>Компьютерная мышь Rapoo M200 Silent</title>
+<description>Гарантия 1 год · Цвет Чёрный · Тип устройства мышь · Материал Пластик · Кнопок 3 · Разрешение сенсора 1300 dpi · Подключение Беспроводное</description>
+<link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/184937432284-kompyuternaya-mish-rapoo-m200-silent</link>
+<g:image_link>https://static.tildacdn.com/tila3164-3339-4430-b230-613466613065/ISFAFB39D276_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>4600 KZT</g:price>
 <g:brand>Rapoo</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -53632,21 +53971,6 @@
 <g:product_type>Наушники и гарнитуры</g:product_type>
 </item>
 <item>
-<g:id>IS57F24DF88D</g:id>
-<title>Гарнитура Jabra Engage 40 - (Inline Link) USB-C UC Stereo 4099-413-299</title>
-<description>Интерфейс USB-C · Тип устройства Гарнитура · Звучание Стерео</description>
-<link>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/682615196624-garnitura-jabra-engage-40-inline-link-us</link>
-<g:image_link>https://static.tildacdn.com/stor6162-3461-4466-a239-373564653231/c4223c05024895cc778a4013b16c9422.jpg</g:image_link>
-<g:additional_image_link>https://static.tildacdn.com/tild3038-3039-4633-b235-396361363263/682615196624_1.jpg</g:additional_image_link>
-<g:additional_image_link>https://static.tildacdn.com/tild6631-3661-4832-a339-393262636464/682615196624_2.jpg</g:additional_image_link>
-<g:availability>in_stock</g:availability>
-<g:price>86000 KZT</g:price>
-<g:brand>Jabra</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Наушники и гарнитуры</g:product_type>
-</item>
-<item>
 <g:id>IS595AB11CC7</g:id>
 <title>Наушники Baseus Bass BF1 Lite Open-Ear True Earbuds Starlight Off-White A0102E03</title>
 <description>Тип устройства Наушники · Цвет Белый · Интерфейс USB-C</description>
@@ -53798,19 +54122,6 @@
 <g:availability>in_stock</g:availability>
 <g:price>30000 KZT</g:price>
 <g:brand>JBL</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Наушники и гарнитуры</g:product_type>
-</item>
-<item>
-<g:id>IS66263ECE42</g:id>
-<title>Гарнитура Jabra Evolve2 85 Link380a UC стерео чёрная 28599-989-999</title>
-<description>Тип устройства Гарнитура · Цвет Чёрный · Интерфейс USB-A · Звучание Стерео</description>
-<link>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/648080261924-garnitura-jabra-evolve2-85-link380a-uc-s</link>
-<g:image_link>https://static.tildacdn.com/tild6136-3539-4165-b161-383365303833/IS66263ECE42_1.jpg</g:image_link>
-<g:availability>in_stock</g:availability>
-<g:price>194000 KZT</g:price>
-<g:brand>Jabra</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Наушники и гарнитуры</g:product_type>
@@ -54459,7 +54770,7 @@
 <item>
 <g:id>IS910C098EDE</g:id>
 <title>LOGITECH HEADSET PC - G321 - WHITE - 2.4GHZ/BT - EMEA28i-935</title>
-<description>Цвет Белый · Тип подключения Беспроводное</description>
+<description>Тип подключения Беспроводное · Цвет Белый</description>
 <link>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/296703828534-logitech-headset-pc-g321-white-24ghzbt-e</link>
 <g:image_link>https://static.tildacdn.com/tila3230-6334-4739-a432-386531356135/IS910C098EDE_1.png</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -56839,6 +57150,24 @@
 <g:product_type>Ноутбуки</g:product_type>
 </item>
 <item>
+<g:id>IS199B89715F</g:id>
+<title>Ноутбук MSI Cyborg 17 B13WFKG-480XKZY, Core i5-13420H-2.1/512GB SSD/16G/RTX5060-8Gb/17.3-inchFHD-144Hz/Dos</title>
+<description>Диагональ 17,3″ · Разрешение 1920×1080 · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Видеокарта RTX 5060 · Операционная система без ОС · Частота обновления 144 Гц · Семья ОС Без ОС · Линейка процессора Core i5</description>
+<link>https://b2b.isoft-shop.kz/noutbuki/tproduct/300905754394-noutbuk-msi-cyborg-17-b13wfkg-480xkzy-co</link>
+<g:image_link>https://static.tildacdn.com/tila3436-6366-4631-b533-393435363461/300905754394_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3165-6138-4762-b937-333566376362/300905754394_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3837-3032-4862-b665-353666613930/300905754394_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6535-3035-4831-b936-303765333239/300905754394_4.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3661-3430-4664-b461-323536616639/300905754394_5.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>1012000 KZT</g:price>
+<g:brand>MSI</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
+<g:product_type>Ноутбуки</g:product_type>
+</item>
+<item>
 <g:id>IS1D6F2BC0A2</g:id>
 <title>Ноутбук MacBook APPLE AIR, 13-INCH, SILVER, MODEL A3449, M5 CHIP WITH 10C CPU, 16GB, 512GB, SSD, TWO THUNDERBOLT 4 PORTS, TOUCH ID</title>
 <description>Ёмкость 512 ГБ · Диагональ 13,6″ · Разрешение 2560×1664 · Видеокарта Встроенная · Оперативная память 16 ГБ · Операционная система macOS · Процессор Apple M5 · Накопитель 512 ГБ · Тип матрицы IPS · В комплекте Адаптер питания USB-C, кабель USB-C на MagSafe 3 (2 м)</description>
@@ -56931,6 +57260,24 @@
 <g:availability>in_stock</g:availability>
 <g:price>821000 KZT</g:price>
 <g:brand>HP</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
+<g:product_type>Ноутбуки</g:product_type>
+</item>
+<item>
+<g:id>IS2A736E9A8A</g:id>
+<title>Ноутбук MSI Cyborg 15 Max C13WFO-885XKZY, Core i7-13620H-2.4/512GB SSD/16G/RTX5060-8Gb/15.6-inchFHD-144Hz/Dos</title>
+<description>Диагональ 15,6″ · Разрешение 1920×1080 · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Видеокарта RTX 5060 · Операционная система без ОС · Частота обновления 144 Гц · Семья ОС Без ОС · Линейка процессора Core i7</description>
+<link>https://b2b.isoft-shop.kz/noutbuki/tproduct/893740802704-noutbuk-msi-cyborg-15-max-c13wfo-885xkzy</link>
+<g:image_link>https://static.tildacdn.com/tila6465-3761-4435-b761-323161343235/893740802704_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6338-3965-4738-a634-306465303431/893740802704_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6633-3834-4261-a635-346438616335/893740802704_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3865-3135-4230-b764-313862616632/893740802704_4.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3738-6436-4938-b662-386266303134/893740802704_5.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>945000 KZT</g:price>
+<g:brand>MSI</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
@@ -57405,7 +57752,7 @@
 <item>
 <g:id>IS42C5FB64E8</g:id>
 <title>Ноутбук Lenovo ThinkPad T14s G6/Ultra 7 258V/14-inch WUXGA /W11P64/32GB/512GB SSD/FPR/5MP RGB+IR/3YR/Backlit 21QX00Q3FW</title>
-<description>Диагональ 14″ · Разрешение 1920×1200 · Ёмкость 512 ГБ · Процессор Intel Core Ultra 7 258V · Оперативная память 32 ГБ · Накопитель 512 ГБ · Операционная система Windows 11 Pro · Камера IR + 5 Мп · Семья ОС Windows 11 · Линейка процессора Core Ultra 7</description>
+<description>Диагональ 14″ · Камера IR + 5 Мп · Ёмкость 512 ГБ · Оперативная память 32 ГБ · Операционная система Windows 11 Pro · Линейка процессора Core Ultra 7 · Семья ОС Windows 11 · Процессор Intel Core Ultra 7 258V · Накопитель 512 ГБ · Разрешение 1920×1200</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/200278357474-noutbuk-lenovo-thinkpad-t14s-g6ultra-7-2</link>
 <g:image_link>https://static.tildacdn.com/tila6235-6433-4431-b339-306662343037/200278357474_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -58095,6 +58442,24 @@
 <g:product_type>Ноутбуки</g:product_type>
 </item>
 <item>
+<g:id>IS6C38FFBFFE</g:id>
+<title>Ноутбук MSI Cyborg 15 Max C13WFO-886XKZY, Core i5-13420H-2.1/512GB SSD/16G/RTX5060-8Gb/15.6-inchFHD-144Hz/Dos</title>
+<description>Диагональ 15,6″ · Разрешение 1920×1080 · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Видеокарта RTX 5060 · Операционная система без ОС · Частота обновления 144 Гц · Семья ОС Без ОС · Линейка процессора Core i5</description>
+<link>https://b2b.isoft-shop.kz/noutbuki/tproduct/284071189314-noutbuk-msi-cyborg-15-max-c13wfo-886xkzy</link>
+<g:image_link>https://static.tildacdn.com/tila6465-3761-4435-b761-323161343235/893740802704_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6338-3965-4738-a634-306465303431/893740802704_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6633-3834-4261-a635-346438616335/893740802704_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3865-3135-4230-b764-313862616632/893740802704_4.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3738-6436-4938-b662-386266303134/893740802704_5.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>900000 KZT</g:price>
+<g:brand>MSI</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
+<g:product_type>Ноутбуки</g:product_type>
+</item>
+<item>
 <g:id>IS6C935C7508</g:id>
 <title>Ноутбук ASUS VivoBook 18 M1807HA-S8171W, Ryzen 7 260-3.8/ 512GB SSD/16GB/18-inch FHD/WIN11</title>
 <description>Процессор AMD Ryzen 7 260 · Оперативная память 16 ГБ · Ёмкость 512 ГБ · Операционная система Windows 11 · Линейка процессора Ryzen 7 · Семья ОС Windows 11 · Тип накопителя SSD · Накопитель 512 ГБ · Диагональ 18″ · Разрешение 1920×1080</description>
@@ -58522,7 +58887,7 @@
 <item>
 <g:id>IS807523DF7A</g:id>
 <title>Ноутбук ASUS Vivobook Go 15 E1504TA-BQ356W 15.6-inch FHD 60Hz Intel N150 8GB 256GB Win 11</title>
-<description>Диагональ 15,6″ · Разрешение 1920×1080 · Тип памяти LPDDR5 · Ёмкость 256 ГБ · Процессор Intel N150 · Оперативная память 8 ГБ · Накопитель 256 ГБ · Операционная система Windows 11 · Частота обновления 60 Гц · Тип матрицы IPS</description>
+<description>Диагональ 15,6″ · Тип матрицы IPS · Частота обновления 60 Гц · Разрешение 1920×1080 · Ёмкость 256 ГБ · Оперативная память 8 ГБ · Процессор Intel N150 · Накопитель 256 ГБ · Операционная система Windows 11 · Семья ОС Windows 11</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/547107606654-noutbuk-asus-vivobook-go-15-e1504ta-bq35</link>
 <g:image_link>https://static.tildacdn.com/tild6138-6564-4632-a132-623832313065/547107606654.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild6336-3934-4530-a632-633165393934/547107606654_2.jpg</g:additional_image_link>
@@ -58587,7 +58952,7 @@
 <item>
 <g:id>IS850C280F30</g:id>
 <title>Ноутбук ASUS ROG Strix SCAR 18 G835LXG-TQ533W 240Hz Core Ultra 9 290HX Plus 32GB 1TB RTX5090 Win11</title>
-<description>Диагональ 18″ · Разрешение 3840×2400 · Тип памяти DDR5 · Ёмкость 1 ТБ · Процессор Intel Core Ultra 9 290HX · Оперативная память 32 ГБ · Накопитель 1 ТБ · Видеокарта RTX 5090 · Операционная система Windows 11 · Частота обновления 240 Гц</description>
+<description>Ёмкость 1 ТБ · Видеокарта RTX 5090 · Оперативная память 32 ГБ · Операционная система Windows 11 · Частота обновления 240 Гц · Линейка процессора Core Ultra 9 · Семья ОС Windows 11 · Тип памяти DDR5 · Процессор Intel Core Ultra 9 290HX · Накопитель 1 ТБ</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/894997428164-noutbuk-asus-rog-strix-scar-18-g835lxg-t</link>
 <g:image_link>https://static.tildacdn.com/tila3435-3434-4237-b264-336562313633/IS850C280F30_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -60505,7 +60870,7 @@
 <item>
 <g:id>IS0427F19413</g:id>
 <title>Оперативная память G.Skill Flare X5 F5-5600J3636C8GH1-FX5 DDR5 8GB 5600MHz</title>
-<description>Тип памяти DDR5 · Частота 5600 МГц · Объём 8 ГБ</description>
+<description>Частота 5600 МГц · Тип памяти DDR5 · Объём 8 ГБ · Оперативная память 8 ГБ · Форм-фактор DIMM · Тайминги CL36</description>
 <link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/882027416444-operativnaya-pamyat-gskill-flare-x5-f5-5</link>
 <g:image_link>https://static.tildacdn.com/tila3765-6634-4765-a561-363435643733/882027416444_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3738-3663-4538-a332-386535333931/882027416444_2.jpg</g:additional_image_link>
@@ -60580,7 +60945,7 @@
 <item>
 <g:id>IS0B11036F56</g:id>
 <title>Оперативная память для ноутбука Lexar LD4AS016G-B3200GSST DDR4 16GB</title>
-<description>Тип памяти DDR4 · Объём 16 ГБ</description>
+<description>Частота 3200 МГц · Тип памяти DDR4 · Объём 16 ГБ · Оперативная память 16 ГБ · Форм-фактор DIMM · Тайминги CL22</description>
 <link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/526068065434-operativnaya-pamyat-dlya-noutbuka-lexar</link>
 <g:image_link>https://static.tildacdn.com/tila6637-6233-4561-b966-303733653532/526068065434_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -60826,20 +61191,6 @@
 <g:availability>in_stock</g:availability>
 <g:price>385000 KZT</g:price>
 <g:brand>e0f77476-3e3f-11ed-a806-002590a8d631</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; RAM</g:google_product_category>
-<g:product_type>Оперативная память</g:product_type>
-</item>
-<item>
-<g:id>IS2DE5371289</g:id>
-<title>Оперативная память Apacer Panther AH5U16G60C6229BAA-1 DDR5 16GB</title>
-<description>Частота 6000 МГц · Тип памяти DDR5 · Объём 16 ГБ · Оперативная память 16 ГБ · Форм-фактор DIMM · Модулей в комплекте 1 · Тайминги CL38</description>
-<link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/216838864944-operativnaya-pamyat-apacer-panther-ah5u1</link>
-<g:image_link>https://static.tildacdn.com/tila6633-3436-4330-b961-643635373632/IS2DE5371289_1.jpg</g:image_link>
-<g:availability>in_stock</g:availability>
-<g:price>159000 KZT</g:price>
-<g:brand>Apacer</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; RAM</g:google_product_category>
@@ -61219,7 +61570,7 @@
 <item>
 <g:id>IS5E6590957A</g:id>
 <title>Комплект модулей памяти G.SKILL F5-5600J3636C16GX2-IS 32GB (2x16GB) 5600MHz</title>
-<description>Частота 5600 МГц · Объём 32 ГБ · Модулей в комплекте 2</description>
+<description>Частота 5600 МГц · Модулей в комплекте 2 · Объём 32 ГБ · Оперативная память 32 ГБ · Форм-фактор DIMM · Тайминги CL36</description>
 <link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/457991361674-komplekt-modulei-pamyati-gskill-f5-5600j</link>
 <g:image_link>https://static.tildacdn.com/tila6261-6464-4534-a535-353736353865/457991361674_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3263-6138-4463-b635-343834343530/457991361674_2.jpg</g:additional_image_link>
@@ -61448,7 +61799,7 @@
 <item>
 <g:id>IS7437E7406C</g:id>
 <title>Оперативная память G.Skill F5-5600J3636C16GX1-IS DDR5 16GB 5600MHz</title>
-<description>Тип памяти DDR5 · Частота 5600 МГц · Объём 16 ГБ</description>
+<description>Частота 5600 МГц · Тип памяти DDR5 · Объём 16 ГБ · Оперативная память 16 ГБ · Форм-фактор DIMM · Тайминги CL36</description>
 <link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/617447688354-operativnaya-pamyat-gskill-f5-5600j3636c</link>
 <g:image_link>https://static.tildacdn.com/tila3336-3437-4935-b239-306332653433/617447688354_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila6232-3231-4666-b462-643333353566/617447688354_2.jpg</g:additional_image_link>
@@ -61493,7 +61844,7 @@
 <item>
 <g:id>IS7C96B0D18C</g:id>
 <title>Комплект модулей памяти G.SKILL F5-5600J3636C16GX2-RS5K 32GB (2x16GB) 5600MHz</title>
-<description>Частота 5600 МГц · Объём 32 ГБ · Модулей в комплекте 2</description>
+<description>Модулей в комплекте 2 · Объём 32 ГБ · Частота 5600 МГц · Оперативная память 32 ГБ</description>
 <link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/226946970744-komplekt-modulei-pamyati-gskill-f5-5600j</link>
 <g:image_link>https://static.tildacdn.com/tila6639-3533-4336-b732-326439626439/226946970744_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3338-6538-4736-a561-303863353865/226946970744_2.jpg</g:additional_image_link>
@@ -62428,7 +62779,7 @@
 <item>
 <g:id>ISF70EAA4671</g:id>
 <title>Комплект модулей памяти G.SKILL Flare X5 F5-5600J3636C8GH2-FX5 16GB (2x8GB) 5600MHz</title>
-<description>Частота 5600 МГц · Объём 16 ГБ · Модулей в комплекте 2</description>
+<description>Частота 5600 МГц · Объём 16 ГБ · Модулей в комплекте 2 · Оперативная память 16 ГБ · Форм-фактор DIMM · Тайминги CL36</description>
 <link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/948463749334-komplekt-modulei-pamyati-gskill-flare-x5</link>
 <g:image_link>https://static.tildacdn.com/tila3165-3633-4662-a333-666238396236/948463749334_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3536-3630-4262-b734-386365666436/948463749334_2.jpg</g:additional_image_link>
@@ -62465,21 +62816,6 @@
 <g:additional_image_link>https://static.tildacdn.com/tild6136-3663-4565-b430-633235306465/491636072404_2.jpg</g:additional_image_link>
 <g:availability>in_stock</g:availability>
 <g:price>29000 KZT</g:price>
-<g:brand>Thermaltake</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Охлаждение</g:product_type>
-</item>
-<item>
-<g:id>IS02383E993A</g:id>
-<title>Кулер для процессора Thermaltake Toughair 310 CPU CL-P074-AL12BL-A</title>
-<description>Гарантия 1 год · Скорость вращения 500–2000 об/мин · Уровень шума 23,6 дБА · Интерфейс 4-pin · Тип устройства Кулер для процессора · Форм-фактор 120 мм · Количество вентиляторов 1 · Воздушный поток 58,35 CFM · Сокет 1851 / 1700 / 1200 / 1151 / AM5 / AM4 / AM3 / AM3+ / AM2 / AM2+ · TDP 170 Вт</description>
-<link>https://b2b.isoft-shop.kz/ohlazhdenie/tproduct/318986497874-kuler-dlya-protsessora-thermaltake-tough</link>
-<g:image_link>https://static.tildacdn.com/stor3735-6466-4136-b234-396265356332/9dfbafc806f3025180697cd6ce575610.jpg</g:image_link>
-<g:additional_image_link>https://static.tildacdn.com/tild6562-3739-4563-b662-313261383866/318986497874_1.jpg</g:additional_image_link>
-<g:additional_image_link>https://static.tildacdn.com/tild3162-6462-4262-a532-343234353264/318986497874_2.jpg</g:additional_image_link>
-<g:availability>in_stock</g:availability>
-<g:price>19000 KZT</g:price>
 <g:brand>Thermaltake</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -63264,19 +63600,6 @@
 <g:availability>in_stock</g:availability>
 <g:price>51000 KZT</g:price>
 <g:brand>Cougar</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Охлаждение</g:product_type>
-</item>
-<item>
-<g:id>IS3B10B1791A</g:id>
-<title>Кулер с водяным охлаждением Huntkey GX360R Atlas Shark Black 710-43436094R6</title>
-<description>Интерфейс 4-pin PWM · Форм-фактор 360 мм · Цвет Чёрный · Тип устройства Водяное охлаждение (СЖО) · Скорость вращения 800–2000 об/мин · Подсветка ARGB · Гарантия 3 года · Сокет AM5 · TDP 300 Вт · Уровень шума 32 дБА</description>
-<link>https://b2b.isoft-shop.kz/ohlazhdenie/tproduct/399664510234-kuler-s-vodyanim-ohlazhdeniem-huntkey-gx</link>
-<g:image_link>https://static.tildacdn.com/tila3839-6430-4566-a334-306433656233/IS3B10B1791A_1.jpg</g:image_link>
-<g:availability>in_stock</g:availability>
-<g:price>41000 KZT</g:price>
-<g:brand>Huntkey</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Охлаждение</g:product_type>
@@ -71797,7 +72120,7 @@
 <item>
 <g:id>IS78DFB3C462</g:id>
 <title>Контроллер доступа Dahua DHI-ASI1201E-V1 (12В)</title>
-<description>Тип устройства Контроллер доступа · Напряжение питания 12 В</description>
+<description>Тип устройства Контроллер доступа · Напряжение питания 12 В · Поддерживаемые карты Mifare · Степень защиты IP66</description>
 <link>https://b2b.isoft-shop.kz/skud-i-turnikety/tproduct/628637918384-kontroller-dostupa-dahua-dhi-asi1201e-v1</link>
 <g:image_link>https://static.tildacdn.com/tila3832-3636-4863-a531-326666386534/628637918384_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila6264-3031-4666-a634-333961666431/628637918384_2.jpg</g:additional_image_link>
@@ -71902,7 +72225,7 @@
 <item>
 <g:id>IS9DE024F703</g:id>
 <title>Считыватель контроля доступа Hikvision DS-K1802M</title>
-<description>Тип устройства Считыватель контроля доступа</description>
+<description>Тип устройства Считыватель контроля доступа · Напряжение питания 12 В · Поддерживаемые карты Mifare · Степень защиты IP65 · Интерфейсы Wiegand · Рабочая температура от -20 до 65 °C</description>
 <link>https://b2b.isoft-shop.kz/skud-i-turnikety/tproduct/606409849424-schitivatel-kontrolya-dostupa-hikvision</link>
 <g:image_link>https://static.tildacdn.com/tila6161-6664-4439-b661-353064326533/IS9DE024F703_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -71997,7 +72320,7 @@
 <item>
 <g:id>ISB3FF411058</g:id>
 <title>Конвертер IronLogic Z-397 (мод USB Guard)</title>
-<description>Тип устройства Конвертер</description>
+<description>Цвет Белый · Тип устройства Конвертер</description>
 <link>https://b2b.isoft-shop.kz/skud-i-turnikety/tproduct/949351673854-konverter-ironlogic-z-397-mod-usb-guard</link>
 <g:image_link>https://static.tildacdn.com/tila6466-3566-4631-b861-623539393764/ISB3FF411058_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -72078,7 +72401,7 @@
 <item>
 <g:id>ISC6D3A72536</g:id>
 <title>Контроллер доступа Hikvision DS-K1T670MX</title>
-<description>Тип устройства Контроллер доступа · Интерфейсы TCP/IP · Напряжение питания 12 В · Степень защиты IP65 · Рабочая температура от -30 до 60 °C</description>
+<description>Тип устройства Контроллер доступа · Напряжение питания 12 В · Интерфейсы TCP/IP · Степень защиты IP65 · Рабочая температура от -30 до 60 °C</description>
 <link>https://b2b.isoft-shop.kz/skud-i-turnikety/tproduct/509995102834-kontroller-dostupa-hikvision-ds-k1t670mx</link>
 <g:image_link>https://static.tildacdn.com/stor3132-6530-4233-a532-373963346239/5ab60f93221d025c73abf648e317cb70.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -73831,7 +74154,7 @@
 <item>
 <g:id>IS30C11B48FD</g:id>
 <title>Коммутатор TP-Link SG2016P</title>
-<description>Скорость 10/100/1000 Мбит/с · Портов 16 · Уровень L2 · Управление Управляемый</description>
+<description>Портов 16 · Управление Управляемый · Скорость 10/100/1000 Мбит/с · Уровень L2</description>
 <link>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/914279878444-kommutator-tp-link-sg2016p</link>
 <g:image_link>https://static.tildacdn.com/tila3261-3730-4831-b433-643836653263/IS30C11B48FD_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -74579,7 +74902,7 @@
 <item>
 <g:id>IS4C873B397A</g:id>
 <title>Коммутатор MikroTik CRS309-1G-8S+IN</title>
-<description>Тип устройства Коммутатор · Скорость 10/100/1000 Мбит/с · Портов 1 · Слотов SFP 8 · Класс по числу портов До 10 портов</description>
+<description>Тип устройства Коммутатор · Портов 1 · Скорость 10/100/1000 Мбит/с · Слотов SFP 8 · Класс по числу портов До 10 портов</description>
 <link>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/112236317304-kommutator-mikrotik-crs309-1g-8sin</link>
 <g:image_link>https://static.tildacdn.com/stor6138-6462-4164-b662-343432323436/9330a08deff69ebe142b8d6363310192.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3465-6464-4637-b261-333562636438/112236317304_1.jpg</g:additional_image_link>
@@ -79099,7 +79422,7 @@
 <item>
 <g:id>ISF86A6E5379</g:id>
 <title>Сетевой коммутатор Ubiquiti UISP-S-Pro</title>
-<description>Портов 24 · Уровень L2 · Управление Управляемый</description>
+<description>Управление Управляемый · Портов 24 · Уровень L2</description>
 <link>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/664614526594-setevoi-kommutator-ubiquiti-uisp-s-pro</link>
 <g:image_link>https://static.tildacdn.com/tild3663-3034-4535-b831-656438656230/ISF86A6E5379_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -80695,6 +81018,20 @@
 <g:product_type>Системные блоки</g:product_type>
 </item>
 <item>
+<g:id>IS12AF9CBE21</g:id>
+<title>Системный блок Pulser Ryzen 3 3200G, 3.6 ГГц, A520, 8 ГБ ОЗУ, SSD 256 ГБ, без DVD, БП 300 Вт</title>
+<description>Ёмкость 256 ГБ · Оперативная память 8 ГБ · Блок питания 300 Вт</description>
+<link>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/209963046364-sistemnii-blok-pulser-ryzen-3-3200g-36-g</link>
+<g:image_link>https://static.tildacdn.com/tila6635-3939-4565-a266-316335373231/209963046364_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>186000 KZT</g:price>
+<g:brand>Pulser</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+<g:product_type>Системные блоки</g:product_type>
+</item>
+<item>
 <g:id>IS1AE3E88DC5</g:id>
 <title>Системный блок Pulser Core Ultra 5 245KF, 3.6 ГГц, B860, 32 ГБ ОЗУ, SSD 1 ТБ M.2, RTX 5060, 8 ГБ, без DVD, корпус ATX, БП 700 Вт</title>
 <description>Оперативная память 32 ГБ · Процессор Intel Core Ultra 5 245KF · Линейка процессора Core Ultra 5 · Тип накопителя SSD · Ёмкость 1 ТБ · Видеокарта RTX 5060 · Блок питания 700 Вт · Накопитель 1 ТБ</description>
@@ -80884,7 +81221,7 @@
 <item>
 <g:id>IS390E5838FD</g:id>
 <title>Системный блок Pulser Core i5-12400, 2.5 ГГц, H610, 16 ГБ ОЗУ, SSD 1 ТБ, без DVD, БП 300 Вт</title>
-<description>Ёмкость 1 ТБ · Оперативная память 16 ГБ · Блок питания 300 Вт</description>
+<description>Оперативная память 16 ГБ · Блок питания 300 Вт · Ёмкость 1 ТБ · Процессор Intel Core i5-12400 · Тип накопителя SSD · Накопитель 1 ТБ</description>
 <link>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/607481748014-sistemnii-blok-pulser-core-i5-12400-25-g</link>
 <g:image_link>https://static.tildacdn.com/tila3365-3864-4630-a337-366162346436/461092365374_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -81110,6 +81447,22 @@
 <g:product_type>Системные блоки</g:product_type>
 </item>
 <item>
+<g:id>IS6251CDAF56</g:id>
+<title>Системный блок Pulser Ryzen 7 7800X3D, 4.2 ГГц, B850, 32 ГБ ОЗУ, SSD 1 ТБ M.2, RTX 5060 Ti, 16 ГБ, без DVD, БП 850 Вт</title>
+<description>Ёмкость 1 ТБ · Процессор Ryzen 7 7800X3D · Оперативная память 32 ГБ · Блок питания 850 Вт · Линейка процессора Ryzen 7</description>
+<link>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/402962608644-sistemnii-blok-pulser-ryzen-7-7800x3d-42</link>
+<g:image_link>https://static.tildacdn.com/tila6461-6661-4433-b233-666339636630/402962608644_1.jpg</g:image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila6338-3333-4565-a565-623130623033/402962608644_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://static.tildacdn.com/tila3333-3566-4535-b964-623233396165/402962608644_3.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>1665000 KZT</g:price>
+<g:brand>Pulser</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+<g:product_type>Системные блоки</g:product_type>
+</item>
+<item>
 <g:id>IS6568AA4266</g:id>
 <title>Системный блок Pulser Ryzen 5 5600GT, 3.6 ГГц, A520, 16 ГБ ОЗУ, SSD 1 ТБ M.2, без DVD, БП 400 Вт</title>
 <description>Оперативная память 16 ГБ · Процессор AMD Ryzen 5 5600GT · Линейка процессора Ryzen 5 · Тип накопителя SSD · Ёмкость 1 ТБ · Блок питания 400 Вт · Накопитель 1 ТБ</description>
@@ -81214,7 +81567,7 @@
 <item>
 <g:id>IS727B99F6A8</g:id>
 <title>Системный блок Pulser, Core i3-12100F, 3.3 ГГц, H610, 16 ГБ ОЗУ, SSD 512 ГБ, RX 550, 4 ГБ, без DVD, корпус ATX, БП 450 Вт, 120 Гц</title>
-<description>Диагональ 23,8″ · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Видеокарта RX 550</description>
+<description>Оперативная память 16 ГБ · Блок питания 450 Вт · Ёмкость 512 ГБ · Процессор Intel Core i3-12100F · Тип накопителя SSD · Накопитель 512 ГБ · Видеокарта RX 550 · Диагональ 23,8″</description>
 <link>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/918535455004-sistemnii-blok-pulser-core-i3-12100f-33</link>
 <g:image_link>https://static.tildacdn.com/tila6537-6661-4862-b036-383639646663/918535455004_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -81303,6 +81656,20 @@
 <g:image_link>https://static.tildacdn.com/tild6136-6237-4336-b465-336132336135/IS087EEDC1BA_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
 <g:price>308000 KZT</g:price>
+<g:brand>Pulser</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+<g:product_type>Системные блоки</g:product_type>
+</item>
+<item>
+<g:id>IS85384EAD13</g:id>
+<title>Системный блок Pulser Core i3-12100, 3.3 ГГц, H610, 8 ГБ ОЗУ, SSD 256 ГБ, без DVD, БП 300 Вт</title>
+<description>Ёмкость 256 ГБ · Оперативная память 8 ГБ · Блок питания 300 Вт</description>
+<link>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/353572963104-sistemnii-blok-pulser-core-i3-12100-33-g</link>
+<g:image_link>https://static.tildacdn.com/tila3363-6566-4331-a438-373064626638/353572963104_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>244000 KZT</g:price>
 <g:brand>Pulser</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -81491,6 +81858,20 @@
 <g:brand>Supermicro</g:brand>
 <g:condition>new</g:condition>
 <g:mpn>SYS-551A-T</g:mpn>
+<g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+<g:product_type>Системные блоки</g:product_type>
+</item>
+<item>
+<g:id>ISB675633A90</g:id>
+<title>Системный блок Pulser Ryzen 5 5600GT, 3.6 ГГц, A520, 16 ГБ ОЗУ, SSD 1 ТБ M.2, без DVD, БП 300 Вт</title>
+<description>Ёмкость 1 ТБ · Оперативная память 16 ГБ · Блок питания 300 Вт</description>
+<link>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/158643790294-sistemnii-blok-pulser-ryzen-5-5600gt-36</link>
+<g:image_link>https://static.tildacdn.com/tila3365-3864-4630-a337-366162346436/461092365374_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>346000 KZT</g:price>
+<g:brand>Pulser</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
 <g:product_type>Системные блоки</g:product_type>
 </item>
@@ -81784,6 +82165,20 @@
 <g:product_type>Системные блоки</g:product_type>
 </item>
 <item>
+<g:id>ISE93104FB23</g:id>
+<title>Системный блок Pulser, Core i5-14400, 2.5 ГГц, H610, 16 ГБ ОЗУ, SSD 512 ГБ, без DVD, корпус ATX, БП 450 Вт, монитор Sanc 23.8-inch, 144 Гц</title>
+<description>Диагональ 23,8″ · Ёмкость 512 ГБ · Оперативная память 16 ГБ</description>
+<link>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/884066868074-sistemnii-blok-pulser-core-i5-14400-25-g</link>
+<g:image_link>https://static.tildacdn.com/tila6336-3232-4966-b966-363537356337/884066868074_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>346000 KZT</g:price>
+<g:brand>Pulser</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+<g:product_type>Системные блоки</g:product_type>
+</item>
+<item>
 <g:id>ISED16B8D5F8</g:id>
 <title>Системный блок DELL Pro Tower QCT1255 AMD Ryzen 7 PRO 8700G|16GB|512GB SSD|W11 Pro|Kb|TPM BTO524_QCT1255_EMEA</title>
 <description>Оперативная память 16 ГБ · Операционная система Windows 11 Pro · Процессор AMD Ryzen 7 PRO 8700G · Ёмкость 512 ГБ · Семья ОС Windows 11 · Линейка процессора Ryzen 7 · Тип накопителя SSD · Тип памяти DDR5 · Накопитель 512 ГБ · Форм-фактор Tower</description>
@@ -81793,6 +82188,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>830000 KZT</g:price>
 <g:brand>Dell</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+<g:product_type>Системные блоки</g:product_type>
+</item>
+<item>
+<g:id>ISF1BBF2B3DC</g:id>
+<title>Системный блок Pulser Core i3-14100, 3.5 ГГц, H610, 8 ГБ ОЗУ, SSD 512 ГБ, без DVD, корпус ATX, БП 450 Вт</title>
+<description>Ёмкость 512 ГБ · Оперативная память 8 ГБ</description>
+<link>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/668124174004-sistemnii-blok-pulser-core-i3-14100-35-g</link>
+<g:image_link>https://static.tildacdn.com/tila3566-3066-4933-b466-616666313130/668124174004_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>218000 KZT</g:price>
+<g:brand>Pulser</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
@@ -82226,19 +82635,6 @@
 <g:image_link>https://static.tildacdn.com/stor3732-6138-4861-b833-646332333361/8d94b46038dffc9dc704e01a904644c6.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
 <g:price>699000 KZT</g:price>
-<g:brand>SEAGATE</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Системы хранения</g:product_type>
-</item>
-<item>
-<g:id>ISE2E7309A65</g:id>
-<title>Система хранения SEAGATE HDD Ironwolf pro NAS (3.5-inch/8TB/SATA/rmp 7200)</title>
-<description>Система хранения SEAGATE HDD Ironwolf pro NAS (3.5-inch/8TB/SATA/rmp 7200) (SEAGATE)</description>
-<link>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/100582105864-sistema-hraneniya-seagate-hdd-ironwolf-p</link>
-<g:image_link>https://static.tildacdn.com/tila3062-6162-4939-b237-323931353834/ISE2E7309A65_1.jpg</g:image_link>
-<g:availability>in_stock</g:availability>
-<g:price>285000 KZT</g:price>
 <g:brand>SEAGATE</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -84753,7 +85149,7 @@
 <item>
 <g:id>ISA3F27B07C7</g:id>
 <title>Wi-Fi точка доступа TP-Link EAP613</title>
-<description>Wi-Fi 802.11a/b/g/n/ac/ax · Портов 1 · Класс Wi-Fi AX1800</description>
+<description>Портов 1 · Wi-Fi 802.11a/b/g/n/ac/ax · Класс Wi-Fi AX1800</description>
 <link>https://b2b.isoft-shop.kz/tochki-dostupa/tproduct/786311429194-wi-fi-tochka-dostupa-tp-link-eap613</link>
 <g:image_link>https://static.tildacdn.com/tila3864-6566-4330-a164-303737363532/ISA3F27B07C7_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -84795,7 +85191,7 @@
 <item>
 <g:id>ISA978C79F56</g:id>
 <title>Wi-Fi точка доступа TP-Link EAP723</title>
-<description>Скорость 2,5 Гбит/с · Wi-Fi Wi-Fi 6 · PoE Есть · Класс Wi-Fi AX6000 · Гарантия 3 года · Класс скорости Wi-Fi 5000–6600 Мбит/с</description>
+<description>Wi-Fi Wi-Fi 6 · PoE Есть · Гарантия 3 года · Скорость 2,5 Гбит/с · Класс скорости Wi-Fi 5000–6600 Мбит/с · Класс Wi-Fi AX6000</description>
 <link>https://b2b.isoft-shop.kz/tochki-dostupa/tproduct/211743424584-wi-fi-tochka-dostupa-tp-link-eap723</link>
 <g:image_link>https://static.tildacdn.com/stor3963-3732-4966-b465-616434633136/a76f6d4a4d9933b8c82077c2cc01aa74.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3163-6530-4238-a361-663335663563/211743424584_1.jpg</g:additional_image_link>
@@ -84935,7 +85331,7 @@
 <item>
 <g:id>ISB9A7E77E81</g:id>
 <title>Беспроводная точка доступа Ubiquiti U6-Enterprise</title>
-<description>Wi-Fi 802.11a/b/g/n/ac/ax · Портов 1 · Класс Wi-Fi AX10200</description>
+<description>Портов 1 · Wi-Fi 802.11a/b/g/n/ac/ax · Класс Wi-Fi AX10200</description>
 <link>https://b2b.isoft-shop.kz/tochki-dostupa/tproduct/349736609504-besprovodnaya-tochka-dostupa-ubiquiti-u6</link>
 <g:image_link>https://static.tildacdn.com/tila6665-3934-4836-b364-643434623836/ISB9A7E77E81_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -86066,7 +86462,7 @@
 <item>
 <g:id>IS826383FC8E</g:id>
 <title>Шкаф коммуникационный SHIP 601S.6624.03.100 24U 600*600*1200 мм</title>
-<description>Исполнение Напольный · Типоразмер (U) 24U · Габариты 600×600×1200 мм</description>
+<description>Габариты 600×600×1200 мм · Исполнение Напольный · Типоразмер (U) 24U</description>
 <link>https://b2b.isoft-shop.kz/shkafy-i-stoyki/tproduct/792763185324-shkaf-kommunikatsionnii-ship-601s6624031</link>
 <g:image_link>https://static.tildacdn.com/stor3163-3635-4630-b064-663065313637/a1d953f7653e05c9bc66d3a6a90f3c0d.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -86404,7 +86800,7 @@
 <item>
 <g:id>ISD6565C6D82</g:id>
 <title>Шкаф коммуникационный SHIP 601S.6847.24.100 47U 600*800*2200 мм</title>
-<description>Исполнение Напольный · Типоразмер (U) 47U · Габариты 600×800×2200 мм</description>
+<description>Габариты 600×800×2200 мм · Исполнение Напольный · Типоразмер (U) 47U</description>
 <link>https://b2b.isoft-shop.kz/shkafy-i-stoyki/tproduct/731689749604-shkaf-kommunikatsionnii-ship-601s6847241</link>
 <g:image_link>https://static.tildacdn.com/stor6335-3531-4631-b039-636139633334/71dfc1ee3877adf67d7346618d930a64.jpg</g:image_link>
 <g:availability>in_stock</g:availability>

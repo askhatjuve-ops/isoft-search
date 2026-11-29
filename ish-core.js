@@ -184,7 +184,7 @@
   var P_TAIL = '(?![a-zа-я0-9"″])(?!\\s*(?:гб|тб|мб|гбайт|тбайт|мгц|ггц|гц|вт|мп|mhz|ghz|gb|tb|mb|hz|w(?![a-z])|mp|дюйм|"|″|inch|in(?![a-z])|мм|см|ват|ач|mah|мач|ядер|шт|штук|порт|ом|дб))';
   var RE_PMAX = new RegExp('(^|\\s)(?:до|дешевле|не дороже|не более|не больше|меньше|максимум|макс\\.?|<=?)\\s*' + P_NUM + '\\s*' + P_SUF + P_TAIL);
   var RE_PMIN = new RegExp('(^|\\s)(?:от|дороже|не дешевле|не менее|не меньше|минимум|мин\\.?|>=?)\\s*' + P_NUM + '\\s*' + P_SUF + P_TAIL);
-  var RE_PRNG = new RegExp('(^|\\s)(от\\s*)?' + P_NUM + '\\s*' + P_SUF + '\\s*(?:до|-|–|—)\\s*' + P_NUM + '\\s*' + P_SUF + P_TAIL);
+  var RE_PRNG = new RegExp('(^|\\s)(от\\s*)?' + P_NUM + '\\s*' + P_SUF + '\\s*(до|-|–|—)\\s*' + P_NUM + '\\s*' + P_SUF + P_TAIL);
   function priceVal(n, suf) {
     var v = parseFloat(String(n).replace(/[  ]/g, '').replace(',', '.'));
     if (!isFinite(v)) return NaN;
@@ -195,9 +195,11 @@
   function parsePriceQuery(q) {
     var t = String(q == null ? '' : q).toLowerCase().replace(/ё/g, 'е'), m, lo = null, hi = null, cut = null;
     if ((m = RE_PRNG.exec(t))) {
-      var s2 = m[6] || '', s1 = m[4] || s2, a = priceVal(m[3], s1), b = priceVal(m[5], s2);
-      var keyOk = !!m[2] || !!m[6] || (a >= 10000 && b >= 10000);
-      if (keyOk && a >= 1000 && b >= a) { lo = a; hi = b; cut = m; }
+      var s2 = m[7] || '', s1 = m[4] || s2, a = priceVal(m[3], s1), b = priceVal(m[6], s2);
+      var keyOk = !!m[2] || !!m[7] || (a >= 10000 && b >= 10000);
+      // 29.11: «монитор 27 до 80 тысяч» - голое число <1000 без «от» и без своей единицы перед «до» не нижняя цена (27 = диагональ); цена только «до 80 тысяч»
+      var bareLo = !m[2] && !m[4] && m[5] === 'до' && parseFloat(String(m[3]).replace(',', '.')) < 1000;
+      if (keyOk && !bareLo && a >= 1000 && b >= a) { lo = a; hi = b; cut = m; }
     }
     if (!cut && (m = RE_PMAX.exec(t))) { var v = priceVal(m[2], m[3]); if (v >= 1000) { hi = v; cut = m; } }
     if (!cut && (m = RE_PMIN.exec(t))) { var v2 = priceVal(m[2], m[3]); if (v2 >= 1000) { lo = v2; cut = m; } }
@@ -638,7 +640,7 @@
     // наш артикул IS… лежит первым в колонке партномеров (индекс v2)
     // 20.10: пары «подпись/значение» для строки карточки в выдаче. P[10] = [номер подписи в idx.L, значение, ...] (до 5, правила строки раздела);
     // нет P[10] (старый индекс) - запасной путь из P[9] (признаки фильтров): линейка процессора, память, накопитель, ОС, диагональ.
-    var LBL = idx.L || [], SPEC_FB = { 'Линейка процессора': ['Процессор', 1], 'Оперативная память': ['Оперативная память', 2], 'Накопитель': ['Накопитель', 3], 'Ёмкость': ['Ёмкость', 3], 'Операционная система': ['Операционная система', 4], 'Диагональ': ['Диагональ', 5], 'Разрешение': ['Разрешение', 6], 'Частота обновления': ['Частота обновления', 7] };
+    var LBL = idx.L || [], SPEC_FB = { 'Линейка процессора': ['Процессор', 1], 'Оперативная память': ['Оперативная память', 2], 'Накопитель': ['Накопитель', 3], 'Операционная система': ['Операционная система', 4], 'Диагональ': ['Диагональ', 5], 'Разрешение': ['Разрешение', 6], 'Частота обновления': ['Частота обновления', 7] };
     function specsOf(pr) {
       var a = pr[10], o = [], k;
       if (a && a.length) { for (k = 0; k + 1 < a.length; k += 2) if (LBL[a[k]]) o.push([LBL[a[k]], String(a[k + 1])]); return o; }
@@ -672,8 +674,8 @@
         out.push({ i: a, name: A[a][0], n: cov, size: size, selected: !!sel, score: score, values: keep, more: Math.max(0, vals.length - keep.length) });
       }
       out.sort(function (x, y) { return y.score - x.score; });
-      var RED = { 'Размер экрана': ['Диагональ'], 'Тип накопителя': ['Накопитель', 'Ёмкость'] };   // «второй» признак дублирует «первый» — не показываем оба (22.10: после слияния фильтров у ноутбуков «Накопитель» = «Ёмкость»)
-      out = out.filter(function (g) { return g.selected || !RED[g.name] || !out.some(function (h) { return RED[g.name].indexOf(h.name) >= 0; }); });
+      var RED = { 'Размер экрана': 'Диагональ', 'Тип накопителя': 'Накопитель' };   // «второй» признак дублирует «первый» — не показываем оба
+      out = out.filter(function (g) { return g.selected || !RED[g.name] || !out.some(function (h) { return h.name === RED[g.name]; }); });
       var sels = out.filter(function (g) { return g.selected; }), rest = out.filter(function (g) { return !g.selected; });
       return sels.concat(rest.slice(0, Math.max(0, maxGroups - sels.length))).sort(function (x, y) { return y.score - x.score; });
     }

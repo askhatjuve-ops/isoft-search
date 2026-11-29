@@ -183,7 +183,7 @@
   var P_TAIL = '(?![a-zа-я0-9"″])(?!\\s*(?:гб|тб|мб|гбайт|тбайт|мгц|ггц|гц|вт|мп|mhz|ghz|gb|tb|mb|hz|w(?![a-z])|mp|дюйм|"|″|inch|in(?![a-z])|мм|см|ват|ач|mah|мач|ядер|шт|штук|порт|ом|дб))';
   var RE_PMAX = new RegExp('(^|\\s)(?:до|дешевле|не дороже|не более|не больше|меньше|максимум|макс\\.?|<=?)\\s*' + P_NUM + '\\s*' + P_SUF + P_TAIL);
   var RE_PMIN = new RegExp('(^|\\s)(?:от|дороже|не дешевле|не менее|не меньше|минимум|мин\\.?|>=?)\\s*' + P_NUM + '\\s*' + P_SUF + P_TAIL);
-  var RE_PRNG = new RegExp('(^|\\s)(от\\s*)?' + P_NUM + '\\s*' + P_SUF + '\\s*(?:до|-|–|—)\\s*' + P_NUM + '\\s*' + P_SUF + P_TAIL);
+  var RE_PRNG = new RegExp('(^|\\s)(от\\s*)?' + P_NUM + '\\s*' + P_SUF + '\\s*(до|-|–|—)\\s*' + P_NUM + '\\s*' + P_SUF + P_TAIL);
   function priceVal(n, suf) {
     var v = parseFloat(String(n).replace(/[  ]/g, '').replace(',', '.'));
     if (!isFinite(v)) return NaN;
@@ -194,9 +194,11 @@
   function parsePriceQuery(q) {
     var t = String(q == null ? '' : q).toLowerCase().replace(/ё/g, 'е'), m, lo = null, hi = null, cut = null;
     if ((m = RE_PRNG.exec(t))) {
-      var s2 = m[6] || '', s1 = m[4] || s2, a = priceVal(m[3], s1), b = priceVal(m[5], s2);
-      var keyOk = !!m[2] || !!m[6] || (a >= 10000 && b >= 10000);
-      if (keyOk && a >= 1000 && b >= a) { lo = a; hi = b; cut = m; }
+      var s2 = m[7] || '', s1 = m[4] || s2, a = priceVal(m[3], s1), b = priceVal(m[6], s2);
+      var keyOk = !!m[2] || !!m[7] || (a >= 10000 && b >= 10000);
+      // 29.11: «монитор 27 до 80 тысяч» - голое число <1000 без «от» и без своей единицы перед «до» не нижняя цена (27 = диагональ); цена только «до 80 тысяч»
+      var bareLo = !m[2] && !m[4] && m[5] === 'до' && parseFloat(String(m[3]).replace(',', '.')) < 1000;
+      if (keyOk && !bareLo && a >= 1000 && b >= a) { lo = a; hi = b; cut = m; }
     }
     if (!cut && (m = RE_PMAX.exec(t))) { var v = priceVal(m[2], m[3]); if (v >= 1000) { hi = v; cut = m; } }
     if (!cut && (m = RE_PMIN.exec(t))) { var v2 = priceVal(m[2], m[3]); if (v2 >= 1000) { lo = v2; cut = m; } }
@@ -998,7 +1000,7 @@
   if (root.ISHSearch) return;   // файл подключён дважды (загрузчик шапки и загрузчик страницы /katalog) — второй раз молчим
   /* подставляет пакет_собрать.py: версия индекса и режим. Режим меняется выкладкой нового файла на хостинг, блок Tilda не трогается:
    *   off  — слой не включается (мгновенный откат);  flag — только у тех, кто открыл сайт с ?ishsearch=1 (запоминается в браузере);  all — у всех */
-  var VER = '1484027a', MODE = 'all';
+  var VER = '18457ccd', MODE = 'all';
   var SECTIONS = [["Мини-ПК","/mini-pk-i-rabochie-stancii",9],["Моноблоки","/monobloki",42],["Ноутбуки","/noutbuki",259],["Системные блоки","/sistemnye-bloki",89],["Кронштейны для мониторов и ТВ","/kronshteyny-i-krepleniya",41],["Мониторы","/monitory",332],["Проекторы","/proektory-i-paneli",10],["Телевизоры","/televizory",40],["Блоки питания","/bloki-pitaniya",247],["Видеокарты","/videokarty",62],["Корпуса","/korpusa-i-bloki-pitaniya",244],["Материнские платы","/materinskie-platy",200],["Оперативная память","/operativnaya-pamyat",134],["Охлаждение","/ohlazhdenie",264],["Процессоры","/processory",87],["SSD-накопители","/ssd-nakopiteli",148],["USB-флешки","/fleshki-i-karty-pamyati",71],["Жёсткие диски","/zhestkie-diski",87],["Карты памяти","/karty-pamyati",57],["ИБП","/ibp-i-zashchita-pitaniya",242],["Серверы","/servery",7],["Системы хранения","/servery-i-shd",32],["Шкафы и стойки","/shkafy-i-stoyki",77],["IP-телефоны","/konferenc-svyaz",66],["Кабель витая пара","/kabel-vitaya-para",49],["Кабель-каналы и короба","/kabel-kanaly-i-koroba",42],["Коннекторы и инструмент","/konnektory-i-instrument",15],["Маршрутизаторы (роутеры)","/marshrutizatory",218],["Межсетевые экраны","/mezhsetevye-ekrany",11],["Патч-корды","/patch-kordy",138],["Патч-панели","/patch-paneli",10],["Розетки и модули","/rozetki-i-moduli",89],["Сетевое оборудование","/setevoe-oborudovanie",499],["Сетевые карты и адаптеры","/setevye-karty",88],["Точки доступа Wi-Fi","/tochki-dostupa",155],["МФУ","/mfu",93],["Плоттеры","/plottery",10],["Принтеры","/printery",30],["Сканеры документов","/skanery-dokumentov",11],["Клавиатуры","/klaviatury",329],["Мыши","/klaviatury-i-myshi",538],["Наушники и гарнитуры","/naushniki-i-garnitury",311],["Видеорегистраторы","/videoregistratory",91],["Домофоны","/domofony",48],["Камеры видеонаблюдения","/videonablyudenie",249],["СКУД и турникеты","/skud-i-turnikety",71],["Принтеры этикеток","/printery-etiketok",8],["Сканеры штрихкода","/skanery-shtrihkoda",15],["Терминалы сбора данных","/terminaly-sbora-dannyh",7]];   // [[имя, адрес, число товаров], …] из индекса: разделы показываются сразу, пока грузится индекс товаров
   /* СКС (20.10, НЕ включено): адреса новых разделов прячутся из подсказок, пока window.ISH_SKS_ON не включён (задаёт ish-design-p4.js, константа СКС_ВКЛ) (страницы-узла нет) */
   var СКС_АДРЕСА = { '/kabel-vitaya-para': 1, '/rozetki-i-moduli': 1, '/patch-paneli': 1, '/patch-kordy': 1, '/kabel-kanaly-i-koroba': 1, '/konnektory-i-instrument': 1 };

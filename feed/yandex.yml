@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-29 20:38">
+<yml_catalog date="2026-11-30 06:40">
 <shop>
 <name>iSoft</name>
 <company>iSoft</company>
@@ -565,7 +565,7 @@
 <description>Модель GRP2601W · Тип устройства IP-телефон · Количество линий 2 линии · SIP-аккаунтов 2</description>
 </offer>
 <offer id="ISA2FF56057E" available="true">
-<url>https://b2b.isoft-shop.kz/konferenc-svyaz/tproduct/761160177184-sistema-dlya-videokonferentsii-logitech</url>
+<url>https://b2b.isoft-shop.kz/kronshteyny-i-krepleniya/tproduct/761160177184-sistema-dlya-videokonferentsii-logitech</url>
 <price>1424000</price>
 <currencyId>KZT</currencyId>
 <categoryId>878347274554</categoryId>
@@ -979,17 +979,6 @@
 <vendorCode>IS1A451E8F24</vendorCode>
 <description>Ёмкость 3,84 ТБ · Интерфейс SATA · Скорость чтения 560 МБ/с · Скорость записи 530 МБ/с</description>
 </offer>
-<offer id="IS1CFC0B9258" available="true">
-<url>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/887139286124-ssd-ssd-nakopitel-kingston-skc3000s512g</url>
-<price>81000</price>
-<currencyId>KZT</currencyId>
-<categoryId>615429773604</categoryId>
-<picture>https://static.tildacdn.com/tila3632-3139-4539-b534-343135653865/IS1CFC0B9258_1.jpg</picture>
-<name>Ssd SSD-накопитель Kingston SKC3000S/512G M.2 NVMe PCIe 4.0</name>
-<vendor>Kingston</vendor>
-<vendorCode>IS1CFC0B9258</vendorCode>
-<description>Ёмкость 512 ГБ · Интерфейс NVME · Форм-фактор M.2 · Скорость чтения 7000 МБ/с · Скорость записи 3900 МБ/с</description>
-</offer>
 <offer id="IS1FB2EB1211" available="true">
 <url>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/252208159564-silicon-power-px10-512gb-portable-ssd-us</url>
 <price>106000</price>
@@ -1104,7 +1093,7 @@
 <name>Ssd SSD-накопитель Netac NT01SA500-480-S3X 480GB SATA</name>
 <vendor>NETAC</vendor>
 <vendorCode>IS2E56B78581</vendorCode>
-<description>Ёмкость 480 ГБ · Интерфейс SATA</description>
+<description>Ёмкость 480 ГБ · Интерфейс SATA · Скорость чтения 520 МБ/с · Скорость записи 450 МБ/с</description>
 </offer>
 <offer id="IS2E67720561" available="true">
 <url>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/956980708494-tverdotelnii-nakopitel-teamgroup-g50-tm8</url>
@@ -1599,17 +1588,6 @@
 <vendor>Adata</vendor>
 <vendorCode>IS7F24CF2044</vendorCode>
 <description>Ёмкость 1 ТБ · Интерфейс USB 3.2</description>
-</offer>
-<offer id="IS7FCA8D2D6A" available="true">
-<url>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/683848040814-corsair-mp600-elite-1tb-gen4-pcie-x4-nvm</url>
-<price>117000</price>
-<currencyId>KZT</currencyId>
-<categoryId>615429773604</categoryId>
-<picture>https://static.tildacdn.com/tild6639-3163-4166-a532-633337316538/683848040814.jpg</picture>
-<name>CORSAIR MP600 ELITE 1TB Gen4 PCIe x4 NVMe M.2 SSD with heatsink (r/w: 7000/6200MB/s)</name>
-<vendor>CORSAIR</vendor>
-<vendorCode>IS7FCA8D2D6A</vendorCode>
-<description>Ёмкость 1 ТБ · Интерфейс NVME · Скорость записи 6200 МБ/с · Скорость чтения 7000 МБ/с · Форм-фактор M.2</description>
 </offer>
 <offer id="IS7FE5119C70" available="true">
 <url>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/781880040654-tverdotelnii-nakopitel-ssd-netac-nt01n60</url>
@@ -9142,17 +9120,6 @@
 <vendorCode>IS09E62356EA</vendorCode>
 <description>Ёмкость 1 ТБ · Класс ёмкости до 1 ТБ · Форм-фактор 2.5″ · Интерфейс USB 3.2</description>
 </offer>
-<offer id="IS0AD560280C" available="true">
-<url>https://b2b.isoft-shop.kz/zhestkie-diski/tproduct/333774118484-zhyostkii-disk-seagate-exos-x16-st16000n</url>
-<price>519000</price>
-<currencyId>KZT</currencyId>
-<categoryId>958449305144</categoryId>
-<picture>https://static.tildacdn.com/tila6338-3465-4434-a632-396132613037/IS0AD560280C_1.jpg</picture>
-<name>Жёсткий диск Seagate Exos X16 ST16000NM002C 16TB SATA3</name>
-<vendor>SEAGATE</vendor>
-<vendorCode>IS0AD560280C</vendorCode>
-<description>Ёмкость 16 ТБ · Интерфейс SATA III · Класс ёмкости от 14 ТБ · Форм-фактор 3.5″ · Скорость вращения 7200 об/мин</description>
-</offer>
 <offer id="IS0DF6628A7B" available="true">
 <url>https://b2b.isoft-shop.kz/zhestkie-diski/tproduct/776214743664-zhyostkii-disk-hdd-server-toshiba-mg10-1</url>
 <price>292000</price>
@@ -11737,7 +11704,7 @@
 <name>ИБП CyberPower OLS2000ERT2Ua</name>
 <vendor>CyberPower</vendor>
 <vendorCode>ISAB7FAE882B</vendorCode>
-<description>ИБП CyberPower OLS2000ERT2Ua (CyberPower)</description>
+<description>Гарантия 2 года · Топология On-Line · Мощность 2000 ВА / 1800 Вт · Розеток 8 · Интерфейс USB · Размещение Стоечный · Время переключения 0 мс · Ёмкость батареи 12В/9Ач х 4 · Типоразмер (U) 2U · Цвет Чёрный</description>
 </offer>
 <offer id="ISAC2811BD5D" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/322251876074-ibp-svc-u-600</url>
@@ -16148,18 +16115,6 @@
 <vendor>Dahua</vendor>
 <vendorCode>ISC9B9F06EC8</vendorCode>
 <description>Тип устройства IP-камера</description>
-</offer>
-<offer id="ISCAE8C01A8C" available="true">
-<url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/467206477244-ip-videokamera-dahua-dh-ipc-hdbw2241rp-z</url>
-<price>38000</price>
-<currencyId>KZT</currencyId>
-<categoryId>593618245944</categoryId>
-<picture>https://static.tildacdn.com/stor3036-6362-4537-b134-623061653933/5a53aebb4e3efdd543ca2cb479674418.jpg</picture>
-<picture>https://static.tildacdn.com/tild3332-6264-4363-a163-383164383263/467206477244_1.jpg</picture>
-<name>IP видеокамера Dahua DH-IPC-HDBW2241RP-ZS-27135</name>
-<vendor>Dahua</vendor>
-<vendorCode>ISCAE8C01A8C</vendorCode>
-<description>Тип устройства IP-камера · Тип корпуса Купольная · Разрешение камеры 2 МП</description>
 </offer>
 <offer id="ISCC69D10D22" available="true">
 <url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/478120068264-tsilindricheskaya-videokamera-dahua-dh-h</url>
@@ -21312,19 +21267,6 @@
 <vendorCode>IS0754D457C9</vendorCode>
 <description>Форм-фактор ATX · Цвет Чёрный · Макс. длина видеокарты 420 мм · Макс. высота кулера 180 мм · Тип устройства Корпус · Гарантия 2 года</description>
 </offer>
-<offer id="IS08B4E91B8F" available="true">
-<url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/441898020574-kompyuternii-korpus-gamemax-f36-wh-white</url>
-<price>33000</price>
-<currencyId>KZT</currencyId>
-<categoryId>976729823024</categoryId>
-<picture>https://static.tildacdn.com/stor6361-6137-4439-b233-396466373836/55e64bfbb18d16c3cd177c417496909b.jpg</picture>
-<picture>https://static.tildacdn.com/tild3634-6530-4565-b136-383832336235/441898020574_1.jpg</picture>
-<picture>https://static.tildacdn.com/tild6464-3138-4630-b732-346564303262/441898020574_2.jpg</picture>
-<name>Компьютерный корпус Gamemax F36 WH White без Б/П 1116-4036R0010</name>
-<vendor>Gamemax</vendor>
-<vendorCode>IS08B4E91B8F</vendorCode>
-<description>Форм-фактор Micro-ATX · Цвет Белый · Макс. длина видеокарты 350 мм · Макс. высота кулера 169 мм · Тип устройства Корпус · Гарантия 1 год · Материал Сталь</description>
-</offer>
 <offer id="IS0B5F20F7B7" available="true">
 <url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/181265478954-kompyuternii-korpus-aerocool-bionic-bez</url>
 <price>21000</price>
@@ -21814,17 +21756,6 @@
 <vendor>Grandstream</vendor>
 <vendorCode>IS2DBF4B4F76</vendorCode>
 <description>Блок питания Grandstream 5V/600mA PSU (Grandstream)</description>
-</offer>
-<offer id="IS2ED6FDEAB9" available="true">
-<url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/517877575234-kompyuternii-korpus-zalman-n5-of-chyorni</url>
-<price>23000</price>
-<currencyId>KZT</currencyId>
-<categoryId>976729823024</categoryId>
-<picture>https://static.tildacdn.com/tila3037-3930-4435-b230-373931646631/IS2ED6FDEAB9_1.jpg</picture>
-<name>Компьютерный корпус Zalman N5 OF чёрный без Б/П</name>
-<vendor>Zalman</vendor>
-<vendorCode>IS2ED6FDEAB9</vendorCode>
-<description>Интерфейс USB 3.0 · Материал Сталь · Цвет Чёрный · Тип устройства Корпус · Гарантия 1 год · Форм-фактор ATX · Макс. длина видеокарты 360 мм · Макс. высота кулера 155 мм</description>
 </offer>
 <offer id="IS312FF1F9CD" available="true">
 <url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/488870128914-kompyuternii-korpus-thermaltake-s380-tg</url>
@@ -22686,19 +22617,6 @@
 <vendorCode>IS6CBF24C7BB</vendorCode>
 <description>Форм-фактор ATX · Цвет Чёрный · Макс. длина видеокарты 330 мм · Макс. высота кулера 166 мм · Тип устройства Корпус · Гарантия 1 год · Интерфейс USB 3.0 · Материал Сталь</description>
 </offer>
-<offer id="IS6D37EF048B" available="true">
-<url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/363699277974-kompyuternii-korpus-havn-hs-420-mercedes</url>
-<price>154000</price>
-<currencyId>KZT</currencyId>
-<categoryId>976729823024</categoryId>
-<picture>https://static.tildacdn.com/tila6663-3834-4663-b536-343064333034/363699277974_1.jpg</picture>
-<picture>https://static.tildacdn.com/tila3337-3536-4664-a237-653563383165/363699277974_2.jpg</picture>
-<picture>https://static.tildacdn.com/tila6537-3538-4435-b363-663366653963/363699277974_3.jpg</picture>
-<name>Компьютерный корпус HAVN HS 420 Mercedes-AMG Petronas F1 Team Edition без Б/П HVN-CA-HS420-MAPF1</name>
-<vendor>HAVN</vendor>
-<vendorCode>IS6D37EF048B</vendorCode>
-<description>Гарантия 1 год · Форм-фактор E-ATX · Цвет Чёрный · Тип устройства Корпус · Макс. длина видеокарты 480 мм · Макс. высота кулера 185 мм</description>
-</offer>
 <offer id="IS6DA1181B80" available="true">
 <url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/961974890654-kompyuternii-korpus-thermaltake-divider</url>
 <price>54000</price>
@@ -23414,19 +23332,6 @@
 <vendor>Thermaltake</vendor>
 <vendorCode>ISA178342F3C</vendorCode>
 <description>Форм-фактор ATX · Макс. длина видеокарты 450 мм · Макс. высота кулера 160 мм · Тип устройства Корпус · Гарантия 1 год · Цвет Чёрный · Материал Сталь</description>
-</offer>
-<offer id="ISA314118658" available="true">
-<url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/928827103724-kompyuternii-korpus-deepcool-cc560-argb</url>
-<price>35000</price>
-<currencyId>KZT</currencyId>
-<categoryId>976729823024</categoryId>
-<picture>https://static.tildacdn.com/stor3934-6130-4762-a464-336365613563/9336ff8389ce2e4c29a224f661dff9f0.jpg</picture>
-<picture>https://static.tildacdn.com/tild6166-6561-4162-b237-333966643532/928827103724_1.jpg</picture>
-<picture>https://static.tildacdn.com/tild6538-6431-4334-b762-306566646134/928827103724_2.jpg</picture>
-<name>Компьютерный корпус Deepcool CC560 ARGB V2 без БП R-CC560-BKTAA4-G-2</name>
-<vendor>Deepcool</vendor>
-<vendorCode>ISA314118658</vendorCode>
-<description>Форм-фактор ATX · Цвет Чёрный · Макс. длина видеокарты 370 мм · Макс. высота кулера 165 мм · Тип устройства Корпус · Гарантия 1 год · Интерфейс USB 3.0</description>
 </offer>
 <offer id="ISA41A312273" available="true">
 <url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/755804029214-kompyuternii-korpus-deepcool-cg580-4f-be</url>
@@ -24148,17 +24053,6 @@
 <vendorCode>ISDB3AC585F3</vendorCode>
 <description>Тип устройства Корпус · Цвет Белый · Форм-фактор ATX · Макс. длина видеокарты 390 мм · Макс. высота кулера 170 мм · Гарантия 1 год</description>
 </offer>
-<offer id="ISDB53FF4751" available="true">
-<url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/541888965644-kompyuternii-korpus-zalman-i4-black-bez</url>
-<price>31000</price>
-<currencyId>KZT</currencyId>
-<categoryId>976729823024</categoryId>
-<picture>https://static.tildacdn.com/tila3232-3966-4539-b931-396431666533/ISDB53FF4751_1.jpg</picture>
-<name>Компьютерный корпус Zalman i4 Black без Б/П</name>
-<vendor>Zalman</vendor>
-<vendorCode>ISDB53FF4751</vendorCode>
-<description>Тип устройства Корпус · Цвет Чёрный · Форм-фактор ATX · Гарантия 1 год · Материал Сталь · Макс. длина видеокарты 320 мм · Интерфейс USB 3.0 · Макс. высота кулера 160 мм</description>
-</offer>
 <offer id="ISDC484B1AB1" available="true">
 <url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/730840133744-kompyuternii-korpus-zalman-p30-air-black</url>
 <price>47000</price>
@@ -24302,17 +24196,6 @@
 <vendor>Aerocool</vendor>
 <vendorCode>ISE50A85FBE9</vendorCode>
 <description>Форм-фактор ATX · Цвет Чёрный · Макс. длина видеокарты 400 мм · Макс. высота кулера 180 мм · Тип устройства Корпус · Гарантия 2 года</description>
-</offer>
-<offer id="ISE8E336CB4F" available="true">
-<url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/499018939584-kompyuternii-korpus-zalman-p10-black-bez</url>
-<price>28000</price>
-<currencyId>KZT</currencyId>
-<categoryId>976729823024</categoryId>
-<picture>https://static.tildacdn.com/tila6633-6138-4436-b734-613036663533/ISE8E336CB4F_1.jpg</picture>
-<name>Компьютерный корпус Zalman P10 Black без Б/П</name>
-<vendor>Zalman</vendor>
-<vendorCode>ISE8E336CB4F</vendorCode>
-<description>Тип устройства Корпус · Цвет Чёрный · Гарантия 1 год · Форм-фактор ATX · Материал Сталь · Макс. длина видеокарты 384 мм · Макс. высота кулера 173 мм · Интерфейс USB 3.0 / Type-C</description>
 </offer>
 <offer id="ISE9B722F088" available="true">
 <url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/707408899894-kompyuternii-korpus-gamemax-precision-2</url>
@@ -25039,7 +24922,7 @@
 <description>Тип устройства МФУ · Формат A4 · Интерфейсы USB 2.0</description>
 </offer>
 <offer id="IS11609F1FD9" available="true">
-<url>https://b2b.isoft-shop.kz/mfu-lazernye-cvetnye/tproduct/170434602914-mfu-hp-3pz55a-laserjet-enterprise-m430f</url>
+<url>https://b2b.isoft-shop.kz/mfu/tproduct/170434602914-mfu-hp-3pz55a-laserjet-enterprise-m430f</url>
 <price>356000</price>
 <currencyId>KZT</currencyId>
 <categoryId>910558779244</categoryId>
@@ -25100,7 +24983,7 @@
 <description>Формат A4 · Интерфейсы USB 2.0</description>
 </offer>
 <offer id="IS19148F6E6D" available="true">
-<url>https://b2b.isoft-shop.kz/mfu-lazernye-cvetnye/tproduct/642602135024-monohromnoe-mfu-xerox-versalink-b415dn-b</url>
+<url>https://b2b.isoft-shop.kz/mfu/tproduct/642602135024-monohromnoe-mfu-xerox-versalink-b415dn-b</url>
 <price>615000</price>
 <currencyId>KZT</currencyId>
 <categoryId>910558779244</categoryId>
@@ -25350,7 +25233,7 @@
 <description>Мфу Laser printer/scaner/copier Canon MF3010, (A4, 600dpi, 64MB, 18ppm) + 2 Cartridge Canon 725 (Canon)</description>
 </offer>
 <offer id="IS57FC42592F" available="true">
-<url>https://b2b.isoft-shop.kz/mfu-lazernye-cvetnye/tproduct/681992458344-monohromnoe-lazernoe-mfu-canon-i-s-mf287</url>
+<url>https://b2b.isoft-shop.kz/mfu/tproduct/681992458344-monohromnoe-lazernoe-mfu-canon-i-s-mf287</url>
 <price>208000</price>
 <currencyId>KZT</currencyId>
 <categoryId>910558779244</categoryId>
@@ -25383,6 +25266,17 @@
 <vendor>Canon</vendor>
 <vendorCode>IS5A4F472DAA</vendorCode>
 <description>Тип устройства МФУ · Технология печати лазерный · Цветность ч/б · Формат A3 · Скорость печати 30 стр/мин · Интерфейсы USB 2.0, Ethernet, Wi-Fi · Разрешение печати 1200×1200 dpi · Лотки 1200 листов · Тип сканера Двусторонний автоподатчик документов · Скорость сканирования до 35 изобр./мин</description>
+</offer>
+<offer id="IS5D39F7D19A" available="true">
+<url>https://b2b.isoft-shop.kz/mfu/tproduct/248748922334-tsvetnoe-lazernoe-mfu-canon-imageforce-c</url>
+<price>10957000</price>
+<currencyId>KZT</currencyId>
+<categoryId>910558779244</categoryId>
+<picture>https://static.tildacdn.com/tila3931-6461-4366-a330-613031643830/IS5D39F7D19A_1.jpg</picture>
+<name>Цветное лазерное МФУ Canon IMAGEFORCE C7165 6382C005AA</name>
+<vendor>Canon</vendor>
+<vendorCode>IS5D39F7D19A</vendorCode>
+<description>Тип устройства МФУ</description>
 </offer>
 <offer id="IS5F2535597E" available="true">
 <url>https://b2b.isoft-shop.kz/mfu/tproduct/806106895654-mfu-ink-printerscanercopier-epson-m2110</url>
@@ -25673,7 +25567,7 @@
 <description>Тип устройства МФУ · Формат A4 · Интерфейсы USB 2.0, Wi-Fi</description>
 </offer>
 <offer id="ISA49B776194" available="true">
-<url>https://b2b.isoft-shop.kz/mfu-lazernye-cvetnye/tproduct/577556794644-tsvetnoe-mfu-lexmark-cx951se-100s14894</url>
+<url>https://b2b.isoft-shop.kz/mfu/tproduct/577556794644-tsvetnoe-mfu-lexmark-cx951se-100s14894</url>
 <price>1627000</price>
 <currencyId>KZT</currencyId>
 <categoryId>910558779244</categoryId>
@@ -27271,17 +27165,6 @@
 <vendorCode>IS832CF1A515</vendorCode>
 <description>Вид роутера Корпоративный / проводной · Скорость портов 1 Гбит/с (Gigabit) · Гарантия 1 год · Поколение Wi-Fi Wi-Fi 5 · Скорость 10/100/1000 Мбит/с · Диапазон частот 5 ГГц · Портов 1 · Wi-Fi 802.11a/n/ac</description>
 </offer>
-<offer id="IS837D702F19" available="true">
-<url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/465700438204-router-marshrutizator-tp-link-archer-ax2</url>
-<price>47000</price>
-<currencyId>KZT</currencyId>
-<categoryId>424596428574</categoryId>
-<picture>https://static.tildacdn.com/tila3133-6563-4730-b835-363633323230/IS837D702F19_1.jpg</picture>
-<name>Роутер Маршрутизатор TP-Link Archer AX20</name>
-<vendor>TP-Link</vendor>
-<vendorCode>IS837D702F19</vendorCode>
-<description>Роутер Маршрутизатор TP-Link Archer AX20 (TP-Link)</description>
-</offer>
 <offer id="IS8395F25453" available="true">
 <url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/932379718054-marshrutizator-mikrotik-rb5009uprsin</url>
 <price>165000</price>
@@ -28471,17 +28354,6 @@
 <vendor>HUAWEI eKit</vendor>
 <vendorCode>ISE3ADCD70F3</vendorCode>
 <description>Гарантия 2 года · Вид роутера Корпоративный / проводной · Скорость портов 10 Гбит/с и выше · Портов 7</description>
-</offer>
-<offer id="ISE4E40F1013" available="true">
-<url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/141044645284-router-marshrutizator-mikrotik-ccr2004-1</url>
-<price>325000</price>
-<currencyId>KZT</currencyId>
-<categoryId>424596428574</categoryId>
-<picture>https://static.tildacdn.com/tila3765-3832-4365-b864-353865333537/ISE4E40F1013_1.jpg</picture>
-<name>Роутер Маршрутизатор MikroTik CCR2004-1G-12S+2XS</name>
-<vendor>MikroTik</vendor>
-<vendorCode>ISE4E40F1013</vendorCode>
-<description>Портов 45 · Скорость 10G</description>
 </offer>
 <offer id="ISE78A575B16" available="true">
 <url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/455391713324-marshrutizator-3g4g-mobilnii-tp-link-m72</url>
@@ -32601,6 +32473,18 @@
 <vendor>Dell</vendor>
 <vendorCode>IS3AA0738566</vendorCode>
 <description>Диагональ 34,1″ · Разрешение 3440×1440 · Соотношение сторон 21:9 · Тип матрицы IPS · Яркость 350 кд/м² · Время отклика 5 мс · VESA 100×100 · Размер экрана 34–38″ · Частота обновления 100 Гц · Контрастность 1500:1</description>
+</offer>
+<offer id="IS3B4F843C38" available="true">
+<url>https://b2b.isoft-shop.kz/monitory/tproduct/880562551434-monitor-dell-27-video-conferencing-monit</url>
+<price>258000</price>
+<currencyId>KZT</currencyId>
+<categoryId>929335537584</categoryId>
+<picture>https://static.tildacdn.com/tila3139-3332-4364-a565-633834343936/IS3B4F843C38_1.jpg</picture>
+<picture>https://static.tildacdn.com/tila3030-3831-4830-a632-393938633962/IS3B4F843C38_2.jpg</picture>
+<name>Монитор DELL 27 Video Conferencing Monitor - P2724DEB 210-BFMZ, 68.47 см (27.0-inch), QHD (2560 x 1440) at 60 Hz, IPS, 16:9, 350 cd, m2, AG</name>
+<vendor>Dell</vendor>
+<vendorCode>IS3B4F843C38</vendorCode>
+<description>Диагональ 27,0″ · Разрешение 2560×1440 · Частота обновления 60 Гц · Яркость 350 кд/м² · Тип матрицы IPS · Соотношение сторон 16:9 · Контрастность 1000:1 · Размер экрана 27–29″</description>
 </offer>
 <offer id="IS3C9074BCE8" available="true">
 <url>https://b2b.isoft-shop.kz/monitory/tproduct/612498193124-monitor-dell-pro-24-plus-monitor-p2425d</url>
@@ -42793,7 +42677,7 @@
 <description>Тип устройства Гарнитура · Цвет Чёрный</description>
 </offer>
 <offer id="IS0442F996E5" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki/tproduct/445555551044-bluetooth-naushniki-attack-shark-l50-pro</url>
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/445555551044-bluetooth-naushniki-attack-shark-l50-pro</url>
 <price>25000</price>
 <currencyId>KZT</currencyId>
 <categoryId>813446092544</categoryId>
@@ -42839,7 +42723,7 @@
 <description>Тип устройства Спикерфон</description>
 </offer>
 <offer id="IS06D7D655C7" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki/tproduct/539320986474-bluetooth-naushniki-attack-shark-g800-32</url>
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/539320986474-bluetooth-naushniki-attack-shark-g800-32</url>
 <price>22000</price>
 <currencyId>KZT</currencyId>
 <categoryId>813446092544</categoryId>
@@ -42998,7 +42882,7 @@
 <description>Тип устройства Гарнитура · Цвет Чёрный · Тип подключения Беспроводное · Звучание Стерео</description>
 </offer>
 <offer id="IS10535E9E05" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki/tproduct/644801187134-bluetooth-naushniki-attack-shark-l90-40m</url>
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/644801187134-bluetooth-naushniki-attack-shark-l90-40m</url>
 <price>22000</price>
 <currencyId>KZT</currencyId>
 <categoryId>813446092544</categoryId>
@@ -43254,17 +43138,6 @@
 <vendor>Xiaomi</vendor>
 <vendorCode>IS1B738B38F7</vendorCode>
 <description>Тип устройства Наушники · Материал Пластик · Цвет Белый</description>
-</offer>
-<offer id="IS1C3B90AF02" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/794929653154-naushniki-soundcore-r50i-sinie-a3949</url>
-<price>14000</price>
-<currencyId>KZT</currencyId>
-<categoryId>813446092544</categoryId>
-<picture>https://static.tildacdn.com/tila3135-3031-4834-a136-623361366136/IS1C3B90AF02_1.jpg</picture>
-<name>Наушники soundcore R50i синие A3949</name>
-<vendor>Soundcore</vendor>
-<vendorCode>IS1C3B90AF02</vendorCode>
-<description>Тип устройства Наушники · Цвет Синий</description>
 </offer>
 <offer id="IS1D59714FBB" available="true">
 <url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/852913660084-naushniki-baseus-bass-bf1-lite-open-ear</url>
@@ -44061,6 +43934,17 @@
 <vendorCode>IS659DB737A6</vendorCode>
 <description>Тип подключения Беспроводное · Цвет Белый</description>
 </offer>
+<offer id="IS66263ECE42" available="true">
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/648080261924-garnitura-jabra-evolve2-85-link380a-uc-s</url>
+<price>194000</price>
+<currencyId>KZT</currencyId>
+<categoryId>813446092544</categoryId>
+<picture>https://static.tildacdn.com/tild6136-3539-4165-b161-383365303833/IS66263ECE42_1.jpg</picture>
+<name>Гарнитура Jabra Evolve2 85 Link380a UC стерео чёрная 28599-989-999</name>
+<vendor>Jabra</vendor>
+<vendorCode>IS66263ECE42</vendorCode>
+<description>Интерфейс USB-A · Тип устройства Гарнитура · Цвет Чёрный · Звучание Стерео</description>
+</offer>
 <offer id="IS668AC71054" available="true">
 <url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/753876269634-garnitura-besprovodnaya-logitech-zone-30</url>
 <price>55000</price>
@@ -44274,7 +44158,7 @@
 <description>Цвет Белый · Тип устройства Гарнитура · Назначение Игровое · Тип подключения Беспроводное</description>
 </offer>
 <offer id="IS7CCB90E85F" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki/tproduct/141760001804-bluetooth-naushniki-attack-shark-l50-pro</url>
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/141760001804-bluetooth-naushniki-attack-shark-l50-pro</url>
 <price>25000</price>
 <currencyId>KZT</currencyId>
 <categoryId>813446092544</categoryId>
@@ -44296,7 +44180,7 @@
 <description>Тип устройства Гарнитура · Тип подключения Беспроводное · Назначение Игровое</description>
 </offer>
 <offer id="IS7E750765AA" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki/tproduct/644308804704-jabra-evolve2-50-usb-ca-ms-stereo-25089</url>
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/644308804704-jabra-evolve2-50-usb-ca-ms-stereo-25089</url>
 <price>81000</price>
 <currencyId>KZT</currencyId>
 <categoryId>813446092544</categoryId>
@@ -44342,7 +44226,7 @@
 <description>Тип устройства Гарнитура · Интерфейс USB-C · Цвет Чёрный</description>
 </offer>
 <offer id="IS8046A699E1" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki/tproduct/194900328044-jabra-evolve2-30-se-usb-ca-ms-stereo-231</url>
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/194900328044-jabra-evolve2-30-se-usb-ca-ms-stereo-231</url>
 <price>46000</price>
 <currencyId>KZT</currencyId>
 <categoryId>813446092544</categoryId>
@@ -45256,7 +45140,7 @@
 <description>Тип устройства Гарнитура · Цвет Чёрный · Тип подключения Проводное · Длина кабеля 2 м</description>
 </offer>
 <offer id="ISBFBBC83538" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki/tproduct/312487899794-bluetooth-naushniki-attack-shark-l90-40m</url>
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/312487899794-bluetooth-naushniki-attack-shark-l90-40m</url>
 <price>22000</price>
 <currencyId>KZT</currencyId>
 <categoryId>813446092544</categoryId>
@@ -45280,7 +45164,7 @@
 <description>Тип устройства Гарнитура · Цвет Чёрный · Длина кабеля 1,3 м</description>
 </offer>
 <offer id="ISC093208852" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki/tproduct/425926582454-jabra-evolve2-40-se-usb-ca-uc-stereo-241</url>
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/425926582454-jabra-evolve2-40-se-usb-ca-uc-stereo-241</url>
 <price>66000</price>
 <currencyId>KZT</currencyId>
 <categoryId>813446092544</categoryId>
@@ -45730,7 +45614,7 @@
 <description>Тип устройства Наушники · Цвет Белый</description>
 </offer>
 <offer id="ISD79632C8A9" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki/tproduct/192332068674-garnitura-hyperx-cloud-stinger-3-provodn</url>
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/192332068674-garnitura-hyperx-cloud-stinger-3-provodn</url>
 <price>53000</price>
 <currencyId>KZT</currencyId>
 <categoryId>813446092544</categoryId>
@@ -45738,7 +45622,7 @@
 <name>Гарнитура HyperX Cloud Stinger 3 проводная PC белая BS1T6AA</name>
 <vendor>HyperX</vendor>
 <vendorCode>ISD79632C8A9</vendorCode>
-<description>Тип подключения Проводное · Тип устройства Гарнитура · Цвет Белый</description>
+<description>Тип устройства Гарнитура · Тип подключения Проводное · Цвет Белый · Звучание Стерео</description>
 </offer>
 <offer id="ISD81C762D88" available="true">
 <url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/118735014304-naushniki-huawei-freearc-t0021-green-550</url>
@@ -46110,7 +45994,7 @@
 <description>Тип устройства Наушники · Цвет Чёрный</description>
 </offer>
 <offer id="ISF409F16D74" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki/tproduct/668292808744-jabra-evolve2-40-se-usb-ca-ms-stereo-241</url>
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/668292808744-jabra-evolve2-40-se-usb-ca-ms-stereo-241</url>
 <price>66000</price>
 <currencyId>KZT</currencyId>
 <categoryId>813446092544</categoryId>
@@ -46540,7 +46424,7 @@
 </offer>
 <offer id="IS0E573EF675" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/973419845164-noutbuk-macbook-air-apple-13-inch-silver</url>
-<price>1335000</price>
+<price>1385000</price>
 <currencyId>KZT</currencyId>
 <categoryId>293087419414</categoryId>
 <picture>https://static.tildacdn.com/tila3464-3430-4634-b035-333430383462/IS5657BBA09B_1.png</picture>
@@ -46653,7 +46537,7 @@
 </offer>
 <offer id="IS1D6F2BC0A2" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/450134797334-noutbuk-macbook-apple-air-13-inch-silver</url>
-<price>831000</price>
+<price>862000</price>
 <currencyId>KZT</currencyId>
 <categoryId>293087419414</categoryId>
 <picture>https://static.tildacdn.com/tila6432-6463-4961-b638-313832356564/IS6F11300441_1.png</picture>
@@ -46661,6 +46545,17 @@
 <vendor>APPLE</vendor>
 <vendorCode>IS1D6F2BC0A2</vendorCode>
 <description>Ёмкость 512 ГБ · Диагональ 13,6″ · Разрешение 2560×1664 · Видеокарта Встроенная · Оперативная память 16 ГБ · Операционная система macOS · Процессор Apple M5 · Накопитель 512 ГБ · Тип матрицы IPS · В комплекте Адаптер питания USB-C, кабель USB-C на MagSafe 3 (2 м)</description>
+</offer>
+<offer id="IS1F2D3D4973" available="true">
+<url>https://b2b.isoft-shop.kz/noutbuki/tproduct/719650456904-noutbuk-asus-rog-strix-g18-g815lp-tt229w</url>
+<price>1599000</price>
+<currencyId>KZT</currencyId>
+<categoryId>293087419414</categoryId>
+<picture>https://static.tildacdn.com/tila3638-6439-4037-a131-343630326637/IS1F2D3D4973_1.jpg</picture>
+<name>Ноутбук ASUS ROG Strix G18 G815LP-TT229W 18-inch 2.5K 300Hz Core Ultra 9 290HX Plus 16GB 1TB RTX5070 Win</name>
+<vendor>ASUS</vendor>
+<vendorCode>IS1F2D3D4973</vendorCode>
+<description>Видеокарта RTX 5070 · Диагональ 18″ · Ёмкость 1 ТБ · Оперативная память 16 ГБ · Частота обновления 300 Гц · Линейка процессора Core Ultra 9 · Тип памяти DDR5 · Процессор Intel Core Ultra 9 290HX · Накопитель 1 ТБ · Операционная система Windows 11 Home</description>
 </offer>
 <offer id="IS1F527E0AC1" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/101136601194-noutbuk-asus-90nb17w1-m007c0-zenbook-a16</url>
@@ -47144,7 +47039,7 @@
 </offer>
 <offer id="IS4CEE1A6847" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/407618165624-noutbuk-macbook-air-apple-15-inch-silver</url>
-<price>1802000</price>
+<price>1869000</price>
 <currencyId>KZT</currencyId>
 <categoryId>293087419414</categoryId>
 <picture>https://static.tildacdn.com/tila3339-6230-4161-b133-383166623836/IS7572302502_1.png</picture>
@@ -47528,7 +47423,7 @@
 </offer>
 <offer id="IS6D8C294018" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/541523915134-noutbuk-apple-macbook-air-13-inch-starli</url>
-<price>1135000</price>
+<price>1177000</price>
 <currencyId>KZT</currencyId>
 <categoryId>293087419414</categoryId>
 <picture>https://static.tildacdn.com/tila3363-6363-4338-a533-343963613564/IS11A407C150_1.png</picture>
@@ -47963,7 +47858,7 @@
 <name>Ноутбук DELL Pro 16 PC16255 210-BQPB, AMD Ryzen 5 PRO 230, 16GB, 512GB SSD, 16.0-inch FHD+, FgrPr, FHD, IR Cam, Mic, WLAN + BT, W11 Pro</name>
 <vendor>Dell</vendor>
 <vendorCode>IS91F17CECED</vendorCode>
-<description>Диагональ 16″ · Камера IR · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 Pro · Подсветка клавиатуры есть · Процессор AMD Ryzen 5 Pro 230 · Линейка процессора Ryzen 5 · Семья ОС Windows 11</description>
+<description>Ёмкость 512 ГБ · Диагональ 16″ · Камера IR · Оперативная память 16 ГБ · Операционная система Windows 11 Pro · Подсветка клавиатуры есть · Процессор AMD Ryzen 5 Pro 230 · Линейка процессора Ryzen 5 · Семья ОС Windows 11 · Тип памяти DDR5</description>
 </offer>
 <offer id="IS922DD740B2" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/210037477904-noutbuk-lenovo-v15-g5-irli5-13420h156-in</url>
@@ -48000,7 +47895,7 @@
 </offer>
 <offer id="IS9639A6434C" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/476083463464-noutbuk-macbook-air-apple-13-inch-silver</url>
-<price>1669000</price>
+<price>1731000</price>
 <currencyId>KZT</currencyId>
 <categoryId>293087419414</categoryId>
 <picture>https://static.tildacdn.com/tila3464-3430-4634-b035-333430383462/IS5657BBA09B_1.png</picture>
@@ -48244,7 +48139,7 @@
 </offer>
 <offer id="ISAEDD757CC3" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/429317717594-noutbuk-apple-macbook-air-13-inch-midnig</url>
-<price>881000</price>
+<price>914000</price>
 <currencyId>KZT</currencyId>
 <categoryId>293087419414</categoryId>
 <picture>https://static.tildacdn.com/tila3236-6561-4730-a430-393566306530/IS1696C0568E_1.png</picture>
@@ -48531,7 +48426,7 @@
 </offer>
 <offer id="ISCF0F225431" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/196354836364-noutbuk-macbook-apple-air-13-inch-sky-bl</url>
-<price>761000</price>
+<price>831000</price>
 <currencyId>KZT</currencyId>
 <categoryId>293087419414</categoryId>
 <picture>https://static.tildacdn.com/tild3835-3266-4661-a266-343837383936/ISC524E1E900_1.png</picture>
@@ -48895,7 +48790,7 @@
 </offer>
 <offer id="ISEF8767BD50" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/117601690274-noutbuk-macbook-apple-air-15-inch-starli</url>
-<price>2470000</price>
+<price>2562000</price>
 <currencyId>KZT</currencyId>
 <categoryId>293087419414</categoryId>
 <picture>https://static.tildacdn.com/tila3339-3339-4831-a536-653566656436/ISF6D6DEA021_1.png</picture>
@@ -55613,17 +55508,6 @@
 <vendorCode>IS5C3D70175B</vendorCode>
 <description>Количество портов 48 · Высота в юнитах 2U · Экранирование UTP</description>
 </offer>
-<offer id="IS5EC29DF0D2" available="true">
-<url>https://b2b.isoft-shop.kz/patch-paneli/tproduct/528141179094-patch-panel-ship-p197-48ah</url>
-<price>26000</price>
-<currencyId>KZT</currencyId>
-<categoryId>830436853714</categoryId>
-<picture>https://static.tildacdn.com/stor3630-3637-4362-b738-316438626466/7a1fab3a85fed5c5ed9294088fce5303.jpg</picture>
-<name>Патч панель SHIP P197-48AH</name>
-<vendor>Ship</vendor>
-<vendorCode>IS5EC29DF0D2</vendorCode>
-<description>Количество портов 48 · Высота в юнитах 1U · Экранирование UTP</description>
-</offer>
 <offer id="IS6C53893631" available="true">
 <url>https://b2b.isoft-shop.kz/patch-paneli/tproduct/308486899734-patch-panel-ship-p197-24l5</url>
 <price>18000</price>
@@ -56003,7 +55887,7 @@
 <description>Формат A4 · Скорость печати 34 стр/мин · Разрешение печати 600×600 dpi · Лотки 251 лист · Максимальная нагрузка 30 000 стр./мес · Рекомендуемая нагрузка 2 500 стр./мес · Тип устройства Принтер · Цветность ч/б · Класс скорости печати 26–45 стр/мин · Интерфейсы USB 2.0, Ethernet 10/100, Wi-Fi</description>
 </offer>
 <offer id="ISAEC5262345" available="true">
-<url>https://b2b.isoft-shop.kz/printery-i-mfu/tproduct/931733334314-tsvetnoi-lazernii-printer-canon-i-s-lbp6</url>
+<url>https://b2b.isoft-shop.kz/printery/tproduct/931733334314-tsvetnoi-lazernii-printer-canon-i-s-lbp6</url>
 <price>154000</price>
 <currencyId>KZT</currencyId>
 <categoryId>883275389424</categoryId>
@@ -58234,6 +58118,17 @@
 <vendor>Ship</vendor>
 <vendorCode>ISF923C41BC8</vendorCode>
 <description>Количество портов 2 · Монтаж встраиваемая/модуль</description>
+</offer>
+<offer id="ISFECEDC2315" available="true">
+<url>https://b2b.isoft-shop.kz/rozetki-i-moduli/tproduct/704552901624-informatsionnaya-rozetka-dvoinaya-niloe</url>
+<price>7000</price>
+<currencyId>KZT</currencyId>
+<categoryId>323347597754</categoryId>
+<picture>https://static.tildacdn.com/tila3730-3861-4231-b761-326430653666/704552901624_1.jpg</picture>
+<name>Информационная розетка двойная Niloe Step 2XRJ45 Кат.6 UTP Чёрный 863564</name>
+<vendor>Legrand</vendor>
+<vendorCode>ISFECEDC2315</vendorCode>
+<description>Категория кабеля 6 · Цвет чёрный · Тип разъёма RJ45 · Количество портов 2</description>
 </offer>
 <offer id="IS01784CFBCC" available="true">
 <url>https://b2b.isoft-shop.kz/skud-i-turnikety/tproduct/711527257314-kontrolnii-schitivatel-dahua-dhi-asm100</url>
@@ -63284,18 +63179,6 @@
 <vendorCode>ISB817AD3596</vendorCode>
 <description>Тип устройства Коммутатор · Портов 5 · Скорость 10/100/1000 Мбит/с · Уровень L2 · Управление Управляемый · Класс по числу портов До 10 портов</description>
 </offer>
-<offer id="ISB841162580" available="true">
-<url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/687039192564-kommutator-dahua-dh-cs4228-24gt-240</url>
-<price>213000</price>
-<currencyId>KZT</currencyId>
-<categoryId>737078043964</categoryId>
-<picture>https://static.tildacdn.com/stor6434-3939-4738-a565-643737656263/380f6ddeefd4db01f23df5b61ed10f6f.jpg</picture>
-<picture>https://static.tildacdn.com/tild3931-3664-4334-b638-646166363366/687039192564_1.jpg</picture>
-<name>Коммутатор Dahua DH-CS4228-24GT-240</name>
-<vendor>Dahua</vendor>
-<vendorCode>ISB841162580</vendorCode>
-<description>Скорость 10/100/1000 Мбит/с · Управление Управляемый · Слотов SFP 2 · Уровень L2 · Бюджет PoE 240 Вт</description>
-</offer>
 <offer id="ISB865282FA9" available="true">
 <url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/250919461984-kommutator-h3c-ls5120v3-28s-hpwr-li-gl-s</url>
 <price>422000</price>
@@ -65835,7 +65718,7 @@
 <name>Системный блок Pulser Ryzen 5 7500F, 3.7 ГГц, B650, 32 ГБ ОЗУ, SSD 1 ТБ M.2, RTX 5060, 8 ГБ, без DVD, БП 600 Вт, монитор Sanc 27-inch</name>
 <vendor>Pulser</vendor>
 <vendorCode>IS05BA34C216</vendorCode>
-<description>Ёмкость 1 ТБ · Оперативная память 32 ГБ · Видеокарта RTX 5060 · Диагональ 27″</description>
+<description>Видеокарта RTX 5060 · Диагональ 27″ · Ёмкость 1 ТБ · Оперативная память 32 ГБ · Процессор AMD Ryzen 5 7500F · Накопитель 1 ТБ · Тип накопителя SSD · Блок питания 600 Вт</description>
 </offer>
 <offer id="IS06AB8BE0D3" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/761826515844-sistemnii-blok-pulser-core-i5-12400-25-g</url>
@@ -65917,7 +65800,7 @@
 <name>Системный блок Pulser Core i7-14700KF, 3.4 ГГц, Z790, 32 ГБ ОЗУ, SSD 1 ТБ M.2, RTX 5080, 16 ГБ, без DVD, БП 1000 Вт</name>
 <vendor>Pulser</vendor>
 <vendorCode>IS14BE965CAB</vendorCode>
-<description>Ёмкость 1 ТБ · Оперативная память 32 ГБ · Видеокарта RTX 5080 · Блок питания 1000 Вт</description>
+<description>Видеокарта RTX 5080 · Ёмкость 1 ТБ · Оперативная память 32 ГБ · Процессор Intel Core i7-14700KF · Накопитель 1 ТБ · Тип накопителя SSD · Блок питания 1000 Вт</description>
 </offer>
 <offer id="IS1AE3E88DC5" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/346731806604-sistemnii-blok-pulser-core-ultra-5-245kf</url>
@@ -66054,7 +65937,7 @@
 <name>Системный блок Pulser Core i3-14100, 3.5 ГГц, H610, 16 ГБ ОЗУ, SSD 1 ТБ, без DVD, корпус ATX, БП 450 Вт</name>
 <vendor>Pulser</vendor>
 <vendorCode>IS371FD10860</vendorCode>
-<description>Ёмкость 1 ТБ · Оперативная память 16 ГБ</description>
+<description>Ёмкость 1 ТБ · Оперативная память 16 ГБ · Процессор Intel Core i3-14100 · Накопитель 1 ТБ · Тип накопителя SSD · Блок питания 450 Вт</description>
 </offer>
 <offer id="IS390E5838FD" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/607481748014-sistemnii-blok-pulser-core-i5-12400-25-g</url>
@@ -66527,7 +66410,7 @@
 <name>Системный блок Pulser Ryzen 5 5600X, 3.7 ГГц, A520, 16 ГБ ОЗУ, SSD 512 ГБ M.2, GTX 1660 S, 6 ГБ, без DVD, БП 700 Вт</name>
 <vendor>Pulser</vendor>
 <vendorCode>ISA6EC4928F9</vendorCode>
-<description>Ёмкость 512 ГБ · Оперативная память 16 ГБ · Видеокарта GTX 1660 SUPER · Блок питания 700 Вт</description>
+<description>Видеокарта GTX 1660 SUPER · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Процессор AMD Ryzen 5 5600X · Накопитель 512 ГБ · Тип накопителя SSD · Блок питания 700 Вт</description>
 </offer>
 <offer id="ISA720152301" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/340104963364-sistemnii-blok-pulser-ryzen-5-7500f-37-g</url>
@@ -66672,7 +66555,7 @@
 <name>Системный блок Pulser Ryzen 5 5600X, 3.7 ГГц, B550, 16 ГБ ОЗУ, SSD 512 ГБ, RTX 5060, 8 ГБ, без DVD, БП 700 Вт</name>
 <vendor>Pulser</vendor>
 <vendorCode>ISD2227E3E5C</vendorCode>
-<description>Ёмкость 512 ГБ · Оперативная память 16 ГБ · Видеокарта RTX 5060 · Блок питания 700 Вт</description>
+<description>Видеокарта RTX 5060 · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Процессор AMD Ryzen 5 5600X · Накопитель 512 ГБ · Тип накопителя SSD · Блок питания 700 Вт</description>
 </offer>
 <offer id="ISD454F0EA44" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/581988409054-sistemnii-blok-pulser-ryzen-9-9950x-43-g</url>
@@ -66698,7 +66581,7 @@
 <name>Системный блок Pulser Core i7-14700F, 2.1 ГГц, B760, 32 ГБ ОЗУ, SSD 1 ТБ M.2, RTX 5070, 12 ГБ, без DVD, БП 750 Вт</name>
 <vendor>Pulser</vendor>
 <vendorCode>ISD6A70EECDB</vendorCode>
-<description>Блок питания 750 Вт · Видеокарта RTX 5070 · Ёмкость 1 ТБ · Оперативная память 32 ГБ</description>
+<description>Видеокарта RTX 5070 · Ёмкость 1 ТБ · Оперативная память 32 ГБ · Процессор Intel Core i7-14700F · Накопитель 1 ТБ · Тип накопителя SSD · Блок питания 750 Вт</description>
 </offer>
 <offer id="ISD842AD5EB8" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/356646435964-sistemnii-blok-pulser-core-i7-14700f-21</url>
@@ -66846,7 +66729,7 @@
 <name>Системный блок Pulser Ryzen 5 5500, 3.6 ГГц, A520, 16 ГБ ОЗУ, SSD 512 ГБ, RX 550, 4 ГБ, без DVD, корпус ATX, БП 450 Вт</name>
 <vendor>Pulser</vendor>
 <vendorCode>ISF533BEB4BD</vendorCode>
-<description>Ёмкость 512 ГБ · Оперативная память 16 ГБ · Видеокарта RX 550</description>
+<description>Видеокарта RX 550 · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Процессор AMD Ryzen 5 5500 · Накопитель 512 ГБ · Тип накопителя SSD · Блок питания 450 Вт</description>
 </offer>
 <offer id="ISF5ADCF55B6" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/432890427014-sistemnii-blok-pulser-ryzen-5-7500f-37-g</url>
@@ -67560,19 +67443,6 @@
 <vendor>Samsung</vendor>
 <vendorCode>IS14AE217A51</vendorCode>
 <description>Диагональ 55″</description>
-</offer>
-<offer id="IS196F717F01" available="true">
-<url>https://b2b.isoft-shop.kz/televizory/tproduct/180562510154-televizor-samsung-qe75qn80hauxce</url>
-<price>1373000</price>
-<currencyId>KZT</currencyId>
-<categoryId>382270799644</categoryId>
-<picture>https://static.tildacdn.com/stor3138-6165-4132-b632-616137353034/fc6b58556ca308c70ab988979fa88c68.jpg</picture>
-<picture>https://static.tildacdn.com/tild3538-3432-4131-a563-376233353538/180562510154_1.jpg</picture>
-<picture>https://static.tildacdn.com/tild3136-3365-4434-b235-366663353666/180562510154_2.jpg</picture>
-<name>Телевизор Samsung QE75QN80HAUXCE</name>
-<vendor>Samsung</vendor>
-<vendorCode>QE75QN80HAUXCE</vendorCode>
-<description>Партномер: QE75QN80HAUXCE</description>
 </offer>
 <offer id="IS25D3789302" available="true">
 <url>https://b2b.isoft-shop.kz/televizory/tproduct/215713540194-smart-televizor-dahua-dhi-ltv65-qsd400-6</url>

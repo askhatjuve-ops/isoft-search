@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 06:40">
+<yml_catalog date="2026-11-30 20:54">
 <shop>
 <name>iSoft</name>
 <company>iSoft</company>
@@ -32484,7 +32484,7 @@
 <name>Монитор DELL 27 Video Conferencing Monitor - P2724DEB 210-BFMZ, 68.47 см (27.0-inch), QHD (2560 x 1440) at 60 Hz, IPS, 16:9, 350 cd, m2, AG</name>
 <vendor>Dell</vendor>
 <vendorCode>IS3B4F843C38</vendorCode>
-<description>Диагональ 27,0″ · Разрешение 2560×1440 · Частота обновления 60 Гц · Яркость 350 кд/м² · Тип матрицы IPS · Соотношение сторон 16:9 · Контрастность 1000:1 · Размер экрана 27–29″</description>
+<description>Диагональ 27,0″ · Контрастность 1000:1 · Разрешение 2560×1440 · Соотношение сторон 16:9 · Тип матрицы IPS · Частота обновления 60 Гц · Яркость 350 кд/м² · Размер экрана 27–29″</description>
 </offer>
 <offer id="IS3C9074BCE8" available="true">
 <url>https://b2b.isoft-shop.kz/monitory/tproduct/612498193124-monitor-dell-pro-24-plus-monitor-p2425d</url>
@@ -43943,7 +43943,7 @@
 <name>Гарнитура Jabra Evolve2 85 Link380a UC стерео чёрная 28599-989-999</name>
 <vendor>Jabra</vendor>
 <vendorCode>IS66263ECE42</vendorCode>
-<description>Интерфейс USB-A · Тип устройства Гарнитура · Цвет Чёрный · Звучание Стерео</description>
+<description>Тип устройства Гарнитура · Цвет Чёрный · Интерфейс USB-A · Звучание Стерео</description>
 </offer>
 <offer id="IS668AC71054" available="true">
 <url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/753876269634-garnitura-besprovodnaya-logitech-zone-30</url>
@@ -46266,6 +46266,17 @@
 <vendor>HP</vendor>
 <vendorCode>IS0156BDF8AB</vendorCode>
 <description>Bluetooth 5.4 · Wi-Fi Wi-Fi 7 · Видеокарта Встроенная · Диагональ 16″ · Камера IR + 5 Мп · Линейка процессора Ryzen 7 · Ёмкость 1 ТБ · Оперативная память 24 ГБ · Операционная система Windows 11 Pro · Процессор Ryze7 250</description>
+</offer>
+<offer id="IS0194368B96" available="true">
+<url>https://b2b.isoft-shop.kz/noutbuki/tproduct/256263337524-noutbuk-macbook-apple-air-13-inch-midnig</url>
+<price>1385000</price>
+<currencyId>KZT</currencyId>
+<categoryId>293087419414</categoryId>
+<picture>https://static.tildacdn.com/tila3236-6561-4730-a430-393566306530/IS1696C0568E_1.png</picture>
+<name>Ноутбук MacBook APPLE AIR, 13-INCH, MIDNIGHT, MODEL A3449, 32GB, 1TB, SSD, TWO THUNDERBOLT 4 PORTS, TOUCH ID, LIQUID RETINA DISPLAY</name>
+<vendor>APPLE</vendor>
+<vendorCode>IS0194368B96</vendorCode>
+<description>Ёмкость 1 ТБ · Оперативная память 32 ГБ</description>
 </offer>
 <offer id="IS035661B025" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/617330612734-14-inch-noutbuk-asus-zenbook-duo-ux8406c</url>
@@ -60857,6 +60868,17 @@
 <vendorCode>IS5275E42403</vendorCode>
 <description>Управляемый, уровень L3. Уровень L3 значит, что устройство не только разносит кадры внутри одной сети, но и маршрутизирует трафик между разными подсетями — отдельный роутер для этого не нужен. 24 порта Ethernet 10/100/1000 Мбит/с. Разъём RJ-45 — обычная витая пара, тот же коннектор, что у настольного компьютера. Такую ёмкость берут на этаж целиком: рабочие места, камеры и точки доступа с одного коммутатора. Запись вида 10/100/1000 читается так: порт сам подстроится под скорость того, что в него включили, и техника прежних поколений на 100 Мбит/с продолжит работать. Четыре порта SFP для оптики. SFP — гнездо под сменный модуль, а не готовый оптический порт: сам модуль берётся отдельно и подбирается под расстояние и тип волокна. Через SFP связывают этажи и здания, куда витая пара уже не дотягивается. Камеры и точки доступа получают питание по сетевому кабелю (стандарт 802.3af/at, общий бюджет 240 Вт). PoE читается как питание по сети: данные и электричество идут по одному кабелю, и камере или точке доступа отдельная розетка на месте установки не нужна. Стандарт 802.3af отдаёт до 15,4 Вт на порт, 802.3at — до 30 Вт. Общее число делится на все порты сразу, поэтому взять его целиком может не каждое гнездо. Такой бюджет рассчитан на объект целиком: камеры по периметру вместе с точками доступа внутри. Работает от сети 100–240 В. Рабочая температура от −5 до +50 °C. Монтаж в стойку. Корпус шириной 19 дюймов встаёт в стандартный серверный шкаф на штатные уши, переходники не требуются.</description>
 </offer>
+<offer id="IS52B96F03FF" available="true">
+<url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/534945444294-kommutator-tp-link-sg3428</url>
+<price>156000</price>
+<currencyId>KZT</currencyId>
+<categoryId>737078043964</categoryId>
+<picture>https://static.tildacdn.com/tila3537-3235-4037-b435-323738316534/IS52B96F03FF_1.jpg</picture>
+<name>Коммутатор TP-Link SG3428</name>
+<vendor>TP-Link</vendor>
+<vendorCode>IS52B96F03FF</vendorCode>
+<description>Коммутатор TP-Link SG3428 (TP-Link)</description>
+</offer>
 <offer id="IS52C66005DA" available="true">
 <url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/868078663944-kommutator-h3c-ls-6520x-16st-si-gl</url>
 <price>618000</price>
@@ -61518,6 +61540,17 @@
 <vendor>Dahua</vendor>
 <vendorCode>DH-PFS3010-8ET-65</vendorCode>
 <description>Партномер: DH-PFS3010-8ET-65</description>
+</offer>
+<offer id="IS6EB0B0C449" available="true">
+<url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/923198302624-kommutator-tp-link-tl-sg1005p</url>
+<price>32000</price>
+<currencyId>KZT</currencyId>
+<categoryId>737078043964</categoryId>
+<picture>https://static.tildacdn.com/tila3965-6235-4034-b131-346665373538/IS6EB0B0C449_1.jpg</picture>
+<name>Коммутатор TP-Link TL-SG1005P</name>
+<vendor>TP-Link</vendor>
+<vendorCode>IS6EB0B0C449</vendorCode>
+<description>Коммутатор TP-Link TL-SG1005P (TP-Link)</description>
 </offer>
 <offer id="IS707DD6D0E3" available="true">
 <url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/872420922654-kommutator-tp-link-sg3428x</url>

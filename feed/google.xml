@@ -1085,7 +1085,7 @@
 <item>
 <g:id>IS156F0BD003</g:id>
 <title>Ssd SSD-накопитель M.2 PCIe 512 GB Afox ME300-512QN, PCIe 3.0 x4, NVMe</title>
-<description>Форм-фактор M.2 · Ёмкость 512 ГБ · Интерфейс PCIE 3.0 X4</description>
+<description>Ёмкость 512 ГБ · Интерфейс PCIE 3.0 X4 · Форм-фактор M.2</description>
 <link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/383638302534-ssd-ssd-nakopitel-m2-pcie-512-gb-afox-me</link>
 <g:image_link>https://static.tildacdn.com/tila6539-3364-4161-b634-333139376338/383638302534_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3939-6537-4930-b465-646266623030/383638302534_2.jpg</g:additional_image_link>
@@ -1430,7 +1430,7 @@
 <item>
 <g:id>IS49706C903B</g:id>
 <title>Ssd SSD-накопитель Kingston FURY Renegade SFYRDK/2000G M.2 NVMe PCIe 4.0 HeatSink</title>
-<description>Форм-фактор M.2 · Ёмкость 2 ТБ · Интерфейс NVME · Скорость чтения 7300 МБ/с · Скорость записи 7000 МБ/с</description>
+<description>Интерфейс NVME · Форм-фактор M.2 · Ёмкость 2 ТБ · Скорость чтения 7300 МБ/с · Скорость записи 7000 МБ/с</description>
 <link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/340136974674-ssd-ssd-nakopitel-kingston-fury-renegade</link>
 <g:image_link>https://static.tildacdn.com/stor3434-3562-4138-b731-643730616463/679b1d4a011ab46026e1535c7639cebc.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild6265-3962-4466-b139-303433373865/340136974674_1.jpg</g:additional_image_link>
@@ -8176,6 +8176,34 @@
 <g:product_type>Видеокарты</g:product_type>
 </item>
 <item>
+<g:id>IS4D98798D13</g:id>
+<title>Видеокарта PNY NVIDIA RTX PRO 4000 Blackwell OEM Version, PCI-Express x16 Gen 5.0 PNY PNY NVIDIA RTX PRO 4000 BLACKWELL OEM VERSION, PCI-EXPRESS X16 G</title>
+<description>Видеовыходы DP x 4 · Объём видеопамяти 24 ГБ · Разрядность шины 192 бит · Тип видеопамяти GDDR7</description>
+<link>https://b2b.isoft-shop.kz/videokarty/tproduct/429946916304-videokarta-pny-nvidia-rtx-pro-4000-black</link>
+<g:image_link>https://static.tildacdn.com/tila6663-3565-4636-b930-316263396261/IS4D98798D13_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>1931000 KZT</g:price>
+<g:brand>PNY</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Video Cards &amp; Adapters</g:google_product_category>
+<g:product_type>Видеокарты</g:product_type>
+</item>
+<item>
+<g:id>IS53352AA8D4</g:id>
+<title>Видеокарта PNY NVIDIA RTX 4500 PRO Blackwell PCI-Express x16 Gen 5.0, 11.2 x 26.7 см, L FHFL Dual Slot, 32 GB GDDR7 ECC 256-bit PNY NVIDIA RTX 4500 PR</title>
+<description>Графический процессор RTX 4500 · Объём видеопамяти 32 ГБ · Разрядность шины 256 бит · Тип видеопамяти GDDR7 · Серия видеокарты GeForce RTX 4000</description>
+<link>https://b2b.isoft-shop.kz/videokarty/tproduct/594811659074-videokarta-pny-nvidia-rtx-4500-pro-black</link>
+<g:image_link>https://static.tildacdn.com/tild3032-3339-4130-a638-643932666665/IS53352AA8D4_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>2951000 KZT</g:price>
+<g:brand>PNY</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Video Cards &amp; Adapters</g:google_product_category>
+<g:product_type>Видеокарты</g:product_type>
+</item>
+<item>
 <g:id>IS54342D298D</g:id>
 <title>Видеокарта Palit GeForce RTX 5060TI INFINITY 3 16 ГБ</title>
 <description>RTX5060Ti INFINITY 3 16GB (4710562245189), (NE7506T019T1-GB2061S), GDDR7, 128bit, 3-DP, HDMI, 291.9*116.6*41.3 мм, Цветная коробка</description>
@@ -8217,6 +8245,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>118000 KZT</g:price>
 <g:brand>MAXSUN</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Video Cards &amp; Adapters</g:google_product_category>
+<g:product_type>Видеокарты</g:product_type>
+</item>
+<item>
+<g:id>IS5F4D77D470</g:id>
+<title>Видеокарта GPU NVIDIA,16 GB, ZOTAC RTX 5060 Ti TWIN EDGE WHITE [ZT-B50620Q-10M],HDMI/3DP,GDDR7/128-bit</title>
+<description>Видеовыходы HDMI / DP x 3 · Графический процессор RTX 5060Ti · Объём видеопамяти 16 ГБ · Разрядность шины 128 бит · Тип видеопамяти GDDR7 · Серия видеокарты GeForce RTX 5000</description>
+<link>https://b2b.isoft-shop.kz/videokarty/tproduct/569492839994-videokarta-gpu-nvidia16-gb-zotac-rtx-506</link>
+<g:image_link>https://static.tildacdn.com/tila3266-6563-4261-b966-343861393863/IS5F4D77D470_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>565000 KZT</g:price>
+<g:brand>ZOTAC</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Video Cards &amp; Adapters</g:google_product_category>
@@ -8356,6 +8398,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>576000 KZT</g:price>
 <g:brand>ASUS</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Video Cards &amp; Adapters</g:google_product_category>
+<g:product_type>Видеокарты</g:product_type>
+</item>
+<item>
+<g:id>IS8210DF3372</g:id>
+<title>Видеокарта GPU NVIDIA,16 GB, ZOTAC RTX 5070 Ti SOLID CORE OC WHITE ED [ZT-B50710Q2-10P],HDMI/3DP,GDDR7/256-bit</title>
+<description>Объём видеопамяти 16 ГБ · Графический процессор RTX 5070 Ti · Тип видеопамяти GDDR7 · Разрядность шины 256 бит · Видеовыходы HDMI / DP x 3 · Серия видеокарты GeForce RTX 5000</description>
+<link>https://b2b.isoft-shop.kz/videokarty/tproduct/779323556304-videokarta-gpu-nvidia16-gb-zotac-rtx-507</link>
+<g:image_link>https://static.tildacdn.com/tila3934-6262-4563-a137-646632373739/IS8210DF3372_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>943000 KZT</g:price>
+<g:brand>ZOTAC</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Video Cards &amp; Adapters</g:google_product_category>
@@ -8589,6 +8645,20 @@
 <g:product_type>Видеокарты</g:product_type>
 </item>
 <item>
+<g:id>ISB0BE3A1090</g:id>
+<title>Видеокарта ASUS Video Card NVIDIA RTX 5070 12 GB GDDR7 192 bit 1x HDMI 2.1b 3x DisplayPort 2.1b</title>
+<description>Видеовыходы HDMI / DP x 3 · Графический процессор RTX 5070 · Объём видеопамяти 12 ГБ · Разрядность шины 192 бит · Тип видеопамяти GDDR7 · Серия видеокарты GeForce RTX 5000</description>
+<link>https://b2b.isoft-shop.kz/videokarty/tproduct/267160532954-videokarta-asus-video-card-nvidia-rtx-50</link>
+<g:image_link>https://static.tildacdn.com/tila6533-6433-4630-b566-353330626261/ISB0BE3A1090_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>625000 KZT</g:price>
+<g:brand>ASUS</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Video Cards &amp; Adapters</g:google_product_category>
+<g:product_type>Видеокарты</g:product_type>
+</item>
+<item>
 <g:id>ISB22D68153B</g:id>
 <title>Видеокарта Palit GeForce RTX 3050 STORMX 6 ГБ</title>
 <description>RTX3050 STORMX V1 6G (4710562244625), (NE63050018JE-1072F), GDDR6, 96bit, DP, DVI, HDMI, 162*117*40 мм, Цветная коробка</description>
@@ -8704,6 +8774,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>631000 KZT</g:price>
 <g:brand>XFX</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Video Cards &amp; Adapters</g:google_product_category>
+<g:product_type>Видеокарты</g:product_type>
+</item>
+<item>
+<g:id>ISCE17E2ED97</g:id>
+<title>Видеокарта GPU NVIDIA,16 GB, ZOTAC RTX 5060 Ti AMP [ZT-B50620F-10M],HDMI/3DP,GDDR7/128-bit</title>
+<description>Объём видеопамяти 16 ГБ · Графический процессор RTX 5060Ti · Тип видеопамяти GDDR7 · Разрядность шины 128 бит · Видеовыходы HDMI / DP x 3 · Серия видеокарты GeForce RTX 5000</description>
+<link>https://b2b.isoft-shop.kz/videokarty/tproduct/670678160134-videokarta-gpu-nvidia16-gb-zotac-rtx-506</link>
+<g:image_link>https://static.tildacdn.com/tila6532-3130-4037-a233-376264666561/ISCE17E2ED97_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>544000 KZT</g:price>
+<g:brand>ZOTAC</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Video Cards &amp; Adapters</g:google_product_category>
@@ -8836,7 +8920,7 @@
 <item>
 <g:id>ISF318AF62E7</g:id>
 <title>Видеокарта PNY NVIDIA RTX PRO 2000 Blackwell OEM Version, PCI-Express x16 Gen 5.0 PNY PNY NVIDIA RTX PRO 2000 BLACKWELL OEM VERSION, PCI-EXPRESS X16 G</title>
-<description>Объём видеопамяти 16 ГБ · Графический процессор Nvidia RTX PRO 2000 · Тип видеопамяти GDDR7 · Разрядность шины 128 бит · Видеовыходы HDMI / DP</description>
+<description>Графический процессор Nvidia RTX PRO 2000 · Видеовыходы HDMI / DP · Объём видеопамяти 16 ГБ · Разрядность шины 128 бит · Тип видеопамяти GDDR7</description>
 <link>https://b2b.isoft-shop.kz/videokarty/tproduct/486569086734-videokarta-pny-nvidia-rtx-pro-2000-black</link>
 <g:image_link>https://static.tildacdn.com/stor3031-3038-4134-a637-633338373463/5d0c61a8ddaaa53d4b82398e228ce53e.png</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -10820,6 +10904,20 @@
 <g:product_type>Домофоны</g:product_type>
 </item>
 <item>
+<g:id>IS0545854833</g:id>
+<title>Жёсткий диск SEAGATE HDD Server Exos X24 HDD 512E/4KN (3.5-inch/ 16TB/ SATA 6Gb/s / 7200rpm) ISE</title>
+<description>Интерфейс SATA III · Скорость вращения 7200 об/мин</description>
+<link>https://b2b.isoft-shop.kz/zhestkie-diski/tproduct/418316001374-zhyostkii-disk-seagate-hdd-server-exos-x</link>
+<g:image_link>https://static.tildacdn.com/tila6239-3339-4736-b937-646630393066/IS8E207709DD_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>507000 KZT</g:price>
+<g:brand>SEAGATE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
+<g:product_type>Жёсткие диски</g:product_type>
+</item>
+<item>
 <g:id>IS05F40A3E16</g:id>
 <title>Жёсткий диск ADATA HD720 2TB External HDD, USB 3.1, waterproof/dustproof/shockproof, Blue</title>
 <description>Ёмкость 2 ТБ · Интерфейс USB 3.1 · Класс ёмкости 1,2–2 ТБ</description>
@@ -11218,6 +11316,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>120000 KZT</g:price>
 <g:brand>WESTERN DIGITAL</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
+<g:product_type>Жёсткие диски</g:product_type>
+</item>
+<item>
+<g:id>IS4232A20F16</g:id>
+<title>Жёсткий диск HDD Server TOSHIBA MG10 20TB MAMR 512e, 3.5-inch, 512MB, 7200RPM, SAS, SKU: HDEA00SGEA51F</title>
+<description>Ёмкость 20 ТБ · Интерфейс SAS · Скорость вращения 7200 об/мин · Форм-фактор 3.5″ · Класс ёмкости от 14 ТБ</description>
+<link>https://b2b.isoft-shop.kz/zhestkie-diski/tproduct/424646878754-zhyostkii-disk-hdd-server-toshiba-mg10-2</link>
+<g:image_link>https://static.tildacdn.com/tild3233-3664-4134-b236-336666656338/IS4232A20F16_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>459000 KZT</g:price>
+<g:brand>Toshiba</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
@@ -11726,6 +11838,20 @@
 <g:image_link>https://static.tildacdn.com/tild3938-6362-4536-b837-653734383339/ISC266279011_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
 <g:price>142000 KZT</g:price>
+<g:brand>SEAGATE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
+<g:product_type>Жёсткие диски</g:product_type>
+</item>
+<item>
+<g:id>ISC266279011</g:id>
+<title>Жёсткий диск SEAGATE HDD Server Exos 7E10 512E/4kn (3.5-inch/ 6TB/ SATA 6Gb/s / 7200rpm)</title>
+<description>Интерфейс SATA III · Скорость вращения 7200 об/мин</description>
+<link>https://b2b.isoft-shop.kz/zhestkie-diski/tproduct/181718506024-zhyostkii-disk-seagate-hdd-server-exos-7</link>
+<g:image_link>https://static.tildacdn.com/tild3938-6362-4536-b837-653734383339/ISC266279011_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>196000 KZT</g:price>
 <g:brand>SEAGATE</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -19026,7 +19152,7 @@
 <item>
 <g:id>ISCAE8C01A8C</g:id>
 <title>IP видеокамера Dahua DH-IPC-HDBW2241RP-ZS-27135</title>
-<description>Тип устройства IP-камера · Разрешение камеры 2 МП · Тип корпуса Купольная</description>
+<description>Тип устройства IP-камера · Тип корпуса Купольная · Разрешение камеры 2 МП</description>
 <link>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/467206477244-ip-videokamera-dahua-dh-ipc-hdbw2241rp-z</link>
 <g:image_link>https://static.tildacdn.com/stor3036-6362-4537-b134-623061653933/5a53aebb4e3efdd543ca2cb479674418.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3332-6264-4363-a163-383164383263/467206477244_1.jpg</g:additional_image_link>
@@ -19718,6 +19844,20 @@
 <g:product_type>Карты памяти</g:product_type>
 </item>
 <item>
+<g:id>IS359B6A4C96</g:id>
+<title>Карта памяти SILICON POWER Superior 64GB SDXC Class 10. UHS I U3. V30. 4K UHD</title>
+<description>Форм-фактор SDXC · Ёмкость 64 ГБ · Класс скорости Class 10, UHS-I, U3, V30</description>
+<link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/645284399954-karta-pamyati-silicon-power-superior-64g</link>
+<g:image_link>https://static.tildacdn.com/tila3633-3132-4436-b433-356232386330/IS359B6A4C96_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>7700 KZT</g:price>
+<g:brand>SILICON POWER</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; Flash Memory &gt; Memory Cards</g:google_product_category>
+<g:product_type>Карты памяти</g:product_type>
+</item>
+<item>
 <g:id>IS380486F91B</g:id>
 <title>Карта памяти Apacer AP256GMCSX10U7-RAGC 256GB</title>
 <description>Ёмкость 256 ГБ · Форм-фактор microSDXC</description>
@@ -20048,7 +20188,7 @@
 <item>
 <g:id>IS90DAC8A896</g:id>
 <title>Карта памяти SANDISK Ultra microSDXC 128GB + SD Adapter 100MB/s Class 10 UHS-I</title>
-<description>Форм-фактор microSDXC · Ёмкость 128 ГБ · Класс скорости Class 10, UHS-I</description>
+<description>Ёмкость 128 ГБ · Форм-фактор microSDXC · Класс скорости Class 10, UHS-I</description>
 <link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/198877467154-karta-pamyati-sandisk-ultra-microsdxc-12</link>
 <g:image_link>https://static.tildacdn.com/tila3338-6438-4436-b133-656133653766/IS90DAC8A896_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -20358,6 +20498,20 @@
 <g:image_link>https://static.tildacdn.com/tila6439-3936-4238-b664-343262306331/ISF13331248D_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
 <g:price>48000 KZT</g:price>
+<g:brand>SANDISK</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; Flash Memory &gt; Memory Cards</g:google_product_category>
+<g:product_type>Карты памяти</g:product_type>
+</item>
+<item>
+<g:id>ISF2A3C96EE3</g:id>
+<title>Карта памяти SANDISK High Endurance microSDXC 128GB + SD Adapter - for dash SANDISK SANDISK HIGH ENDURANCE MICROSDXC 128GB + SD ADAPTER - FOR DASH CAM</title>
+<description>Форм-фактор microSDXC · Ёмкость 128 ГБ · Класс скорости C10, U3, V30</description>
+<link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/928281339814-karta-pamyati-sandisk-high-endurance-mic</link>
+<g:image_link>https://static.tildacdn.com/tila3238-3239-4965-a531-303537333733/ISF2A3C96EE3_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>23000 KZT</g:price>
 <g:brand>SANDISK</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -27436,6 +27590,19 @@
 <g:product_type>Корпуса</g:product_type>
 </item>
 <item>
+<g:id>IS8AC1BF6848</g:id>
+<title>Корпус TUCANO NIDO Hardshell Case for MacBook Neo (2026), Transparent</title>
+<description>Корпус TUCANO NIDO Hardshell Case for MacBook Neo (2026), Transparent (TUCANO)</description>
+<link>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/651824607704-korpus-tucano-nido-hardshell-case-for-ma</link>
+<g:image_link>https://static.tildacdn.com/tila3532-3032-4366-b333-303238363164/IS8AC1BF6848_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>13000 KZT</g:price>
+<g:brand>TUCANO</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Корпуса</g:product_type>
+</item>
+<item>
 <g:id>IS8BDC00A417</g:id>
 <title>Корпус Case ATX midi tower Gigabyte Aorus, GB-AC400G, (без БП), black</title>
 <description>Форм-фактор ATX · Цвет Чёрный · Тип устройства Корпус · Интерфейс USB 3.2 Gen 2 / Type-C · Материал Сталь, закаленное стекло, пластик · Макс. длина видеокарты 360 мм · Макс. высота кулера 168 мм</description>
@@ -30341,6 +30508,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>180000 KZT</g:price>
 <g:brand>HP</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>МФУ</g:product_type>
+</item>
+<item>
+<g:id>IS93BB4683B2</g:id>
+<title>Мфу PANTUM M6550NW (копир, принтер, цв. сканер) (чб., A4, 22ppm, 128MB, 600MHz, 60-163 г/м2, 1200x1200 dpi, макс. 20т мес., ADF (35 листов), GDI, USB </title>
+<description>Мфу PANTUM M6550NW (копир, принтер, цв. сканер) (чб., A4, 22ppm, 128MB, 600MHz, 60-163 г/м2, 1200x1200 dpi, макс. 20т мес., ADF (35 листов), GDI, USB 2.0, Ethernet 10/100, Wi-Fi, Scan to E-mail (PC, FTP) (PANTUM)</description>
+<link>https://b2b.isoft-shop.kz/mfu-lazernye-cvetnye/tproduct/176967822424-mfu-pantum-m6550nw-kopir-printer-tsv-ska</link>
+<g:image_link>https://static.tildacdn.com/tild3437-6366-4664-a235-363636373763/IS93BB4683B2_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>96000 KZT</g:price>
+<g:brand>PANTUM</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>МФУ</g:product_type>
@@ -33941,6 +34121,20 @@
 <g:product_type>Маршрутизаторы (роутеры)</g:product_type>
 </item>
 <item>
+<g:id>ISEFD943FBF2</g:id>
+<title>Роутер UBIQUITI UniFi Dream Machine Pro, 10G Cloud Gateway</title>
+<description>Скорость 10G</description>
+<link>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/914597820424-router-ubiquiti-unifi-dream-machine-pro</link>
+<g:image_link>https://static.tildacdn.com/tila3363-3336-4136-b366-623431656563/ISEFD943FBF2_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>273000 KZT</g:price>
+<g:brand>Ubiquiti</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Networking &gt; Routers</g:google_product_category>
+<g:product_type>Маршрутизаторы (роутеры)</g:product_type>
+</item>
+<item>
 <g:id>ISF029891B46</g:id>
 <title>Беспроводной маршрутизатор MikroTik RBcAPGi-5acD2nD-XL</title>
 <description>Гарантия 1 год · Вид роутера Корпоративный / проводной · Скорость портов 1 Гбит/с (Gigabit) · Поколение Wi-Fi Wi-Fi 5 · Wi-Fi 802.11a/b/g/n/ac</description>
@@ -34699,6 +34893,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>90000 KZT</g:price>
 <g:brand>Gigabyte</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Материнские платы</g:product_type>
+</item>
+<item>
+<g:id>IS348CA7DB48</g:id>
+<title>Материнская плата ASUS Main Board Desktop Socket AM5 AMD B850 Chipset ASUS ASUS MAIN BOARD DESKTOP SOCKET AM5 AMD B850 CHIPSET 4 XDIMM SLOTS, DDR5 1 X</title>
+<description>Тип памяти DDR5 · Форм-фактор ATX · Сокет AM5 · Чипсет B850</description>
+<link>https://b2b.isoft-shop.kz/materinskie-platy/tproduct/907402384944-materinskaya-plata-asus-main-board-deskt</link>
+<g:image_link>https://static.tildacdn.com/tila3033-3130-4638-b434-336134643931/IS348CA7DB48_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>108000 KZT</g:price>
+<g:brand>ASUS</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Материнские платы</g:product_type>
@@ -37239,6 +37446,20 @@
 <g:product_type>Мини-ПК</g:product_type>
 </item>
 <item>
+<g:id>IS3AD1847277</g:id>
+<title>Мини-пк Mac mini: Apple M6 A3534, CPU 12 ядер, GPU 12 ядер, 16GB, 512GB SSD, 16GB, 512GB SSD, MODEL</title>
+<description>Количество ядер процессора 12 · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Процессор Apple M6</description>
+<link>https://b2b.isoft-shop.kz/mini-pk-i-rabochie-stancii/tproduct/270871904564-mini-pk-mac-mini-apple-m6-a3534-cpu-12-y</link>
+<g:image_link>https://static.tildacdn.com/tila3230-3966-4561-a438-316232356331/IS3AD1847277_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>826000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+<g:product_type>Мини-ПК</g:product_type>
+</item>
+<item>
 <g:id>IS8D73D29A29</g:id>
 <title>ASUS NUC BAREBONE, NUC15 pro, Core 5 210H, 2xDDR5, SSD Gen5, USB-A, USB-C, Wi-Fi 7, 90AR00Q2-M00030</title>
 <description>Процессор Core 5 · Партномер: 90AR00Q2-M00030</description>
@@ -37343,6 +37564,20 @@
 <g:brand>ASUS</g:brand>
 <g:condition>new</g:condition>
 <g:mpn>90AR0062-M00040</g:mpn>
+<g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+<g:product_type>Мини-ПК</g:product_type>
+</item>
+<item>
+<g:id>ISDE012573BC</g:id>
+<title>Мини-пк APPLE Mac mini, Silver, модель A3534,M6 WITH 12C CPU APPLE MAC MINI, SILVER, MODEL A3534, M6 WITH 12C CPU, 12C GPU,32GB UNIFIED MEMORY,2.5GB E</title>
+<description>Ёмкость 1 ТБ · Оперативная память 32 ГБ</description>
+<link>https://b2b.isoft-shop.kz/mini-pk-i-rabochie-stancii/tproduct/993370922364-mini-pk-apple-mac-mini-silver-model-a353</link>
+<g:image_link>https://static.tildacdn.com/tila3230-3966-4561-a438-316232356331/IS3AD1847277_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>1423000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
 <g:product_type>Мини-ПК</g:product_type>
 </item>
@@ -38839,7 +39074,7 @@
 <item>
 <g:id>IS49FA03F8D6</g:id>
 <title>Монитор DELL Pro Conferencing Monitor P2426HEB 210-BVHS, 23.8-inch, IPS, 1920x1080 120Hz, HDMI, 2xDP, 3xUSB Type-A, 1xUSB Type-B, 2xUSB-C</title>
-<description>Диагональ 23,8″ · Разрешение 1920×1080 · Частота обновления 120 Гц · Тип матрицы IPS · Размер экрана 23–24″</description>
+<description>Диагональ 23,8″ · Разрешение 1920×1080 · Тип матрицы IPS · Частота обновления 120 Гц · Размер экрана 23–24″</description>
 <link>https://b2b.isoft-shop.kz/monitory/tproduct/290173244744-monitor-dell-pro-conferencing-monitor-p2</link>
 <g:image_link>https://static.tildacdn.com/tila3835-6236-4230-b335-653362316533/IS49FA03F8D6_1.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tila3633-3363-4933-a139-333638643636/IS49FA03F8D6_2.jpg</g:additional_image_link>
@@ -39421,6 +39656,20 @@
 <g:product_type>Мониторы</g:product_type>
 </item>
 <item>
+<g:id>IS6F703DFC31</g:id>
+<title>Монитор APPLE Studio Display XDR - Standard glass - Tilt- and height-adjustable stand, модель A3348 APPLE STUDIO DISPLAY XDR - STANDARD GLASS - TILT- </title>
+<description>Монитор APPLE Studio Display XDR - Standard glass - Tilt- and height-adjustable stand, модель A3348 APPLE STUDIO DISPLAY XDR - STANDARD GLASS - TILT- AND HEIGHT-ADJUSTABLE STAND, MODEL A3348 (APPLE)</description>
+<link>https://b2b.isoft-shop.kz/monitory/tproduct/369919886704-monitor-apple-studio-display-xdr-standar</link>
+<g:image_link>https://static.tildacdn.com/tila3734-3264-4635-b635-336235323135/IS6F703DFC31_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>2519000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Video &gt; Computer Monitors</g:google_product_category>
+<g:product_type>Мониторы</g:product_type>
+</item>
+<item>
 <g:id>IS70D25D417E</g:id>
 <title>Монитор DELL 24 Video Conferencing Monitor S2422HZ 210-BBSJ</title>
 <description>Время отклика 4 мс · Диагональ 23,8″ · Разрешение 1920×1080 · Тип матрицы IPS · Частота обновления 422 Гц · Размер экрана 23–24″</description>
@@ -39898,7 +40147,7 @@
 <g:additional_image_link>https://static.tildacdn.com/tild3266-3965-4766-a231-353538306562/670133984734.jpg</g:additional_image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild6432-3735-4832-b262-653064313334/670133984734_2.jpg</g:additional_image_link>
 <g:availability>in_stock</g:availability>
-<g:price>182000 KZT</g:price>
+<g:price>227000 KZT</g:price>
 <g:brand>iiyama</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -42727,7 +42976,7 @@
 <item>
 <g:id>IS8ED0178AB8</g:id>
 <title>Моноблок 24-inch iMac with Retina 4. A3590, 5K дисплей: Apple M6, CPU 12 ядер, GPU 12 ядер, 16GB, 512GB SSD - Blue, APPLE M6, 16GB, MODEL</title>
-<description>Диагональ 24″ · Разрешение 4480×2520 · Ёмкость 512 ГБ · Процессор Apple M6 · Оперативная память 16 ГБ · Накопитель 512 ГБ · Видеокарта Встроенная · Операционная система macOS · Тип накопителя SSD · Количество ядер процессора 12</description>
+<description>Ёмкость 512 ГБ · Оперативная память 16 ГБ · Тип накопителя SSD · Накопитель 512 ГБ · Процессор Apple M6 · Видеокарта Встроенная · Операционная система macOS · Количество ядер процессора 12 · Диагональ 24″ · Разрешение 4480×2520</description>
 <link>https://b2b.isoft-shop.kz/monobloki/tproduct/326967345184-monoblok-24-inch-imac-with-retina-4-a359</link>
 <g:image_link>https://static.tildacdn.com/tila3533-6465-4133-b036-643936646362/IS507EE05D86_1.png</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -53497,6 +53746,19 @@
 <g:product_type>Наушники и гарнитуры</g:product_type>
 </item>
 <item>
+<g:id>ISA404B07779</g:id>
+<title>LOGITECH HEADSET PC - G321 - BLACK - 2.4GHZ/BT - EMEA28i-935</title>
+<description>Тип подключения Беспроводное · Цвет Чёрный</description>
+<link>https://b2b.isoft-shop.kz/naushniki/tproduct/540054906294-logitech-headset-pc-g321-black-24ghzbt-e</link>
+<g:image_link>https://static.tildacdn.com/tila3964-3730-4364-a430-303061393838/ISA404B07779_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>35000 KZT</g:price>
+<g:brand>Logitech</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Наушники и гарнитуры</g:product_type>
+</item>
+<item>
 <g:id>ISA428A793C1</g:id>
 <title>Наушники soundcore Q30 Sakura Pink A3028</title>
 <description>Тип устройства Наушники · Цвет Розовый · Интерфейс USB-C</description>
@@ -55692,6 +55954,20 @@
 <g:product_type>Ноутбуки</g:product_type>
 </item>
 <item>
+<g:id>IS218DE12141</g:id>
+<title>Ноутбук MacBook APPLE AIR, 13-INCH, MIDNIGHT, MODEL A3449, M5 CHIP WITH 10C CPU, 16GB, 1TB, SSD, TWO THUNDERBOLT 4 PORTS, TOUCH ID</title>
+<description>Ёмкость 1 ТБ · Оперативная память 16 ГБ</description>
+<link>https://b2b.isoft-shop.kz/noutbuki/tproduct/551784932114-noutbuk-macbook-apple-air-13-inch-midnig</link>
+<g:image_link>https://static.tildacdn.com/tila3236-6561-4730-a430-393566306530/IS1696C0568E_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>1052000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
+<g:product_type>Ноутбуки</g:product_type>
+</item>
+<item>
 <g:id>IS2254C087E2</g:id>
 <title>16-inch Ноутбук Gigabyte GAMING A16 3THK3KZ893SD</title>
 <description>Ноутбук Gigabyte 3THK3KZ893SD: Игровой ноутбук линейки Gigabyte Gaming A16. Процессор AMD Ryzen 7 260. Оперативной памяти 16 ГБ DDR5. Накопитель SSD на 512 ГБ. Экран 16 дюймов, 1920×1200, матрица IPS, 165 Гц. Видеокарта дискретная: NVIDIA GeForce RTX 5050. В комплекте DOS — операционную систему ставит покупатель.. Цена с НДС, безналичный расчёт для организаций.</description>
@@ -56411,6 +56687,20 @@
 <g:product_type>Ноутбуки</g:product_type>
 </item>
 <item>
+<g:id>IS5A2E19153B</g:id>
+<title>Ноутбук 16-inch MacBook Pro with PROLED XDR дисплей: Apple M5 чип 18 A3469, core CPU and 20-core GPU, 48GB, 48GB, 1TB SSD - SILVER, MODEL</title>
+<description>Количество ядер процессора 18 · Ёмкость 1 ТБ · Оперативная память 48 ГБ · Процессор APPLE M5 PRO · Линейка процессора Apple M</description>
+<link>https://b2b.isoft-shop.kz/noutbuki/tproduct/316801305204-noutbuk-16-inch-macbook-pro-with-proled</link>
+<g:image_link>https://static.tildacdn.com/tila3564-3664-4232-b962-633738333465/IS2B3A089635_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>2624000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
+<g:product_type>Ноутбуки</g:product_type>
+</item>
+<item>
 <g:id>IS5B6303C9F2</g:id>
 <title>Ноутбук ASUS P1503CVAY-S73654X/C5-210H/16G D4/512G PCIE/15.6 FHD 16:9 300nt/50WH/Wi-Fi 6/W11P/1yw/FPS/KZ kbd/1080p IR 90NX0881-M04A60</title>
 <description>Wi-Fi Wi-Fi 6 · Ёмкость батареи 50 Вт·ч · Диагональ 15,6″ · Камера IR + FHD · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 Pro · Процессор C5-210H · Разрешение 1920×1080 · Линейка процессора Core 5</description>
@@ -57031,6 +57321,20 @@
 <g:product_type>Ноутбуки</g:product_type>
 </item>
 <item>
+<g:id>IS81FE1CDBD6</g:id>
+<title>Ноутбук MacBook APPLE AIR, 15-INCH, MIDNIGHT, MODEL A3448, M5 CHIP WITH 10C CPU, 32GB, 4TB SSD STORAGE, TWO THUNDERBOLT 4 PORTS, TOUCH ID</title>
+<description>Ёмкость 4 ТБ · Оперативная память 32 ГБ</description>
+<link>https://b2b.isoft-shop.kz/noutbuki/tproduct/206054226224-noutbuk-macbook-apple-air-15-inch-midnig</link>
+<g:image_link>https://static.tildacdn.com/tila3934-6261-4665-b232-323532386438/ISB4DB09451B_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>2064000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
+<g:product_type>Ноутбуки</g:product_type>
+</item>
+<item>
 <g:id>IS82FD805243</g:id>
 <title>Ноутбук ASUS Zenbook DUO UX8407AA-SN062W 14-inch 3K 144Hz Core Ultra 7 355 32GB 1TB Win 11 Home</title>
 <description>Диагональ 14″ · Оперативная память 32 ГБ · Операционная система Windows 11 Home · Процессор Intel Core Ultra 7 355 · Ёмкость 1 ТБ · Семья ОС Windows 11 · Линейка процессора Core Ultra 7 · Разрешение 2880×1800 · Видеокарта Intel Arc Graphics · Тип памяти LPDDR5X</description>
@@ -57447,6 +57751,20 @@
 <g:product_type>Ноутбуки</g:product_type>
 </item>
 <item>
+<g:id>IS9D43A53FC8</g:id>
+<title>Ноутбук MacBook APPLE AIR, 13-INCH, STARLIGHT, MODEL A3449, 32GB, 4TB, SSD, TWO THUNDERBOLT 4 PORTS, TOUCH ID, LIQUID RETINA DISPLAY</title>
+<description>Ёмкость 4 ТБ · Оперативная память 32 ГБ</description>
+<link>https://b2b.isoft-shop.kz/noutbuki/tproduct/146068225934-noutbuk-macbook-apple-air-13-inch-starli</link>
+<g:image_link>https://static.tildacdn.com/tila3363-6363-4338-a533-343963613564/IS11A407C150_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>2423000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
+<g:product_type>Ноутбуки</g:product_type>
+</item>
+<item>
 <g:id>IS9DD93456B7</g:id>
 <title>15.6-inch Ноутбук Acer Nitro V15 ANV15-52 NH.QZ8ER.002</title>
 <description>Ноутбук Acer NH.QZ8ER.002: Ноутбук линейки Acer Nitro V15. Процессор Intel Core i7-13620H. Оперативной памяти 16 ГБ DDR4. Накопитель SSD на 512 ГБ. Экран 15,6 дюйма, матрица IPS, 165 Гц. Видеокарта дискретная: NVIDIA GeForce RTX 5060. Операционной системы в комплекте нет.. Цена с НДС, безналичный расчёт для организаций.</description>
@@ -57614,6 +57932,20 @@
 <g:product_type>Ноутбуки</g:product_type>
 </item>
 <item>
+<g:id>ISB02FDBDD85</g:id>
+<title>Ноутбук 13-inch MacBook Neo: Apple A18 Pro чип with 6 A3404, core CPU and 5-core GPU, 8GB, 512GB SSD, Touch ID - Citrus, 8GB, 512GB SSD</title>
+<description>Количество ядер процессора 6 · Ёмкость 512 ГБ · Оперативная память 8 ГБ</description>
+<link>https://b2b.isoft-shop.kz/noutbuki/tproduct/294325011284-noutbuk-13-inch-macbook-neo-apple-a18-pr</link>
+<g:image_link>https://static.tildacdn.com/tila3064-3232-4430-b765-323465636338/ISB02FDBDD85_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>511000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
+<g:product_type>Ноутбуки</g:product_type>
+</item>
+<item>
 <g:id>ISB1B1419518</g:id>
 <title>Ноутбук ASUS P1403CVA-S61875 C3-100U 90NX0871-M024J0</title>
 <description>Гарантия 1 год · Диагональ 14″ · Оперативная память 8 ГБ · Операционная система без ОС · Процессор Intel Core 3 100U · Ёмкость 256 ГБ · Камера IR + FHD · Семья ОС Без ОС · Линейка процессора Core i3 / Core 3 · Тип накопителя SSD</description>
@@ -57702,6 +58034,20 @@
 <g:brand>MSI</g:brand>
 <g:condition>new</g:condition>
 <g:mpn>G3MG-003XKZ</g:mpn>
+<g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
+<g:product_type>Ноутбуки</g:product_type>
+</item>
+<item>
+<g:id>ISB5DCA844AF</g:id>
+<title>Ноутбук 16-inch MacBook Pro with PROLED XDR дисплей: Apple M5 чип 18 A3469, core CPU and 20-core GPU, 48GB, 48GB, 1TB SSD - SPACE BLACK</title>
+<description>Количество ядер процессора 18 · Ёмкость 1 ТБ · Оперативная память 48 ГБ · Процессор APPLE M5 PRO · Линейка процессора Apple M</description>
+<link>https://b2b.isoft-shop.kz/noutbuki/tproduct/505107386204-noutbuk-16-inch-macbook-pro-with-proled</link>
+<g:image_link>https://static.tildacdn.com/tila6538-3230-4939-b833-376562316235/ISCB5A70148C_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>2624000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
 <g:product_type>Ноутбуки</g:product_type>
 </item>
@@ -58026,6 +58372,20 @@
 <g:brand>Dell</g:brand>
 <g:condition>new</g:condition>
 <g:mpn>N003L745514EMEA_VP</g:mpn>
+<g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
+<g:product_type>Ноутбуки</g:product_type>
+</item>
+<item>
+<g:id>ISD5A71E7824</g:id>
+<title>Ноутбук MacBook APPLE AIR, 15-INCH, MIDNIGHT, MODEL A3448, M5 CHIP WITH 10C CPU, 32GB, 2TB, SSD, TWO THUNDERBOLT 4 PORTS, TOUCH ID</title>
+<description>Ёмкость 2 ТБ · Оперативная память 32 ГБ</description>
+<link>https://b2b.isoft-shop.kz/noutbuki/tproduct/736522898684-noutbuk-macbook-apple-air-15-inch-midnig</link>
+<g:image_link>https://static.tildacdn.com/tila3934-6261-4665-b232-323532386438/ISB4DB09451B_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>1487000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
 <g:product_type>Ноутбуки</g:product_type>
 </item>
@@ -63181,6 +63541,19 @@
 <g:product_type>Охлаждение</g:product_type>
 </item>
 <item>
+<g:id>ISB97A0144A5</g:id>
+<title>Охлаждение SUPERMICRO 2U Passive CPU HS w/Side Air CH for X12 Whitley/Cedar Island</title>
+<description>Охлаждение SUPERMICRO 2U Passive CPU HS w/Side Air CH for X12 Whitley/Cedar Island (Supermicro)</description>
+<link>https://b2b.isoft-shop.kz/ohlazhdenie/tproduct/258540761864-ohlazhdenie-supermicro-2u-passive-cpu-hs</link>
+<g:image_link>https://static.tildacdn.com/tila6636-3664-4533-a639-373861386631/ISB97A0144A5_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>37000 KZT</g:price>
+<g:brand>Supermicro</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Охлаждение</g:product_type>
+</item>
+<item>
 <g:id>ISB9DF2545B6</g:id>
 <title>Охлаждение Комплект кулеров для компьютерного корпуса 1STPLAYER FIREMOON M1-D-W COMBO 3в1</title>
 <description>Форм-фактор 120 мм · Уровень шума 27,8 дБА · Подсветка RGB · Скорость вращения 1200 об/мин · Тип устройства Вентилятор для корпуса · Воздушный поток 48,3 CFM · Количество вентиляторов 3 · Цвет Белый · Гарантия 1 год</description>
@@ -65126,7 +65499,7 @@
 <item>
 <g:id>IS7D2F7A4CC0</g:id>
 <title>Патч Корд Legrand Cat.5e UTP PVC RJ-45 3 м 051638</title>
-<description>Длина кабеля 3 м · Категория кабеля Cat5e · Оболочка кабеля PVC · Экранирование UTP</description>
+<description>Категория кабеля Cat5e · Оболочка кабеля PVC · Экранирование UTP · Длина кабеля 3 м</description>
 <link>https://b2b.isoft-shop.kz/patch-kordy/tproduct/120742663494-patch-kord-legrand-cat5e-utp-pvc-rj-45-3</link>
 <g:image_link>https://static.tildacdn.com/stor3338-6465-4439-b363-636262303539/8259cac82bfdd24e1742b75723ee64d8.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -83694,6 +84067,19 @@
 <g:availability>in_stock</g:availability>
 <g:price>274000 KZT</g:price>
 <g:brand>Lanmaster</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Шкафы и стойки</g:product_type>
+</item>
+<item>
+<g:id>ISD563CE983E</g:id>
+<title>Lider Team Шкаф уличный всепогодный Pixietech, 9U глубина 600м/Outdoor all-weather cabinet Pixietech, 9U depth 600 м PXT-OWC-096060</title>
+<description>Исполнение Уличный · Типоразмер (U) 9U</description>
+<link>https://b2b.isoft-shop.kz/shkafy-i-stoyki/tproduct/914888949214-lider-team-shkaf-ulichnii-vsepogodnii-pi</link>
+<g:image_link>https://static.tildacdn.com/tila3666-6330-4939-a238-316433313535/ISD563CE983E_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>198000 KZT</g:price>
+<g:brand>Lider Team</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:product_type>Шкафы и стойки</g:product_type>

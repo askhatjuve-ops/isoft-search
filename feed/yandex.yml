@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03 06:46">
+<yml_catalog date="2026-12-03 20:46">
 <shop>
 <name>iSoft</name>
 <company>iSoft</company>
@@ -549,7 +549,7 @@
 <name>IP телефон Grandstream GRP2601W</name>
 <vendor>Grandstream</vendor>
 <vendorCode>ISA2C4CF56F5</vendorCode>
-<description>Тип устройства IP-телефон · Модель GRP2601W · Количество линий 2 линии · SIP-аккаунтов 2</description>
+<description>Модель GRP2601W · Тип устройства IP-телефон · Количество линий 2 линии · SIP-аккаунтов 2</description>
 </offer>
 <offer id="ISAC82C0E53E" available="true">
 <url>https://b2b.isoft-shop.kz/kronshteyny-i-krepleniya/tproduct/116227954424-grandstream-gxp2140-4-line-enterprise-hd</url>
@@ -583,6 +583,17 @@
 <vendor>Grandstream</vendor>
 <vendorCode>ISB4E611C25C</vendorCode>
 <description>Grandstream GHP620, White Compact Hotel IP Phones, 2 lines, 2 SIP accounts, One 10/100 Mbsps Ethernet ports, PoE, No PSU included GHP620 (Grandstream)</description>
+</offer>
+<offer id="ISBDDBB605EA" available="true">
+<url>https://b2b.isoft-shop.kz/konferenc-svyaz/tproduct/549959145754-sistema-dlya-videokonferentsii-logitech</url>
+<price>2310000</price>
+<currencyId>KZT</currencyId>
+<categoryId>878347274554</categoryId>
+<picture>https://static.tildacdn.com/tila3834-6233-4666-a435-316162303737/ISBDDBB605EA_1.png</picture>
+<name>Система для видеоконференций Logitech Rally Bar, Off-White (M/N VR0019) 960-001323</name>
+<vendor>Logitech</vendor>
+<vendorCode>ISBDDBB605EA</vendorCode>
+<description>Система для видеоконференций Logitech Rally Bar, Off-White (M/N VR0019) 960-001323 (Logitech)</description>
 </offer>
 <offer id="ISBEDCABB65D" available="true">
 <url>https://b2b.isoft-shop.kz/kronshteyny-i-krepleniya/tproduct/329491250384-logitech-rally-bar-mini-graphite-euseain</url>
@@ -9256,6 +9267,17 @@
 <vendorCode>IS4301A7C77C</vendorCode>
 <description>Ёмкость 2 ТБ · Интерфейс SATA III · Форм-фактор 3.5″ · Скорость вращения 5400 об/мин · Класс ёмкости 1,2–2 ТБ</description>
 </offer>
+<offer id="IS434386654A" available="true">
+<url>https://b2b.isoft-shop.kz/zhestkie-diski/tproduct/210938959784-zhyostkii-disk-seagate-hdd-skyhawk-ai-35</url>
+<price>248000</price>
+<currencyId>KZT</currencyId>
+<categoryId>958449305144</categoryId>
+<picture>https://static.tildacdn.com/tila6561-3165-4133-b538-346635363261/IS434386654A_1.jpg</picture>
+<name>Жёсткий диск SEAGATE HDD SkyHawk AI (3.5-inch/ 8TB/ SATA 6Gb/s / rpm 7200)</name>
+<vendor>SEAGATE</vendor>
+<vendorCode>IS434386654A</vendorCode>
+<description>Интерфейс SATA III</description>
+</offer>
 <offer id="IS44A310FEAA" available="true">
 <url>https://b2b.isoft-shop.kz/zhestkie-diski/tproduct/986676925044-zhyostkii-disk-seagate-hdd-external-one</url>
 <price>82000</price>
@@ -9590,6 +9612,17 @@
 <vendorCode>ISAE9CBD81DC</vendorCode>
 <description>Ёмкость 1 ТБ · Класс ёмкости до 1 ТБ · Форм-фактор 2.5″ · Интерфейс USB 3.1</description>
 </offer>
+<offer id="ISB212D18CDA" available="true">
+<url>https://b2b.isoft-shop.kz/zhestkie-diski/tproduct/944819441914-zhyostkii-disk-seagate-exos-7e10-st10000</url>
+<price>343000</price>
+<currencyId>KZT</currencyId>
+<categoryId>958449305144</categoryId>
+<picture>https://static.tildacdn.com/tila6538-3065-4335-a136-666163643862/ISB212D18CDA_1.jpg</picture>
+<name>Жёсткий диск Seagate Exos 7E10 ST10000NM017B 10TB SATA3</name>
+<vendor>SEAGATE</vendor>
+<vendorCode>ISB212D18CDA</vendorCode>
+<description>Ёмкость 10 ТБ · Интерфейс SATA III · Класс ёмкости 10–12 ТБ</description>
+</offer>
 <offer id="ISB22B34232A" available="true">
 <url>https://b2b.isoft-shop.kz/zhestkie-diski/tproduct/252362428304-zhyostkii-disk-western-digital-hdd-exter</url>
 <price>64000</price>
@@ -9644,7 +9677,7 @@
 <name>Жёсткий диск Synology HAT3310-12T</name>
 <vendor>Synology</vendor>
 <vendorCode>ISC37E6C1C76</vendorCode>
-<description>Форм-фактор 3.5″ · Ёмкость 12 ТБ · Класс ёмкости 10–12 ТБ</description>
+<description>Ёмкость 12 ТБ · Форм-фактор 3.5″ · Класс ёмкости 10–12 ТБ</description>
 </offer>
 <offer id="ISC3C7728BB4" available="true">
 <url>https://b2b.isoft-shop.kz/zhestkie-diski/tproduct/467318497124-vneshnii-zhyostkii-disk-apacer-1tb-25-in</url>
@@ -10874,7 +10907,7 @@
 <name>ИБП SVC LRT-2KL-LCD</name>
 <vendor>SVC</vendor>
 <vendorCode>IS6E9E9A9EB1</vendorCode>
-<description>Интерфейс USB, RS-232 · Мощность 2000 ВА / 1800 Вт · Розеток 3 · Ёмкость батареи 12В/9Ач х 4 · Форма выходного сигнала Синусоида · Время переключения 0 мс · Топология On-Line · Размещение Стоечный · Цвет Чёрный · Типоразмер (U) 2U</description>
+<description>Гарантия 1 год · В комплекте Гарантийный талон, инструкция, пластиковые подставки, кабель питания, кабель RS-232, кабель USB · Топология On-Line · Мощность 2000 ВА / 1800 Вт · Розеток 3 · Интерфейс USB, RS-232 · Размещение Стоечный · Форма выходного сигнала Синусоида · Время переключения 0 мс · Ёмкость батареи 12В/9Ач х 4</description>
 </offer>
 <offer id="IS6FE2174547" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/798108535064-ibp-apc-ups-network-management-card-3-ap</url>
@@ -11322,7 +11355,7 @@
 <name>ИБП APC Smart-UPS SMT2200RMI2UC</name>
 <vendor>APC</vendor>
 <vendorCode>IS9F89F74824</vendorCode>
-<description>Мощность 2200 ВА / 1980 Вт · Розеток 8 · Время переключения 0 мс · Топология Линейно-интерактивный · Размещение Стоечный · Цвет Чёрный · Типоразмер (U) 2U · Класс мощности 1–2,2 кВА · Рабочая температура от 0 до 40 °С</description>
+<description>Топология Линейно-интерактивный · Мощность 2200 ВА / 1980 Вт · Розеток 8 · Размещение Стоечный · Время переключения 0 мс · Типоразмер (U) 2U · Цвет Чёрный · Рабочая температура от 0 до 40 °С · Класс мощности 1–2,2 кВА</description>
 </offer>
 <offer id="ISA03D39FFC6" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/624013557514-ibp-eaton-93pr-200kw-en</url>
@@ -11741,7 +11774,7 @@
 <name>ИБП APC Smart-UPS SRTG15KXLI</name>
 <vendor>APC</vendor>
 <vendorCode>ISC6EB068068</vendorCode>
-<description>Мощность 15000 ВА / 15000 Вт · Форма выходного сигнала Синусоида · Время переключения 0 мс · Топология On-Line · Размещение Напольный · Цвет Чёрный · Типоразмер (U) 5U · Класс мощности от 15 кВА · Рабочая температура от 0 до 40 °С</description>
+<description>Топология On-Line · Мощность 15000 ВА / 15000 Вт · Размещение Напольный · Форма выходного сигнала Синусоида · Время переключения 0 мс · Цвет Чёрный · Рабочая температура от 0 до 40 °С · Класс мощности от 15 кВА · Типоразмер (U) 5U</description>
 </offer>
 <offer id="ISC7657C6706" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/318999935114-ibp-svc-v-800-f-lcd</url>
@@ -12934,7 +12967,7 @@
 <name>Кабельный канал РУВИНИЛ РКК-25х16</name>
 <vendor>Ruvinil</vendor>
 <vendorCode>IS22AD9A4672</vendorCode>
-<description>Цвет Белый · Размер канала 25х16 мм · Тип канала кабель-канал</description>
+<description>Размер канала 25х16 мм · Тип канала кабель-канал · Цвет Белый</description>
 </offer>
 <offer id="IS2858262351" available="true">
 <url>https://b2b.isoft-shop.kz/kabel-kanaly-i-koroba/tproduct/258577660114-kabelnii-kanal-plastikovii-deluxe-60h40</url>
@@ -15763,7 +15796,7 @@
 <name>IP видеокамера Dahua DH-IPC-HDBW2241RP-ZS-27135</name>
 <vendor>Dahua</vendor>
 <vendorCode>ISCAE8C01A8C</vendorCode>
-<description>Тип устройства IP-камера · Разрешение камеры 2 МП · Тип корпуса Купольная</description>
+<description>Тип устройства IP-камера · Тип корпуса Купольная · Разрешение камеры 2 МП</description>
 </offer>
 <offer id="ISCC69D10D22" available="true">
 <url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/478120068264-tsilindricheskaya-videokamera-dahua-dh-h</url>
@@ -23551,7 +23584,7 @@
 <name>Компьютерный корпус Formula V Air Power G9 DUO PA Black без Б/П</name>
 <vendor>Formula V</vendor>
 <vendorCode>ISD4AB56F122</vendorCode>
-<description>Форм-фактор E-ATX · Тип устройства Корпус · Цвет Чёрный · Макс. длина видеокарты 420 мм · Макс. высота кулера 182 мм · Гарантия 1 год</description>
+<description>Форм-фактор E-ATX · Цвет Чёрный · Макс. длина видеокарты 420 мм · Макс. высота кулера 182 мм · Тип устройства Корпус · Гарантия 1 год</description>
 </offer>
 <offer id="ISD5B722C0E1" available="true">
 <url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/990448652594-korpus-case-atx-midi-tower-zalman-p40-pr</url>
@@ -25424,6 +25457,17 @@
 <vendorCode>7080C001AA</vendorCode>
 <description>Монохромное МФУ, Canon, imageRUNNER 2224 II, 7080C001AA, Лазерное, A3, 24 стр./мин., Подача 350 листов, Планшетный сканер, Сенсорный дисплей 3.5", 1.2 ГГц CPU, 1.5 ГБ RAM, USB 2.0</description>
 </offer>
+<offer id="ISE257D39E4B" available="true">
+<url>https://b2b.isoft-shop.kz/mfu-lazernye-cvetnye/tproduct/937509661564-mfu-lazernoe-tsvetnoe-hp-color-lj-pro-43</url>
+<price>333000</price>
+<currencyId>KZT</currencyId>
+<categoryId>910558779244</categoryId>
+<picture>https://static.tildacdn.com/tila6133-3134-4765-a532-346137613937/ISE257D39E4B_1.jpg</picture>
+<name>МФУ лазерное цветное HP Color LJ Pro 4303fdn 5HH66A, А4, до 35 стр/мин, scan до 29стр/мин, ADF, WIFI (двусторон.скан)</name>
+<vendor>HP</vendor>
+<vendorCode>ISE257D39E4B</vendorCode>
+<description>МФУ лазерное цветное HP Color LJ Pro 4303fdn 5HH66A, А4, до 35 стр/мин, scan до 29стр/мин, ADF, WIFI (двусторон.скан) (HP)</description>
+</offer>
 <offer id="ISE2B4426EB2" available="true">
 <url>https://b2b.isoft-shop.kz/mfu/tproduct/515380576054-tsvetnoe-lazernoe-mfu-canon-i-s-mf752cdw</url>
 <price>250000</price>
@@ -25485,6 +25529,17 @@
 <vendor>Xerox</vendor>
 <vendorCode>B315V_DNI</vendorCode>
 <description>Монохромное МФУ, Xerox, B315DNI, B315V_DNI, Лазерное, А4, 40 стр./мин., Подача 350 листов, Двусторонний автоподатчик документов, до 92 изобр./мин., Сенсорный дисплей 2.8", 1 ГГц CPU, 512 МБ RAM, USB 2.0, Ethernet 10/100, Wi-Fi</description>
+</offer>
+<offer id="ISECB2DAB616" available="true">
+<url>https://b2b.isoft-shop.kz/mfu-lazernye-cvetnye/tproduct/665154481374-mfu-hp-4zb97a-color-laser-179fnw-a4-prin</url>
+<price>196000</price>
+<currencyId>KZT</currencyId>
+<categoryId>910558779244</categoryId>
+<picture>https://static.tildacdn.com/tila3864-3234-4164-b566-333463313464/ISECB2DAB616_1.png</picture>
+<name>МФУ HP 4ZB97A Color Laser 179fnw (A4) Printer/Scanner/Copier/Fax/ADF 600 dpi, 18/4 ppm, 800 MHz, 128 Mb, tray 150 pages, USB, Ethernet</name>
+<vendor>HP</vendor>
+<vendorCode>ISECB2DAB616</vendorCode>
+<description>МФУ HP 4ZB97A Color Laser 179fnw (A4) Printer/Scanner/Copier/Fax/ADF 600 dpi, 18/4 ppm, 800 MHz, 128 Mb, tray 150 pages, USB, Ethernet (HP)</description>
 </offer>
 <offer id="ISEF364DC94B" available="true">
 <url>https://b2b.isoft-shop.kz/mfu/tproduct/585375009144-tsvetnoe-mfu-canon-pixma-e414</url>
@@ -30524,7 +30579,7 @@
 <name>Материнская плата ASRock B850M Challenger WiFi White</name>
 <vendor>ASRock</vendor>
 <vendorCode>ISF6865E192E</vendorCode>
-<description>Тип памяти DDR5 · Форм-фактор Micro-ATX · Сокет AM5 · Интерфейс SATA / PCI-E 3.0 / PCI-E 4.0 / PCI-E 5.0 · Чипсет B850 · Видеовыходы HDMI · Слотов памяти 4 · Разъёмов M.2 2 · Разъёмов SATA 4</description>
+<description>Чипсет B850 · Сокет AM5 · Тип памяти DDR5 · Форм-фактор Micro-ATX · Слотов памяти 4 · Интерфейс SATA / PCI-E 3.0 / PCI-E 4.0 / PCI-E 5.0 · Видеовыходы HDMI · Разъёмов M.2 2 · Разъёмов SATA 4</description>
 </offer>
 <offer id="ISF69FE17413" available="true">
 <url>https://b2b.isoft-shop.kz/materinskie-platy/tproduct/685390351374-materinskaya-plata-asus-tuf-gaming-z890</url>
@@ -33262,7 +33317,7 @@
 <name>Монитор iiyama ProLite XB2797QSU-W1 27-inch</name>
 <vendor>iiyama</vendor>
 <vendorCode>IS9F6BBB118F</vendorCode>
-<description>Диагональ 27″ · Разрешение 2560×1440 · Частота обновления 75 Гц · Время отклика 1 мс · Яркость 350 кд/м² · Тип матрицы IPS · Соотношение сторон 16:9 · VESA 100×100 · Контрастность 1000:1 · Угол обзора 178°</description>
+<description>Диагональ 27″ · Разрешение 2560×1440 · Тип матрицы IPS · Частота обновления 75 Гц · Время отклика 1 мс · Яркость 350 кд/м² · Соотношение сторон 16:9 · Угол обзора 178° · VESA 100×100 · Размер экрана 27–29″</description>
 </offer>
 <offer id="ISA02CA974B5" available="true">
 <url>https://b2b.isoft-shop.kz/monitory/tproduct/251144824834-monitor-philips-24e1n1100a01</url>
@@ -34853,7 +34908,7 @@
 <name>Монитор 23.8-inch X-game 2T238IPS</name>
 <vendor>XG</vendor>
 <vendorCode>ISF899ECB1E0</vendorCode>
-<description>Диагональ 23,8″ · Разрешение 1920×1080 · Частота обновления 120 Гц · Время отклика 5 мс · Яркость 250 кд/м² · Тип матрицы IPS · Соотношение сторон 16:9 · VESA 100×100 · Контрастность 1000:1 · Угол обзора 178°</description>
+<description>Диагональ 23,8″ · Тип матрицы IPS · Размер экрана 23–24″ · Разрешение 1920×1080 · Яркость 250 кд/м² · Соотношение сторон 16:9 · Контрастность 1000:1 · Угол обзора 178° · VESA 100×100 · Частота обновления 120 Гц</description>
 </offer>
 <offer id="ISFA688B34B9" available="true">
 <url>https://b2b.isoft-shop.kz/monitory/tproduct/723275307584-iiyama-monitor-ips-27-inch-169-2560h1440</url>
@@ -36235,6 +36290,17 @@
 <vendor>ASUS</vendor>
 <vendorCode>IS163977AA83</vendorCode>
 <description>Тип устройства мышь · Подключение Проводное · Разрешение сенсора 16000 dpi · Назначение Игровая</description>
+</offer>
+<offer id="IS165085B5AA" available="true">
+<url>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/511103387474-besprovodnaya-mish-ugreen-mu001-greenno</url>
+<price>5000</price>
+<currencyId>KZT</currencyId>
+<categoryId>816235379434</categoryId>
+<picture>https://static.tildacdn.com/tila3865-3163-4731-a232-376338653335/IS165085B5AA_1.jpg</picture>
+<name>Беспроводная мышь UGREEN MU001 Green/No AA Battery inside, 90374</name>
+<vendor>UGREEN</vendor>
+<vendorCode>IS165085B5AA</vendorCode>
+<description>Подключение Беспроводное · Тип устройства мышь · Цвет Зелёный</description>
 </offer>
 <offer id="IS1810477570" available="true">
 <url>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/453267147474-opticheskaya-besprovodnaya-mish-hp-2hu82</url>
@@ -42469,6 +42535,17 @@
 <vendorCode>IS1F780201BC</vendorCode>
 <description>Тип подключения Беспроводное · Цвет Синий</description>
 </offer>
+<offer id="IS226FE53F92" available="true">
+<url>https://b2b.isoft-shop.kz/naushniki/tproduct/166909721164-besprovodnie-naushniki-ugreen-ws213-6565</url>
+<price>18000</price>
+<currencyId>KZT</currencyId>
+<categoryId>813446092544</categoryId>
+<picture>https://static.tildacdn.com/tila6239-6238-4664-b063-333565373534/IS226FE53F92_1.jpg</picture>
+<name>Беспроводные наушники UGREEN WS213 65655 FitBuds Black</name>
+<vendor>UGREEN</vendor>
+<vendorCode>IS226FE53F92</vendorCode>
+<description>Тип подключения Беспроводное · Тип устройства Наушники · Цвет Чёрный</description>
+</offer>
 <offer id="IS22E3BA2847" available="true">
 <url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/256121523284-garnitura-logitech-h540-usb-elementi-upr</url>
 <price>30000</price>
@@ -45865,6 +45942,17 @@
 <vendorCode>IS25BDA3425A</vendorCode>
 <description>Bluetooth 6.0 · Wi-Fi Wi-Fi 7 · Видеокарта Intel Graphics · Диагональ 14″ · Камера IR + 5 Мп · Линейка процессора Core Ultra 7 · Ёмкость 1 ТБ · Оперативная память 24 ГБ · Операционная система Windows 11 Home · Подсветка клавиатуры есть</description>
 </offer>
+<offer id="IS27254E081E" available="true">
+<url>https://b2b.isoft-shop.kz/noutbuki/tproduct/470343214694-noutbuk-asus-rog-strix-g16-g614pr-rv010w</url>
+<price>1599000</price>
+<currencyId>KZT</currencyId>
+<categoryId>293087419414</categoryId>
+<picture>https://static.tildacdn.com/tila6631-3363-4138-a565-353063383037/IS27254E081E_1.jpg</picture>
+<name>Ноутбук ASUS Rog Strix G16 G614PR-RV010W,Ryzen 9-8940HX-2.4/512GB SSD/16GB/RTX5070Ti-12GB/16-inch WQXGA/W11</name>
+<vendor>ASUS</vendor>
+<vendorCode>IS27254E081E</vendorCode>
+<description>Видеокарта RTX 5070 Ti · Диагональ 16″ · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Линейка процессора Ryzen 9 · Семья ОС Windows 11</description>
+</offer>
 <offer id="IS2A736E9A8A" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/893740802704-noutbuk-msi-cyborg-15-max-c13wfo-885xkzy</url>
 <price>945000</price>
@@ -47053,6 +47141,17 @@
 <vendor>Dell</vendor>
 <vendorCode>IS91F17CECED</vendorCode>
 <description>Ёмкость 512 ГБ · Диагональ 16″ · Камера IR · Оперативная память 16 ГБ · Операционная система Windows 11 Pro · Подсветка клавиатуры есть · Процессор AMD Ryzen 5 Pro 230 · Линейка процессора Ryzen 5 · Семья ОС Windows 11 · Тип памяти DDR5</description>
+</offer>
+<offer id="IS922B1FF35C" available="true">
+<url>https://b2b.isoft-shop.kz/noutbuki/tproduct/606068624724-noutbuk-macbook-air-apple-13-inch-silver</url>
+<price>2254000</price>
+<currencyId>KZT</currencyId>
+<categoryId>293087419414</categoryId>
+<picture>https://static.tildacdn.com/tila6432-6463-4961-b638-313832356564/IS6F11300441_1.png</picture>
+<name>Ноутбук MacBook Air APPLE, 13-INCH, SILVER, MODEL A3449, 32GB, 4TB, SSD, TWO THUNDERBOLT 4 PORTS, TOUCH ID, LIQUID RETINA DISPLAY</name>
+<vendor>APPLE</vendor>
+<vendorCode>IS922B1FF35C</vendorCode>
+<description>Ёмкость 4 ТБ · Оперативная память 32 ГБ</description>
 </offer>
 <offer id="IS922DD740B2" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/210037477904-noutbuk-lenovo-v15-g5-irli5-13420h156-in</url>
@@ -54085,7 +54184,7 @@
 <name>Патч Корд SHIP Cat.5e FTP LSZH RJ-45 1 м S4025BK0100-P</name>
 <vendor>Ship</vendor>
 <vendorCode>ISB31AB600EC</vendorCode>
-<description>Цвет чёрный · Длина кабеля 1 м · Категория кабеля Cat5e · Оболочка кабеля LSZH · Экранирование FTP</description>
+<description>Категория кабеля Cat5e · Оболочка кабеля LSZH · Экранирование FTP · Длина кабеля 1 м · Цвет чёрный</description>
 </offer>
 <offer id="ISBC6FAF68D4" available="true">
 <url>https://b2b.isoft-shop.kz/patch-kordy/tproduct/566379875184-patch-kord-ship-cat5e-utp-lszh-rj-45-75</url>
@@ -54803,6 +54902,17 @@
 <vendorCode>4108C026AA</vendorCode>
 <description>Фотопринтер, Canon, SELPHY SQUARE QX10 Craft Kit, White, 4108C026AA, 287x287 dpi, термическая сублимация, Wi-Fi, USB-B/A, белый</description>
 </offer>
+<offer id="IS120B98A0BA" available="true">
+<url>https://b2b.isoft-shop.kz/printery-i-mfu/tproduct/416956976794-printer-lazernii-hp-lj-enterprise-m612dn</url>
+<price>528000</price>
+<currencyId>KZT</currencyId>
+<categoryId>883275389424</categoryId>
+<picture>https://static.tildacdn.com/tila6633-6663-4736-b736-396137323137/IS120B98A0BA_1.jpg</picture>
+<name>Принтер лазерный HP LJ Enterprise M612dn 7PS86A, A4, 1200x1200 dpi, 71 ppm, Ethernet, USB 2.0</name>
+<vendor>HP</vendor>
+<vendorCode>IS120B98A0BA</vendorCode>
+<description>Принтер лазерный HP LJ Enterprise M612dn 7PS86A, A4, 1200x1200 dpi, 71 ppm, Ethernet, USB 2.0 (HP)</description>
+</offer>
 <offer id="IS1BB151C933" available="true">
 <url>https://b2b.isoft-shop.kz/printery/tproduct/551348769834-monohromnii-lazernii-printer-canon-i-s-l</url>
 <price>718000</price>
@@ -54825,6 +54935,17 @@
 <vendor>Epson</vendor>
 <vendorCode>IS21A4B4581A</vendorCode>
 <description>Тип устройства Принтер · Технология печати струйный · Цветность цветной · Скорость печати 32 стр/мин</description>
+</offer>
+<offer id="IS2A49F6F68F" available="true">
+<url>https://b2b.isoft-shop.kz/printery-i-mfu/tproduct/607077388634-printer-lazernii-tsvetnoi-hp-color-laser</url>
+<price>712000</price>
+<currencyId>KZT</currencyId>
+<categoryId>883275389424</categoryId>
+<picture>https://static.tildacdn.com/tila6262-3534-4434-b432-653735663833/IS2A49F6F68F_1.png</picture>
+<name>Принтер лазерный цветной HP Color LaserJet Enterprise 6700dn 6QN33A, 55стр/мин, А4, 2 Гб, 1,2ГГЦ, 1200 х 1200 т/д</name>
+<vendor>HP</vendor>
+<vendorCode>IS2A49F6F68F</vendorCode>
+<description>Принтер лазерный цветной HP Color LaserJet Enterprise 6700dn 6QN33A, 55стр/мин, А4, 2 Гб, 1,2ГГЦ, 1200 х 1200 т/д (HP)</description>
 </offer>
 <offer id="IS397408CBBB" available="true">
 <url>https://b2b.isoft-shop.kz/printery/tproduct/652093642494-tsvetnoi-printer-xerox-versalink-c7000n</url>
@@ -55037,6 +55158,17 @@
 <vendor>HP</vendor>
 <vendorCode>ISC97C2A5DA6</vendorCode>
 <description>Тип устройства Принтер · Формат A4 · Интерфейсы USB</description>
+</offer>
+<offer id="ISD4E00055F6" available="true">
+<url>https://b2b.isoft-shop.kz/printery-i-mfu/tproduct/137609963754-printer-lazernii-hp-j8h61a-laserjet-pro</url>
+<price>261000</price>
+<currencyId>KZT</currencyId>
+<categoryId>883275389424</categoryId>
+<picture>https://static.tildacdn.com/tila3064-6230-4363-b462-306364326431/ISD4E00055F6_1.png</picture>
+<name>Принтер лазерный HP J8H61A LaserJet Pro M501dn Printer</name>
+<vendor>HP</vendor>
+<vendorCode>ISD4E00055F6</vendorCode>
+<description>Принтер лазерный HP J8H61A LaserJet Pro M501dn Printer (HP)</description>
 </offer>
 <offer id="ISE49C8A2AFD" available="true">
 <url>https://b2b.isoft-shop.kz/printery/tproduct/177947654354-tsvetnoi-printer-xerox-versalink-c7000dn</url>
@@ -62146,7 +62278,7 @@
 <name>Коммутатор Dahua DH-CS4228-24GT-240</name>
 <vendor>Dahua</vendor>
 <vendorCode>ISB841162580</vendorCode>
-<description>Скорость 10/100/1000 Мбит/с · Бюджет PoE 240 Вт · Слотов SFP 2 · Уровень L2 · Управление Управляемый</description>
+<description>Скорость 10/100/1000 Мбит/с · Управление Управляемый · Слотов SFP 2 · Уровень L2 · Бюджет PoE 240 Вт</description>
 </offer>
 <offer id="ISB865282FA9" available="true">
 <url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/250919461984-kommutator-h3c-ls5120v3-28s-hpwr-li-gl-s</url>
@@ -64901,7 +65033,7 @@
 <name>Системный блок Pulser Ryzen 5 3500X, 3.6 ГГц, A520, 8 ГБ ОЗУ, SSD 256 ГБ, GT 210, 1 ГБ, без DVD, БП 400 Вт</name>
 <vendor>Pulser</vendor>
 <vendorCode>IS46C4AEE747</vendorCode>
-<description>Ёмкость 256 ГБ · Оперативная память 8 ГБ · Видеокарта GT210 · Блок питания 400 Вт</description>
+<description>Блок питания 400 Вт · Видеокарта GT210 · Ёмкость 256 ГБ · Оперативная память 8 ГБ</description>
 </offer>
 <offer id="IS4916E70660" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/991679485844-sistemnii-blok-pulser-core-i5-14400-25-g</url>
@@ -65879,6 +66011,17 @@
 <vendor>SEAGATE</vendor>
 <vendorCode>ISE0280CBAA8</vendorCode>
 <description>Система хранения SEAGATE HDD Ironwolf pro NAS (3.5-inch/20TB/SATA/rmp 7200) (SEAGATE)</description>
+</offer>
+<offer id="ISE2E7309A65" available="true">
+<url>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/769026628394-sistema-hraneniya-seagate-hdd-ironwolf-p</url>
+<price>283000</price>
+<currencyId>KZT</currencyId>
+<categoryId>168824029674</categoryId>
+<picture>https://static.tildacdn.com/tila3062-6162-4939-b237-323931353834/ISE2E7309A65_1.jpg</picture>
+<name>Система хранения SEAGATE HDD Ironwolf pro NAS (3.5-inch/8TB/SATA/rmp 7200)</name>
+<vendor>SEAGATE</vendor>
+<vendorCode>ISE2E7309A65</vendorCode>
+<description>Система хранения SEAGATE HDD Ironwolf pro NAS (3.5-inch/8TB/SATA/rmp 7200) (SEAGATE)</description>
 </offer>
 <offer id="ISE95A8321D5" available="true">
 <url>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/703609248394-setevoe-hranilische-synology-diskstation</url>
@@ -66923,7 +67066,7 @@
 <name>Беспроводная точка доступа Ubiquiti U7-Pro-XG</name>
 <vendor>Ubiquiti</vendor>
 <vendorCode>IS1AA6D87376</vendorCode>
-<description>Скорость 10 Гбит/с · Wi-Fi Wi-Fi 7 · Портов 1 · PoE Есть · Класс Wi-Fi BE10800 · Гарантия 1 год · Класс скорости Wi-Fi от 9300 Мбит/с</description>
+<description>Wi-Fi Wi-Fi 7 · Гарантия 1 год · PoE Есть · Скорость 10 Гбит/с · Класс скорости Wi-Fi от 9300 Мбит/с · Класс Wi-Fi BE10800 · Портов 1</description>
 </offer>
 <offer id="IS1AAA97ABB9" available="true">
 <url>https://b2b.isoft-shop.kz/tochki-dostupa/tproduct/761544985734-wi-fi-tochka-dostupa-tp-link-eap225</url>

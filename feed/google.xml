@@ -75,7 +75,7 @@
 <item>
 <g:id>IS182A08D4E4</g:id>
 <title>IP телефон Grandstream GXP2170</title>
-<description>Диагональ 4,3″ · Тип устройства IP-телефон · Bluetooth Есть · PoE Есть · Модель GXP2170 · Количество линий 12–16 линий · SIP-аккаунтов 6 · Скорость портов 1 Гбит/с (Gigabit)</description>
+<description>Модель GXP2170 · Тип устройства IP-телефон · PoE Есть · Скорость портов 1 Гбит/с (Gigabit) · Количество линий 12–16 линий · Диагональ 4,3″ · SIP-аккаунтов 6 · Bluetooth Есть</description>
 <link>https://b2b.isoft-shop.kz/konferenc-svyaz/tproduct/165574574304-ip-telefon-grandstream-gxp2170</link>
 <g:image_link>https://static.tildacdn.com/stor3636-3539-4332-a435-346163636630/fcb42cf0949c9e40464a92cded39933f.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3333-3263-4032-a466-353362616133/165574574304_1.jpg</g:additional_image_link>
@@ -2169,6 +2169,20 @@
 <g:product_type>SSD-накопители</g:product_type>
 </item>
 <item>
+<g:id>IS9B51E0A210</g:id>
+<title>ADATA SU650SS 480GB SSD, 2.5-inch 7mm, SATA 6Gb/s, Read/Write: 520/450MB/s Random Read/Write IOPS 40K/75K</title>
+<description>Ёмкость 480 ГБ · Интерфейс SATA III · Скорость записи 450 МБ/с · Скорость чтения 520 МБ/с · Форм-фактор 2.5″</description>
+<link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/573473951964-adata-su650ss-480gb-ssd-25-inch-7mm-sata</link>
+<g:image_link>https://static.tildacdn.com/tila3739-3561-4332-b664-336337356134/IS9B51E0A210_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>43000 KZT</g:price>
+<g:brand>Adata</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
+<g:product_type>SSD-накопители</g:product_type>
+</item>
+<item>
 <g:id>IS9BA46CF969</g:id>
 <title>Внутренний жесткий диск SSD M.2 PCIe 2 TB Samsung 990 PRO, MZV9P2T0BW, NVMe 1.3 (MZ-V9P2T0BW)</title>
 <description>Ёмкость 2 ТБ · Интерфейс NVME · Форм-фактор M.2</description>
@@ -2456,6 +2470,34 @@
 <g:product_type>SSD-накопители</g:product_type>
 </item>
 <item>
+<g:id>ISBBCB1D1020</g:id>
+<title>Ssd ADATA Ultimate SU650 256GB 2.5-inch SATA 6Gb/s Solid State Drive</title>
+<description>Форм-фактор 2.5″ · Ёмкость 256 ГБ · Интерфейс SATA III</description>
+<link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/967493642074-ssd-adata-ultimate-su650-256gb-25-inch-s</link>
+<g:image_link>https://static.tildacdn.com/tila6533-3434-4361-b133-316130353165/ISBBCB1D1020_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>24000 KZT</g:price>
+<g:brand>Adata</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
+<g:product_type>SSD-накопители</g:product_type>
+</item>
+<item>
+<g:id>ISBDE22C055C</g:id>
+<title>ADATA SU650SS 240GB SSD, 2.5-inch 7mm, SATA 6Gb/s, Read/Write: 520/450MB/s Random Read/Write IOPS 40K/75K</title>
+<description>Форм-фактор 2.5″ · Ёмкость 240 ГБ · Интерфейс SATA III · Скорость чтения 520 МБ/с · Скорость записи 450 МБ/с</description>
+<link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/691217197464-adata-su650ss-240gb-ssd-25-inch-7mm-sata</link>
+<g:image_link>https://static.tildacdn.com/tila3739-3561-4332-b664-336337356134/IS9B51E0A210_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>24000 KZT</g:price>
+<g:brand>Adata</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
+<g:product_type>SSD-накопители</g:product_type>
+</item>
+<item>
 <g:id>ISBFE1E74662</g:id>
 <title>Корпус Unitek Magnetic M.2 2230 NVMe SSD Enclosure Space Grey S1244AGY01</title>
 <description>Интерфейс NVME · Форм-фактор M.2 2230</description>
@@ -2609,6 +2651,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>11000 KZT</g:price>
 <g:brand>Supermicro</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
+<g:product_type>SSD-накопители</g:product_type>
+</item>
+<item>
+<g:id>ISD3ECB3557C</g:id>
+<title>Ssd ADATA Ultimate SU650 512GB 2.5-inch SATA 6Gb/s Solid State Drive</title>
+<description>Ёмкость 512 ГБ · Интерфейс SATA III · Форм-фактор 2.5″</description>
+<link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/286697198624-ssd-adata-ultimate-su650-512gb-25-inch-s</link>
+<g:image_link>https://static.tildacdn.com/tila6533-3434-4361-b133-316130353165/ISBBCB1D1020_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>44000 KZT</g:price>
+<g:brand>Adata</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
@@ -3028,6 +3084,20 @@
 <g:product_type>SSD-накопители</g:product_type>
 </item>
 <item>
+<g:id>ISFE5217AB98</g:id>
+<title>KINGSTON 1TB Portable SSD XS1000 SXS1000/1000G</title>
+<description>Ёмкость 1 ТБ</description>
+<link>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/115560120964-kingston-1tb-portable-ssd-xs1000-sxs1000</link>
+<g:image_link>https://static.tildacdn.com/tila3239-3364-4064-b962-306637333834/ISFE5217AB98_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>141000 KZT</g:price>
+<g:brand>Kingston</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Storage Devices &gt; Hard Drives</g:google_product_category>
+<g:product_type>SSD-накопители</g:product_type>
+</item>
+<item>
 <g:id>ISFF865EC8FC</g:id>
 <title>Ssd SSD-накопитель M.2 PCIe 1 TB Western Digital Green SN3000, WDS100T4G1E, PCIe 4.0 x4</title>
 <description>Ёмкость 1 ТБ · Интерфейс PCIE 4.0 X4 · Форм-фактор M.2 · Скорость чтения 5000 МБ/с · Скорость записи 4200 МБ/с</description>
@@ -3355,7 +3425,7 @@
 <item>
 <g:id>IS6000C7C2AF</g:id>
 <title>Флешка USB-накопитель Kingston DTKN/128GB 128GB Серебристый</title>
-<description>Ёмкость 128 ГБ · Интерфейс USB 3.2 · Цвет Серебристый · Материал Металл, пластик</description>
+<description>Ёмкость 128 ГБ · Интерфейс USB 3.2 · Материал Металл, пластик · Цвет Серебристый</description>
 <link>https://b2b.isoft-shop.kz/fleshki-i-karty-pamyati/tproduct/371630078784-fleshka-usb-nakopitel-kingston-dtkn128gb</link>
 <g:image_link>https://static.tildacdn.com/tila6436-3438-4336-b534-633133656235/IS6000C7C2AF_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -4446,7 +4516,7 @@
 <item>
 <g:id>IS22D17DC725</g:id>
 <title>Блок питания Gamemax RGB PRO 750G золотой 2141-0750B0018</title>
-<description>Форм-фактор ATX · Мощность 750 Вт · Сертификат эффективности 80+ Gold · Версия ATX ATX 3.1 · Гарантия 1 год</description>
+<description>Сертификат эффективности 80+ Gold · Гарантия 1 год · Мощность 750 Вт · Форм-фактор ATX · Версия ATX ATX 3.1</description>
 <link>https://b2b.isoft-shop.kz/bloki-pitaniya/tproduct/382132447544-blok-pitaniya-gamemax-rgb-pro-750g-zolot</link>
 <g:image_link>https://static.tildacdn.com/tila6161-6564-4938-a433-656139306230/IS22D17DC725_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -8037,6 +8107,20 @@
 <g:product_type>Видеокарты</g:product_type>
 </item>
 <item>
+<g:id>IS600BAD8602</g:id>
+<title>Видеокарта GPU NVIDIA, 4 GB, MaxSun GTX 1050 TI [MS-GTX1050Ti TF 4G], DVI/HDMI/DP, GDDR5/128bit</title>
+<description>Объём видеопамяти 4 ГБ · Графический процессор GTX 1050Ti · Тип видеопамяти GDDR5 · Разрядность шины 128 бит · Видеовыходы HDMI / DVI / DP · Серия видеокарты GeForce GTX / GT</description>
+<link>https://b2b.isoft-shop.kz/videokarty/tproduct/816515777504-videokarta-gpu-nvidia-4-gb-maxsun-gtx-10</link>
+<g:image_link>https://static.tildacdn.com/tila6430-3234-4164-b561-623637353862/IS600BAD8602_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>85000 KZT</g:price>
+<g:brand>MAXSUN</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Video Cards &amp; Adapters</g:google_product_category>
+<g:product_type>Видеокарты</g:product_type>
+</item>
+<item>
 <g:id>IS61C7C9B957</g:id>
 <title>Видеокарта Palit GeForce RTX 5060TI DUAL 8 ГБ</title>
 <description>RTX5060Ti DUAL 8G (4710562245264), NE7506T019P1-GB2062D, GDDR7, 128bit, 3-DP, HDMI, 262.1*126.3*40.1 мм, Цветная коробка</description>
@@ -8665,6 +8749,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>348000 KZT</g:price>
 <g:brand>ASUS</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Video Cards &amp; Adapters</g:google_product_category>
+<g:product_type>Видеокарты</g:product_type>
+</item>
+<item>
+<g:id>ISF883AD0C30</g:id>
+<title>Видеокарта GPU AMD, 8 GB, MaxSun RX 580 [MS-RX580 2048SP TRW 8G], HDMI/2DP, GDDR5/256-bit</title>
+<description>Видеовыходы HDMI / DP x 2 · Графический процессор RX 580 · Объём видеопамяти 8 ГБ · Разрядность шины 256 бит · Тип видеопамяти GDDR5 · Серия видеокарты Radeon RX</description>
+<link>https://b2b.isoft-shop.kz/videokarty/tproduct/549566363794-videokarta-gpu-amd-8-gb-maxsun-rx-580-ms</link>
+<g:image_link>https://static.tildacdn.com/tila3133-3865-4937-b431-623435636363/ISF883AD0C30_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>100000 KZT</g:price>
+<g:brand>MAXSUN</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Video Cards &amp; Adapters</g:google_product_category>
@@ -10663,7 +10761,7 @@
 <item>
 <g:id>IS0AD560280C</g:id>
 <title>Жёсткий диск Seagate Exos X16 ST16000NM002C 16TB SATA3</title>
-<description>Форм-фактор 3.5″ · Ёмкость 16 ТБ · Интерфейс SATA III · Скорость вращения 7200 об/мин · Класс ёмкости от 14 ТБ</description>
+<description>Ёмкость 16 ТБ · Интерфейс SATA III · Класс ёмкости от 14 ТБ · Форм-фактор 3.5″ · Скорость вращения 7200 об/мин</description>
 <link>https://b2b.isoft-shop.kz/zhestkie-diski/tproduct/333774118484-zhyostkii-disk-seagate-exos-x16-st16000n</link>
 <g:image_link>https://static.tildacdn.com/tila6338-3465-4434-a632-396132613037/IS0AD560280C_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -19594,6 +19692,20 @@
 <g:product_type>Карты памяти</g:product_type>
 </item>
 <item>
+<g:id>IS6E74A79B3C</g:id>
+<title>Карта памяти SANDISK Extreme PRO microSDXC 1TB + SD Adapter + 2 years RescuePRO Deluxe up to 200MB/s &amp;amp; 140MB/s SANDISK SANDISK EXTREME PRO MICROSD</title>
+<description>Ёмкость 1 ТБ · Класс скорости C10, UHS-I, U3, V30, A2 · Форм-фактор microSDXC</description>
+<link>https://b2b.isoft-shop.kz/karty-pamyati/tproduct/219509645094-karta-pamyati-sandisk-extreme-pro-micros</link>
+<g:image_link>https://static.tildacdn.com/tila3766-3830-4136-a631-393131333138/IS6E74A79B3C_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>186000 KZT</g:price>
+<g:brand>SANDISK</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; Flash Memory &gt; Memory Cards</g:google_product_category>
+<g:product_type>Карты памяти</g:product_type>
+</item>
+<item>
 <g:id>IS6F420C63C5</g:id>
 <title>Карта памяти Kingston SDS3/128GB Canvas Select Plus C10 UHS-I U1 V10 128GB</title>
 <description>Ёмкость 128 ГБ · Класс скорости C10, UHS-I, U1, V10 · Форм-фактор SDXC</description>
@@ -22545,6 +22657,20 @@
 <g:product_type>Клавиатуры</g:product_type>
 </item>
 <item>
+<g:id>IS83C6FAE82C</g:id>
+<title>Клавиатура Magic Keyboard Folio for iPad (A16) - Russian, модель A2695 APPLE MAGIC KEYBOARD FOLIO FOR IPAD (A16) - RUSSIAN, MODEL A2695</title>
+<description>Тип устройства клавиатура</description>
+<link>https://b2b.isoft-shop.kz/klaviatury/tproduct/829677260234-klaviatura-magic-keyboard-folio-for-ipad</link>
+<g:image_link>https://static.tildacdn.com/tila3633-3739-4562-a137-373838303831/IS83C6FAE82C_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>213000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Keyboards</g:google_product_category>
+<g:product_type>Клавиатуры</g:product_type>
+</item>
+<item>
 <g:id>IS846E33D5F2</g:id>
 <title>Клавиатура Glorious GMMK2 Compact Black (GLO-GMMK2-65-FOX-B)</title>
 <description>Тип устройства клавиатура · Подсветка RGB · Цвет Чёрный · Форм-фактор Компактная</description>
@@ -23174,6 +23300,20 @@
 <g:brand>Delux</g:brand>
 <g:condition>new</g:condition>
 <g:mpn>SK800U</g:mpn>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Keyboards</g:google_product_category>
+<g:product_type>Клавиатуры</g:product_type>
+</item>
+<item>
+<g:id>ISA6384FCDC0</g:id>
+<title>Клавиатура MK270 беспроводной комплект - BLACK - RUS LOGITECH MK270 WIRELESS COMBO - BLACK - RUS</title>
+<description>Подключение Беспроводное · Тип устройства комплект клавиатура и мышь</description>
+<link>https://b2b.isoft-shop.kz/klaviatury/tproduct/438334266854-klaviatura-mk270-besprovodnoi-komplekt-b</link>
+<g:image_link>https://static.tildacdn.com/tild3832-6266-4562-b665-656666353464/ISA6384FCDC0_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>20000 KZT</g:price>
+<g:brand>Logitech</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Computer Components &gt; Input Devices &gt; Keyboards</g:google_product_category>
 <g:product_type>Клавиатуры</g:product_type>
 </item>
@@ -30421,7 +30561,7 @@
 <item>
 <g:id>ISFC3324B2A4</g:id>
 <title>Монохромное лазерное МФУ Canon MF272dw II 7345C003AA</title>
-<description>Цветность ч/б · Тип устройства МФУ · Интерфейсы USB 2.0, Ethernet, Wi-Fi · Формат A4 · Скорость печати 29 стр/мин</description>
+<description>Тип устройства МФУ · Формат A4 · Интерфейсы USB 2.0, Ethernet, Wi-Fi · Цветность ч/б · Скорость печати 29 стр/мин</description>
 <link>https://b2b.isoft-shop.kz/mfu/tproduct/131879866684-monohromnoe-lazernoe-mfu-canon-mf272dw-i</link>
 <g:image_link>https://static.tildacdn.com/tila3337-3462-4763-a237-356631643363/ISFC3324B2A4_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -33992,7 +34132,7 @@
 <item>
 <g:id>IS1CD95B81DF</g:id>
 <title>Материнская плата Gigabyte B650 AERO G</title>
-<description>Тип памяти DDR5 · Форм-фактор ATX · Сокет AM5 · Интерфейс SATA / PCI-E 3.0 / PCI-E 4.0 / PCI-E 5.0 · Чипсет B650 · Видеовыходы HDMI / USB Type-C · Слотов памяти 4 · Разъёмов M.2 3 · Разъёмов SATA 4</description>
+<description>Видеовыходы HDMI / USB Type-C · Форм-фактор ATX · Интерфейс SATA / PCI-E 3.0 / PCI-E 4.0 / PCI-E 5.0 · Тип памяти DDR5 · Чипсет B650 · Сокет AM5 · Слотов памяти 4 · Разъёмов M.2 3 · Разъёмов SATA 4</description>
 <link>https://b2b.isoft-shop.kz/materinskie-platy/tproduct/449481204294-materinskaya-plata-gigabyte-b650-aero-g</link>
 <g:image_link>https://static.tildacdn.com/stor3931-3464-4366-a635-376236663730/c73d0db19ab7793b4642af0b9491cfad.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3065-6139-4233-b432-336365313166/449481204294.jpg</g:additional_image_link>
@@ -34582,6 +34722,19 @@
 <g:product_type>Материнские платы</g:product_type>
 </item>
 <item>
+<g:id>IS4905EA10B7</g:id>
+<title>Материнская плата Gigabyte A520M DS3H V2, Socket AM4, MATX, AMD A520 (DP+HDMI), 4DDR4, PCIx16, PCIx1</title>
+<description>Слотов памяти 4 · Сокет AM4 · Тип памяти DDR4 · Форм-фактор Micro-ATX · Чипсет A520</description>
+<link>https://b2b.isoft-shop.kz/materinskie-platy/tproduct/348648591254-materinskaya-plata-gigabyte-a520m-ds3h-v</link>
+<g:image_link>https://static.tildacdn.com/tila6631-3962-4563-b364-306233663637/IS4905EA10B7_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>41000 KZT</g:price>
+<g:brand>Gigabyte</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Материнские платы</g:product_type>
+</item>
+<item>
 <g:id>IS4CD3A76C38</g:id>
 <title>Материнская плата ASUS Main Board Desktop Intel B860 Chipset 4 x DIMM slots, max. 256GB, DDR5, ATX</title>
 <description>Форм-фактор ATX · Видеовыходы HDMI · Тип памяти DDR5 · Чипсет B860 · Слотов памяти 4 · Разъёмов M.2 3 · Разъёмов SATA 4</description>
@@ -34961,7 +35114,7 @@
 <item>
 <g:id>IS73A6C0D9D2</g:id>
 <title>Материнская плата ASRock B860M PRO-A</title>
-<description>Тип памяти DDR5 · Форм-фактор Micro-ATX · Сокет LGA1851 · Интерфейс SATA / PCI-E 3.0 / PCI-E 4.0 / PCI-E 5.0 · Чипсет B860 · Видеовыходы HDMI / DP · Слотов памяти 4 · Разъёмов M.2 3 · Разъёмов SATA 4</description>
+<description>Интерфейс SATA / PCI-E 3.0 / PCI-E 4.0 / PCI-E 5.0 · Форм-фактор Micro-ATX · Чипсет B860 · Сокет LGA1851 · Тип памяти DDR5 · Слотов памяти 4 · Видеовыходы HDMI / DP · Разъёмов M.2 3 · Разъёмов SATA 4</description>
 <link>https://b2b.isoft-shop.kz/materinskie-platy/tproduct/247696422854-materinskaya-plata-asrock-b860m-pro-a</link>
 <g:image_link>https://static.tildacdn.com/tild3231-3362-4865-a165-646539656431/247696422854.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3034-3266-4663-b436-343635623631/247696422854_2.jpg</g:additional_image_link>
@@ -36749,7 +36902,7 @@
 <item>
 <g:id>IS3AD1847277</g:id>
 <title>Мини-пк Mac mini: Apple M6 A3534, CPU 12 ядер, GPU 12 ядер, 16GB, 512GB SSD, 16GB, 512GB SSD, MODEL</title>
-<description>Ёмкость 512 ГБ · Процессор Apple M6 · Оперативная память 16 ГБ · Накопитель 512 ГБ · Видеокарта Встроенная · Операционная система macOS · Тип накопителя SSD · Количество ядер процессора 12 · В комплекте Кабель питания</description>
+<description>Ёмкость 512 ГБ · Количество ядер процессора 12 · Оперативная память 16 ГБ · Процессор Apple M6 · В комплекте Кабель питания · Тип накопителя SSD · Накопитель 512 ГБ · Видеокарта Встроенная · Операционная система macOS</description>
 <link>https://b2b.isoft-shop.kz/mini-pk-i-rabochie-stancii/tproduct/270871904564-mini-pk-mac-mini-apple-m6-a3534-cpu-12-y</link>
 <g:image_link>https://static.tildacdn.com/tila3230-3966-4561-a438-316232356331/IS3AD1847277_1.png</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -38203,7 +38356,7 @@
 <item>
 <g:id>IS4368E70B52</g:id>
 <title>Монитор AOC Q27G4XF/01</title>
-<description>Диагональ 27″ · Разрешение 2560×1440 · Частота обновления 180 Гц · Яркость 300 кд/м² · Тип матрицы IPS · Соотношение сторон 16:9 · Угол обзора 178° · Размер экрана 27–29″</description>
+<description>Диагональ 27″ · Разрешение 2560×1440 · Тип матрицы IPS · Частота обновления 180 Гц · Яркость 300 кд/м² · Соотношение сторон 16:9 · Угол обзора 178° · Размер экрана 27–29″</description>
 <link>https://b2b.isoft-shop.kz/monitory/tproduct/518609688604-monitor-aoc-q27g4xf01</link>
 <g:image_link>https://static.tildacdn.com/tild3538-3231-4337-b162-633734626632/518609688604.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3834-6662-4266-a663-356236663437/518609688604_1.jpg</g:additional_image_link>
@@ -44190,7 +44343,7 @@
 <item>
 <g:id>IS33C1FC43C2</g:id>
 <title>Компьютерная мышь Endgame Gear XM2 8k v2 White EGG-XM2-8K-V2-WHT</title>
-<description>Тип устройства мышь · Подключение Проводное · Разрешение сенсора 30000 dpi · Кнопок 6 · Назначение Игровая · Цвет Белый · Материал Пластик · Тип сенсора Оптический · Длина кабеля 1,8 м · Гарантия 1 год</description>
+<description>Тип устройства мышь · Подключение Проводное · Тип сенсора Оптический · Цвет Белый · Разрешение сенсора 30000 dpi · Кнопок 6 · Гарантия 1 год · Длина кабеля 1,8 м · Назначение Игровая · Материал Пластик</description>
 <link>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/429159432924-kompyuternaya-mish-endgame-gear-xm2-8k-v</link>
 <g:image_link>https://static.tildacdn.com/stor3632-3838-4737-a364-386231316362/6ac935ff260c5e34061748599ae05da6.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3261-3539-4934-a562-363232353032/429159432924_1.jpg</g:additional_image_link>
@@ -51336,6 +51489,19 @@
 <g:product_type>Наушники и гарнитуры</g:product_type>
 </item>
 <item>
+<g:id>IS3EC886B880</g:id>
+<title>AirPods Max - Starlight, модель A3184 APPLE AIRPODS MAX - STARLIGHT, MODEL A3184</title>
+<description>AirPods Max - Starlight, модель A3184 APPLE AIRPODS MAX - STARLIGHT, MODEL A3184 (APPLE)</description>
+<link>https://b2b.isoft-shop.kz/naushniki/tproduct/117028619924-airpods-max-starlight-model-a3184-apple</link>
+<g:image_link>https://static.tildacdn.com/tila6366-3964-4964-a233-643363383338/IS3EC886B880_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>436000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Наушники и гарнитуры</g:product_type>
+</item>
+<item>
 <g:id>IS3FAA0812B7</g:id>
 <title>Гарнитура беспроводная игровая Logitech PRO X 2 LIGHTSPEED Magenta 981-001275</title>
 <description>Тип устройства Гарнитура · Назначение Игровое · Тип подключения Беспроводное</description>
@@ -55939,6 +56105,20 @@
 <g:product_type>Ноутбуки</g:product_type>
 </item>
 <item>
+<g:id>IS6CC7B87D1B</g:id>
+<title>Ноутбук 14-inch MacBook Pro with PROLED XDR дисплей: Apple M5 чип 15 A3468, core CPU and 16-core GPU, 24GB, 24GB, 1TB SSD - SILVER, MODEL</title>
+<description>Количество ядер процессора 15 · Ёмкость 1 ТБ · Оперативная память 24 ГБ · Процессор APPLE M5 PRO · Линейка процессора Apple M</description>
+<link>https://b2b.isoft-shop.kz/noutbuki/tproduct/330284014644-noutbuk-14-inch-macbook-pro-with-proled</link>
+<g:image_link>https://static.tildacdn.com/tila3265-3838-4165-a134-356539663736/IS6CC7B87D1B_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>1903000 KZT</g:price>
+<g:brand>APPLE</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Laptops</g:google_product_category>
+<g:product_type>Ноутбуки</g:product_type>
+</item>
+<item>
 <g:id>IS6CDB0D21C2</g:id>
 <title>Ноутбук ASUS VivoBook 15 X1504MA-BQ813W, Core 5 320-1.5/512GB SSD/16GB/15.6-inch FHD/WIN1</title>
 <description>Процессор Intel Core 5 320 · Оперативная память 16 ГБ · Ёмкость 512 ГБ · Видеокарта Встроенная · Операционная система Windows 11 Home · Линейка процессора Core 5 · Семья ОС Windows 11 · Тип накопителя SSD · Накопитель 512 ГБ · Диагональ 15,6″</description>
@@ -57706,7 +57886,7 @@
 <item>
 <g:id>ISF2125D4BAA</g:id>
 <title>Ноутбук Asus 90NR0QS1-M00AT0 TUF Gaming 16 FX610JH-TU083W, 16-inch WUXGA(1920x1200) IPS 144Hz, Intel Core i7-14650HX 2,2Ghz (16Cores), 16GB</title>
-<description>Диагональ 16″ · Разрешение 1920×1200 · Ёмкость 512 ГБ · Процессор Intel Core i7-14650HX · Оперативная память 16 ГБ · Видеокарта RTX 5050 · Операционная система Windows 11 Home · Частота обновления 144 Гц · Тип матрицы IPS · Wi-Fi Wi-Fi 6</description>
+<description>Bluetooth 5.4 · Wi-Fi Wi-Fi 6 · Видеокарта RTX 5050 · Диагональ 16″ · Камера HD · Количество ядер процессора 16 · Линейка процессора Core i7 · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 Home</description>
 <link>https://b2b.isoft-shop.kz/noutbuki/tproduct/305882571464-noutbuk-asus-90nr0qs1-m00at0-tuf-gaming</link>
 <g:image_link>https://static.tildacdn.com/tild3133-6464-4239-b964-356166616133/191880743684.jpg</g:image_link>
 <g:additional_image_link>https://static.tildacdn.com/tild3362-6630-4539-a465-643831383863/952157743324_2.jpg</g:additional_image_link>
@@ -58025,6 +58205,20 @@
 <g:product_type>Оперативная память</g:product_type>
 </item>
 <item>
+<g:id>IS0E52187F11</g:id>
+<title>Оперативная память DIMM DDR5 16 GB 5600MHz Apacer Panther RGB, AH5U16G56C5229BAA-1, CL40</title>
+<description>Тип памяти DDR5 · Частота 5600 МГц · Форм-фактор DIMM · Объём 16 ГБ · Тайминги CL40</description>
+<link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/900308792064-operativnaya-pamyat-dimm-ddr5-16-gb-5600</link>
+<g:image_link>https://static.tildacdn.com/tila6130-3763-4730-b761-613138613465/ISAAFF3830B7_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>183000 KZT</g:price>
+<g:brand>Apacer</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; RAM</g:google_product_category>
+<g:product_type>Оперативная память</g:product_type>
+</item>
+<item>
 <g:id>IS0E56F8F67E</g:id>
 <title>Оперативная память для ноутбука G.SKILL Ripjaws F4-3200C22S-8GRS DDR4 8GB</title>
 <description>Форм-фактор SO-DIMM · Оперативная память 8 ГБ · Тип памяти DDR4 · Объём 8 ГБ · Частота 3200 МГц</description>
@@ -58075,6 +58269,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>153000 KZT</g:price>
 <g:brand>HIKSEMI</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; RAM</g:google_product_category>
+<g:product_type>Оперативная память</g:product_type>
+</item>
+<item>
+<g:id>IS1BA0E6FF99</g:id>
+<title>Оперативная память ADATA Premier 8GB DDR5 5600 CL46 U-DIMM</title>
+<description>Тип памяти DDR5 · Форм-фактор DIMM · Объём 8 ГБ · Тайминги CL46</description>
+<link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/654425035784-operativnaya-pamyat-adata-premier-8gb-dd</link>
+<g:image_link>https://static.tildacdn.com/tila3131-3136-4130-b964-326537363762/IS1BA0E6FF99_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>83000 KZT</g:price>
+<g:brand>Adata</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; RAM</g:google_product_category>
@@ -58354,6 +58562,20 @@
 <g:product_type>Оперативная память</g:product_type>
 </item>
 <item>
+<g:id>IS46A0139FDE</g:id>
+<title>Оперативная память SAMSUNG 16GB UDIMM 3200 DDR4</title>
+<description>Объём 16 ГБ · Тип памяти DDR4 · Форм-фактор UDIMM</description>
+<link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/419570607174-operativnaya-pamyat-samsung-16gb-udimm-3</link>
+<g:image_link>https://static.tildacdn.com/tila6538-3564-4065-b232-616638633833/IS46A0139FDE_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>81000 KZT</g:price>
+<g:brand>Samsung</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; RAM</g:google_product_category>
+<g:product_type>Оперативная память</g:product_type>
+</item>
+<item>
 <g:id>IS49F853796C</g:id>
 <title>Оперативная память KINGSTON DRAM 8GB 5600MT/s DDR5 CL36 DIMM FURY Beast Black EXPO</title>
 <description>Форм-фактор DIMM · Оперативная память 8 ГБ · Тип памяти DDR5 · Объём 8 ГБ · Тайминги CL36 · Модулей в комплекте 1 · Частота 5600 МГц</description>
@@ -58370,7 +58592,7 @@
 <item>
 <g:id>IS4A6DE8A584</g:id>
 <title>Оперативная память CORSAIR VENGEANCE RGB PRO 32GB (2x16GB) DDR4 3200 (PC4-25600) C16 1.35V Desktop Memory - White, 0840006620075</title>
-<description>Тип памяти DDR4 · Частота 3200 МГц · Форм-фактор DIMM · Оперативная память 32 ГБ · Объём 32 ГБ · Модулей в комплекте 2 · Тайминги CL16</description>
+<description>Частота 3200 МГц · Тип памяти DDR4 · Объём 32 ГБ · Модулей в комплекте 2 · Оперативная память 32 ГБ · Форм-фактор DIMM · Тайминги CL16</description>
 <link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/582871744334-operativnaya-pamyat-corsair-vengeance-rg</link>
 <g:image_link>https://static.tildacdn.com/tila6431-6461-4164-b763-383664306363/IS4A6DE8A584_1.png</g:image_link>
 <g:availability>in_stock</g:availability>
@@ -59248,6 +59470,20 @@
 <g:product_type>Оперативная память</g:product_type>
 </item>
 <item>
+<g:id>ISBA8498B950</g:id>
+<title>Оперативная память DIMM DDR4 8 GB 2666MHz Hiksemi (Hikvision) Hiker, HSC408U26Z1, CL19</title>
+<description>Объём 8 ГБ · Тайминги CL19 · Тип памяти DDR4 · Форм-фактор DIMM · Частота 2666 МГц</description>
+<link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/417651186014-operativnaya-pamyat-dimm-ddr4-8-gb-2666m</link>
+<g:image_link>https://static.tildacdn.com/tila6335-3430-4265-b166-313466616132/ISBA8498B950_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>38000 KZT</g:price>
+<g:brand>HIKSEMI</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; RAM</g:google_product_category>
+<g:product_type>Оперативная память</g:product_type>
+</item>
+<item>
 <g:id>ISBCDC2F9115</g:id>
 <title>Оперативная память GOODRAM 16GB 2666MHz CL19 DIMM</title>
 <description>Оперативная память 16 ГБ · Тайминги CL19 · Форм-фактор DIMM · Частота 2666 МГц</description>
@@ -59496,6 +59732,20 @@
 <g:product_type>Оперативная память</g:product_type>
 </item>
 <item>
+<g:id>ISE36075F1CE</g:id>
+<title>Оперативная память DIMM DDR5 16 GB 5600MHz Kingston Fury Beast White XMP, KF556C40BW-16, CL40, white</title>
+<description>Объём 16 ГБ · Тайминги CL40 · Тип памяти DDR5 · Форм-фактор DIMM · Частота 5600 МГц</description>
+<link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/135780085074-operativnaya-pamyat-dimm-ddr5-16-gb-5600</link>
+<g:image_link>https://static.tildacdn.com/tila6334-3438-4233-b265-386634663233/ISE36075F1CE_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>193000 KZT</g:price>
+<g:brand>Kingston</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; RAM</g:google_product_category>
+<g:product_type>Оперативная память</g:product_type>
+</item>
+<item>
 <g:id>ISE5EDE649A4</g:id>
 <title>Оперативная память Kingston KVR32N22D8/16WP DDR4 16GB 3200MHz</title>
 <description>Оперативная память Kingston KVR32N22D8/16WP: Тип памяти DDR4 · Объём 16 ГБ · Частота 3200 МГц · Форм-фактор DIMM · Модулей в комплекте 2. Цена с НДС, безналичный расчёт для организаций.</description>
@@ -59562,6 +59812,20 @@
 <g:availability>in_stock</g:availability>
 <g:price>42000 KZT</g:price>
 <g:brand>e0f77476-3e3f-11ed-a806-002590a8d631</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; RAM</g:google_product_category>
+<g:product_type>Оперативная память</g:product_type>
+</item>
+<item>
+<g:id>ISF2D10002D1</g:id>
+<title>Оперативная память KINGSTON DRAM 16GB 5600MT/s DDR5 CL36 DIMM (Kit of 2) FURY Beast RGB EXPO KINGSTON KINGSTON DRAM 16GB 5600MT/S DDR5 CL36 DIMM (KIT </title>
+<description>Модулей в комплекте 2 · Объём 16 ГБ · Тайминги CL36 · Тип памяти DDR5 · Форм-фактор DIMM</description>
+<link>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/214251277124-operativnaya-pamyat-kingston-dram-16gb-5</link>
+<g:image_link>https://static.tildacdn.com/tila3163-3238-4135-b837-356530353130/ISF2D10002D1_1.png</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>234000 KZT</g:price>
+<g:brand>Kingston</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Electronics Accessories &gt; Memory &gt; RAM</g:google_product_category>
@@ -66252,6 +66516,19 @@
 <g:product_type>Процессоры</g:product_type>
 </item>
 <item>
+<g:id>IS10346F7328</g:id>
+<title>Процессор (CPU) AMD Ryzen 5 5600GE 35W AM4 100-000000261</title>
+<description>Сокет AM4 · TDP 35 Вт</description>
+<link>https://b2b.isoft-shop.kz/processory/tproduct/583979981144-protsessor-cpu-amd-ryzen-5-5600ge-35w-am</link>
+<g:image_link>https://static.tildacdn.com/tila6631-6531-4362-b532-313964313864/IS10346F7328_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>107000 KZT</g:price>
+<g:brand>AMD</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Процессоры</g:product_type>
+</item>
+<item>
 <g:id>IS10C409F8E9</g:id>
 <title>Процессор Intel Core Ultra 5, 225F, LGA1851, 3.3GHz, 10C/10T, Cache L3 20Mb, no UHD, AT8076806771</title>
 <description>Процессор Intel AT8076806771: Сокет LGA1851 · Ядра 10 · Потоки 10 · Частота 3,3 ГГц. Цена с НДС, безналичный расчёт для организаций.</description>
@@ -66813,6 +67090,19 @@
 <g:image_link>https://static.tildacdn.com/tila3037-3830-4365-a536-663161613464/IS7E7A1B7939_1.png</g:image_link>
 <g:availability>in_stock</g:availability>
 <g:price>105000 KZT</g:price>
+<g:brand>AMD</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Процессоры</g:product_type>
+</item>
+<item>
+<g:id>IS85B38A8A5B</g:id>
+<title>Процессор (CPU) AMD Ryzen 7 PRO 5755GE 35W AM4 100-000001750</title>
+<description>Сокет AM4 · TDP 35 Вт</description>
+<link>https://b2b.isoft-shop.kz/processory/tproduct/630261888054-protsessor-cpu-amd-ryzen-7-pro-5755ge-35</link>
+<g:image_link>https://static.tildacdn.com/tila3964-6635-4365-a665-336431666234/IS85B38A8A5B_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>130000 KZT</g:price>
 <g:brand>AMD</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
@@ -77334,6 +77624,20 @@
 <g:image_link>https://static.tildacdn.com/tila6535-3230-4634-b035-373664386464/IS3DCF99F8AE_1.jpg</g:image_link>
 <g:availability>in_stock</g:availability>
 <g:price>321000 KZT</g:price>
+<g:brand>Pulser</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+<g:product_type>Системные блоки</g:product_type>
+</item>
+<item>
+<g:id>IS401E9122AA</g:id>
+<title>Системный блок Pulser Ryzen 5 5500, 3.6 ГГц, A520, 16 ГБ ОЗУ, SSD 512 ГБ, GT 730, 2 ГБ, без DVD, корпус ATX, БП 450 Вт</title>
+<description>Ёмкость 512 ГБ · Оперативная память 16 ГБ · Видеокарта GT730</description>
+<link>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/839885883944-sistemnii-blok-pulser-ryzen-5-5500-36-gg</link>
+<g:image_link>https://static.tildacdn.com/tila6666-3331-4661-b531-646230363261/IS4916E70660_1.jpg</g:image_link>
+<g:availability>in_stock</g:availability>
+<g:price>269000 KZT</g:price>
 <g:brand>Pulser</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>

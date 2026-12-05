@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-05 06:43">
+<yml_catalog date="2026-12-05 20:41">
 <shop>
 <name>iSoft</name>
 <company>iSoft</company>
@@ -2937,7 +2937,7 @@
 <name>Флешка USB-накопитель Kingston DTXS/256GB 256GB</name>
 <vendor>Kingston</vendor>
 <vendorCode>IS3E13CFED0E</vendorCode>
-<description>Ёмкость 256 ГБ · Интерфейс USB 3.2 · Цвет Оранжевый · Материал Металл, пластик</description>
+<description>Ёмкость 256 ГБ · Интерфейс USB 3.2 · Материал Металл, пластик · Цвет Оранжевый</description>
 </offer>
 <offer id="IS5D7FF00128" available="true">
 <url>https://b2b.isoft-shop.kz/fleshki-i-karty-pamyati/tproduct/157233255934-fleshka-usb-flash-128gb-kingston-dt70-dt</url>
@@ -5726,7 +5726,7 @@
 <name>Блок питания Formula V FV-1200PM</name>
 <vendor>Formula V</vendor>
 <vendorCode>ISAE0CC49C2B</vendorCode>
-<description>Форм-фактор ATX · Мощность 1200 Вт · Сертификат эффективности 80+ Platinum · Модульность Модульный · Цвет Чёрный · Версия ATX ATX 3.1 · Гарантия 1 год · Класс мощности 1000–1300 Вт</description>
+<description>Мощность 1200 Вт · Форм-фактор ATX · Сертификат эффективности 80+ Platinum · Версия ATX ATX 3.1 · Класс мощности 1000–1300 Вт · Модульность Модульный · Цвет Чёрный · Гарантия 1 год</description>
 </offer>
 <offer id="ISAF1C9E69D2" available="true">
 <url>https://b2b.isoft-shop.kz/bloki-pitaniya/tproduct/215498048404-blok-pitaniya-gamemax-gx-pro-850g-gold-2</url>
@@ -6896,7 +6896,7 @@
 <name>Видеокарта GPU NVIDIA,16 GB, ZOTAC RTX 5070 TI SOLID SFF OC [ZT-B50710J3-10P],HDMI/3DP,GDDR7/256-bit</name>
 <vendor>ZOTAC</vendor>
 <vendorCode>IS3BE7A09DAD</vendorCode>
-<description>Объём видеопамяти 16 ГБ · Графический процессор RTX 5070 TI · Тип видеопамяти GDDR7 · Разрядность шины 256 бит · Видеовыходы HDMI / DP x 3 · Серия видеокарты GeForce RTX 5000</description>
+<description>Видеовыходы HDMI / DP x 3 · Графический процессор RTX 5070 TI · Объём видеопамяти 16 ГБ · Разрядность шины 256 бит · Тип видеопамяти GDDR7 · Серия видеокарты GeForce RTX 5000</description>
 </offer>
 <offer id="IS3E57211F7C" available="true">
 <url>https://b2b.isoft-shop.kz/videokarty/tproduct/949598425614-videokarta-gigabyte-gv-n1030d4-2gl-gt103</url>
@@ -6959,7 +6959,7 @@
 <name>Видеокарта GPU NVIDIA,16 GB, ZOTAC GAMING RTX 5080 AMP EXTREME INFINITY [ZT-B50800B-10P], HDMI/3DP, 256bit</name>
 <vendor>ZOTAC</vendor>
 <vendorCode>IS57AF857965</vendorCode>
-<description>Объём видеопамяти 16 ГБ · Разрядность шины 256 бит · Видеовыходы HDMI / DP x 3</description>
+<description>Видеовыходы HDMI / DP x 3 · Объём видеопамяти 16 ГБ · Разрядность шины 256 бит</description>
 </offer>
 <offer id="IS57C8A42B32" available="true">
 <url>https://b2b.isoft-shop.kz/videokarty/tproduct/429357567254-videokarta-gpu-nvidia-8-gb-zotac-rtx-506</url>
@@ -6974,7 +6974,7 @@
 <name>Видеокарта GPU NVIDIA, 8 GB, ZOTAC RTX 5060 Ti TWIN EDGE OC WHITE [ZT-B50610Q-10M],HDMI/3DP,GDDR7/128-bit</name>
 <vendor>ZOTAC</vendor>
 <vendorCode>IS57C8A42B32</vendorCode>
-<description>Объём видеопамяти 8 ГБ · Графический процессор RTX 5060Ti · Тип видеопамяти GDDR7 · Разрядность шины 128 бит · Видеовыходы HDMI / DP x 3 · Серия видеокарты GeForce RTX 5000</description>
+<description>Видеовыходы HDMI / DP x 3 · Графический процессор RTX 5060Ti · Объём видеопамяти 8 ГБ · Разрядность шины 128 бит · Тип видеопамяти GDDR7 · Серия видеокарты GeForce RTX 5000</description>
 </offer>
 <offer id="IS589FE54F8B" available="true">
 <url>https://b2b.isoft-shop.kz/videokarty/tproduct/534380496214-videokarta-sapphire-pulse-amd-radeon-rx</url>
@@ -7237,7 +7237,7 @@
 <name>Видеокарта GPU NVIDIA,12 GB, ZOTAC GAMING RTX 3060 TWIN EDGE [ZT-A30600E2-10M],3DP/HDMI, GDDR6/192-bit</name>
 <vendor>ZOTAC</vendor>
 <vendorCode>IS8B27374F49</vendorCode>
-<description>Объём видеопамяти 12 ГБ · Графический процессор RTX 3060 · Тип видеопамяти GDDR6 · Разрядность шины 192 бит · Видеовыходы HDMI / DP x 3 · Серия видеокарты GeForce RTX 3000</description>
+<description>Видеовыходы HDMI / DP x 3 · Графический процессор RTX 3060 · Объём видеопамяти 12 ГБ · Разрядность шины 192 бит · Тип видеопамяти GDDR6 · Серия видеокарты GeForce RTX 3000</description>
 </offer>
 <offer id="IS8CF57F84C0" available="true">
 <url>https://b2b.isoft-shop.kz/videokarty/tproduct/532513202954-videokarta-asus-video-card-nvidia-geforc</url>
@@ -7342,7 +7342,7 @@
 <name>Видеокарта ASUS Video Card NVIDIA RTX 5070 12 GB GDDR7 192 bit 1x HDMI 2.1b 3x DisplayPort 2.1b</name>
 <vendor>ASUS</vendor>
 <vendorCode>ISB0BE3A1090</vendorCode>
-<description>Объём видеопамяти 12 ГБ · Графический процессор RTX 5070 · Тип видеопамяти GDDR7 · Разрядность шины 192 бит · Видеовыходы HDMI / DP x 3 · Серия видеокарты GeForce RTX 5000</description>
+<description>Видеовыходы HDMI / DP x 3 · Графический процессор RTX 5070 · Объём видеопамяти 12 ГБ · Разрядность шины 192 бит · Тип видеопамяти GDDR7 · Серия видеокарты GeForce RTX 5000</description>
 </offer>
 <offer id="ISB22D68153B" available="true">
 <url>https://b2b.isoft-shop.kz/videokarty/tproduct/274790823534-videokarta-palit-geforce-rtx-3050-stormx</url>
@@ -11474,7 +11474,7 @@
 <name>ИБП CyberPower OL10KERTHD</name>
 <vendor>CyberPower</vendor>
 <vendorCode>IS90DD7CF14C</vendorCode>
-<description>Интерфейс USB, RS-232 · Мощность 10000 ВА / 10000 Вт · Розеток 10 · Ёмкость батареи 12В/9Ач х 16 · Форма выходного сигнала Чистая синусоида · Время переключения 0 мс · Топология On-Line · Размещение Стоечный · Цвет Чёрный · Типоразмер (U) 4U</description>
+<description>Интерфейс USB, RS-232 · Цвет Чёрный · Мощность 10000 ВА / 10000 Вт · Класс мощности 8–11 кВА · Гарантия 5 лет · Рабочая температура от 0 до 40 °С · Топология On-Line · Розеток 10 · Размещение Стоечный · Ёмкость батареи 12В/9Ач х 16</description>
 </offer>
 <offer id="IS90E0C2FAAB" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/184626771124-ibp-svc-v-500-l-lcd</url>
@@ -16063,7 +16063,7 @@
 <name>IP видеокамера Dahua DH-IPC-HDBW2241RP-ZS-27135</name>
 <vendor>Dahua</vendor>
 <vendorCode>ISCAE8C01A8C</vendorCode>
-<description>Тип устройства IP-камера · Разрешение камеры 2 МП · Тип корпуса Купольная</description>
+<description>Тип устройства IP-камера · Тип корпуса Купольная · Разрешение камеры 2 МП</description>
 </offer>
 <offer id="ISCC69D10D22" available="true">
 <url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/478120068264-tsilindricheskaya-videokamera-dahua-dh-h</url>
@@ -21841,7 +21841,7 @@
 <name>Компьютерный корпус Gamemax P31 WH White без Б/П 1125-2003R0003</name>
 <vendor>Gamemax</vendor>
 <vendorCode>IS37A3120DAA</vendorCode>
-<description>Форм-фактор ATX · Тип устройства Корпус · Цвет Белый · Материал Сталь · Макс. длина видеокарты 355 мм · Макс. высота кулера 168 мм · Гарантия 1 год</description>
+<description>Форм-фактор ATX · Цвет Белый · Макс. длина видеокарты 355 мм · Макс. высота кулера 168 мм · Тип устройства Корпус · Гарантия 1 год · Материал Сталь</description>
 </offer>
 <offer id="IS37B7D8E72A" available="true">
 <url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/658493257774-korpus-deepcool-cg540-r-cg540-bkage4-g-1</url>
@@ -24837,6 +24837,17 @@
 <vendor>Xiaomi</vendor>
 <vendorCode>PMDYJ02HT</vendorCode>
 <description>МФУ струйное, Xiaomi, Wireless All-in-One Inkjet Printer, PMDYJ02HT/BHR7410RU, Струйный, Цветная печать, Максимальный формат А4, Печать фотографий, копирование, сканирование, Уровень шума 48 дБ, Струйная печать, Разрешение сканера 600*300dpi, Рабочая частота 2.400-2.4835 ГГц, Выходная мощность ВЧ: &lt;20 дБм, Номинальное напряжение: 220-240 В ~, Вес нетто: около 4,6 кг, Размеры товара: 450 306 160 мм, Белый</description>
+</offer>
+<offer id="IS05B717CAF9" available="true">
+<url>https://b2b.isoft-shop.kz/mfu-lazernye-cvetnye/tproduct/334313066224-mfu-pantum-m6500w-kopir-printer-tsv-skan</url>
+<price>78000</price>
+<currencyId>KZT</currencyId>
+<categoryId>910558779244</categoryId>
+<picture>https://static.tildacdn.com/tila3566-3037-4864-a663-386231313334/IS05B717CAF9_1.jpg</picture>
+<name>Мфу PANTUM M6500W (копир, принтер, цв. сканер)</name>
+<vendor>PANTUM</vendor>
+<vendorCode>IS05B717CAF9</vendorCode>
+<description>Мфу PANTUM M6500W (копир, принтер, цв. сканер) (PANTUM)</description>
 </offer>
 <offer id="IS082791CF08" available="true">
 <url>https://b2b.isoft-shop.kz/mfu/tproduct/836380819604-mfu-hp-9yg09a-laserjet-m236sdw-a4-printe</url>
@@ -33465,6 +33476,17 @@
 <vendor>Dell</vendor>
 <vendorCode>IS907657AAA9</vendorCode>
 <description>Время отклика 0,5 мс · Разрешение 1920×1080 · Тип матрицы IPS · Частота обновления 240 Гц · Яркость 300 кд/м²</description>
+</offer>
+<offer id="IS90CA48C854" available="true">
+<url>https://b2b.isoft-shop.kz/monitory/tproduct/135064883534-monitor-magnat-monitor-ref-2a-bookshelf</url>
+<price>208000</price>
+<currencyId>KZT</currencyId>
+<categoryId>929335537584</categoryId>
+<picture>https://static.tildacdn.com/tila6535-6438-4338-a661-303865663031/IS90CA48C854_1.png</picture>
+<name>Монитор MAGNAT Monitor Ref. 2A Bookshelf Powered speakers, Black, Pair</name>
+<vendor>MAGNAT</vendor>
+<vendorCode>IS90CA48C854</vendorCode>
+<description>Монитор MAGNAT Monitor Ref. 2A Bookshelf Powered speakers, Black, Pair (MAGNAT)</description>
 </offer>
 <offer id="IS9277D8BEFC" available="true">
 <url>https://b2b.isoft-shop.kz/monitory/tproduct/553611213354-monitor-lg-27g810a-baruz-igrovoi</url>
@@ -42343,7 +42365,7 @@
 <name>Гарнитура Genius HS-235U AI</name>
 <vendor>Genius</vendor>
 <vendorCode>IS1084B2FD5B</vendorCode>
-<description>Тип устройства Гарнитура · Длина кабеля 2,4 м · Тип подключения Проводное</description>
+<description>Тип устройства Гарнитура · Тип подключения Проводное · Длина кабеля 2,4 м</description>
 </offer>
 <offer id="IS10F7DF26DB" available="true">
 <url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/173379308594-garnitura-steelseries-arctis-prime-61487</url>
@@ -44844,7 +44866,7 @@
 <name>Гарнитура Logitech Гарнитура беспроводная игровая Logitech G522 - белая 981-001550</name>
 <vendor>Logitech</vendor>
 <vendorCode>ISCF6B5B497F</vendorCode>
-<description>Тип устройства Гарнитура · Назначение Игровое · Цвет Белый · Тип подключения Беспроводное</description>
+<description>Цвет Белый · Тип устройства Гарнитура · Назначение Игровое · Тип подключения Беспроводное</description>
 </offer>
 <offer id="ISD084DD3D6E" available="true">
 <url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/370058722634-provodnaya-garnitura-dell-wh125-520-bblv</url>
@@ -45754,6 +45776,17 @@
 <vendorCode>IS0BA356D1B7</vendorCode>
 <description>Ёмкость 512 ГБ · Диагональ 15,6″ · Оперативная память 8 ГБ · Процессор AMD Ryzen 5 · Линейка процессора Ryzen 5 · Накопитель 512 ГБ · Операционная система Windows 11 · Разрешение 1920×1080 · Семья ОС Windows 11</description>
 </offer>
+<offer id="IS0BEA28DF7D" available="true">
+<url>https://b2b.isoft-shop.kz/noutbuki/tproduct/656677966154-noutbuk-asus-p1503cva-s72651c3-100u8g256</url>
+<price>350000</price>
+<currencyId>KZT</currencyId>
+<categoryId>293087419414</categoryId>
+<picture>https://static.tildacdn.com/tila3835-6565-4231-a662-636335373039/IS0BEA28DF7D_1.jpg</picture>
+<name>Ноутбук ASUS P1503CVA-S72651/C3 100U/8G/256GB PCIE/15.6 FHD 1920X1200 300/DOS/WiFi 6/720p FHD/1yw/KBD 90NX0881-M03110</name>
+<vendor>ASUS</vendor>
+<vendorCode>IS0BEA28DF7D</vendorCode>
+<description>Диагональ 15,6″ · Разрешение 1920×1200 · Ёмкость 256 ГБ · Процессор C3-100U · Оперативная память 8 ГБ · Операционная система без ОС · Wi-Fi Wi-Fi 6 · Семья ОС Без ОС · Линейка процессора Core i3 / Core 3</description>
+</offer>
 <offer id="IS0D039FF440" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/871307492184-noutbuk-dell-pro-16-pc16250-u7-255u-210</url>
 <price>651000</price>
@@ -46133,7 +46166,7 @@
 <name>Ноутбук Lenovo ThinkBook 15 G2 ITL 20VE0007RU</name>
 <vendor>Lenovo</vendor>
 <vendorCode>IS30D78BA432</vendorCode>
-<description>Тип памяти DDR4 · Оперативная память 8 ГБ · Операционная система Windows 10 · Камера HD · Семья ОС Windows 10</description>
+<description>Камера HD · Оперативная память 8 ГБ · Операционная система Windows 10 · Тип памяти DDR4 · Семья ОС Windows 10</description>
 </offer>
 <offer id="IS316BB64551" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/747033856064-noutbuk-lenovo-v15-g5-irli3-1315u156-inc</url>
@@ -46643,7 +46676,7 @@
 <name>Ноутбук MacBook APPLE AIR, 13-INCH, MIDNIGHT, MODEL A3449, M5 CHIP WITH 10C CPU, 32GB, 512GB, SSD, TWO THUNDERBOLT 4 PORTS, TOUCH ID</name>
 <vendor>APPLE</vendor>
 <vendorCode>IS64E29BB6E7</vendorCode>
-<description>Диагональ 13,6″ · Разрешение 2560×1664 · Ёмкость 512 ГБ · Процессор Apple M5 · Оперативная память 32 ГБ · Накопитель 512 ГБ · Видеокарта Встроенная · Операционная система macOS · Тип матрицы IPS · Wi-Fi Wi-Fi 7</description>
+<description>Ёмкость 512 ГБ · Оперативная память 32 ГБ · В комплекте Адаптер питания USB-C, кабель USB-C на MagSafe 3 (2 м) · Накопитель 512 ГБ · Процессор Apple M5 · Видеокарта Встроенная · Операционная система macOS · Количество ядер процессора 10 · Диагональ 13,6″ · Тип матрицы IPS</description>
 </offer>
 <offer id="IS6657CF2114" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/483037519884-noutbuk-msi-prestige-14-flip-ai-starry-n</url>
@@ -49493,7 +49526,7 @@
 <name>Комплект модулей памяти Kingston FURY Beast KF560C36BWE2K2-32 DDR5 32GB (2x16GB) 6000MHz</name>
 <vendor>Kingston</vendor>
 <vendorCode>ISD0A773945C</vendorCode>
-<description>Тип памяти DDR5 · Частота 6000 МГц · Форм-фактор DIMM · Оперативная память 32 ГБ · Объём 32 ГБ · Модулей в комплекте 2</description>
+<description>Модулей в комплекте 2 · Объём 32 ГБ · Тип памяти DDR5 · Частота 6000 МГц · Оперативная память 32 ГБ · Форм-фактор DIMM</description>
 </offer>
 <offer id="ISD176E72CDD" available="true">
 <url>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/678063750654-operativnaya-pamyat-dlya-noutbuka-kingst</url>
@@ -53470,7 +53503,7 @@
 <name>Патч Корд SHIP Cat.5e FTP LSZH RJ-45 1 м S4025BL0100-P</name>
 <vendor>Ship</vendor>
 <vendorCode>IS329D2E707F</vendorCode>
-<description>Цвет синий · Длина кабеля 1 м · Категория кабеля Cat5e · Оболочка кабеля LSZH · Экранирование FTP</description>
+<description>Категория кабеля Cat5e · Оболочка кабеля LSZH · Экранирование FTP · Длина кабеля 1 м · Цвет синий</description>
 </offer>
 <offer id="IS37D9D7711A" available="true">
 <url>https://b2b.isoft-shop.kz/patch-kordy/tproduct/368058614794-patch-kord-ship-cat5e-utp-lszh-rj-45-1-m</url>
@@ -58529,7 +58562,7 @@
 <name>Коммутатор H3C LS-6520X-24ST-SI-GL</name>
 <vendor>H3C</vendor>
 <vendorCode>IS0FA9013506</vendorCode>
-<description>Тип устройства Коммутатор · Портов 24 · Уровень L3 · Управление Управляемый</description>
+<description>Тип устройства Коммутатор · Уровень L3 · Управление Управляемый · Портов 24</description>
 </offer>
 <offer id="IS101A0F3543" available="true">
 <url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/345182886234-kommutator-dahua-dh-cs4006-4gt-60</url>
@@ -62736,7 +62769,7 @@
 <name>Коммутатор BDCOM S1500-8P2G</name>
 <vendor>BDCOM</vendor>
 <vendorCode>ISD455AC568D</vendorCode>
-<description>Размещение Настольный · Управление Неуправляемый</description>
+<description>Управление Неуправляемый · Размещение Настольный</description>
 </offer>
 <offer id="ISD593815F1E" available="true">
 <url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/307062347514-kommutator-d-link-dgs-1210-08pg3a</url>
@@ -64799,7 +64832,7 @@
 <name>Системный блок Pulser 280Hz/Ke, Ryzen 5 5600X, 3.7 ГГц, B550, 32 ГБ ОЗУ, SSD 1 ТБ M.2, RTX 5060, 8 ГБ, без DVD, БП 600 Вт, 280 Гц</name>
 <vendor>Pulser</vendor>
 <vendorCode>IS2ED4310378</vendorCode>
-<description>Диагональ 27″ · Ёмкость 1 ТБ · Оперативная память 32 ГБ · Видеокарта RTX 5060</description>
+<description>Видеокарта RTX 5060 · Диагональ 27″ · Ёмкость 1 ТБ · Оперативная память 32 ГБ</description>
 </offer>
 <offer id="IS322307EA3D" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/428634598724-sistemnii-blok-pulser-core-i7-14700f-21</url>
@@ -65957,6 +65990,17 @@
 <vendor>Asustor</vendor>
 <vendorCode>ISEEC5BF4715</vendorCode>
 <description>Тип устройства NAS · Отсеков 12 · Оперативная память 4 ГБ</description>
+</offer>
+<offer id="ISF28D9BA40B" available="true">
+<url>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/394219220374-sistema-hraneniya-western-digital-hdd-na</url>
+<price>298000</price>
+<currencyId>KZT</currencyId>
+<categoryId>168824029674</categoryId>
+<picture>https://static.tildacdn.com/tild3737-3437-4166-b230-323361373434/ISF28D9BA40B_1.jpg</picture>
+<name>Система хранения WESTERN DIGITAL HDD NAS WD Red Plus 8TB CMR, 3.5-inch, 256MB, 5640 RPM, SATA, TBW: 180</name>
+<vendor>WESTERN DIGITAL</vendor>
+<vendorCode>ISF28D9BA40B</vendorCode>
+<description>Система хранения WESTERN DIGITAL HDD NAS WD Red Plus 8TB CMR, 3.5-inch, 256MB, 5640 RPM, SATA, TBW: 180 (WESTERN DIGITAL)</description>
 </offer>
 <offer id="IS01DB6310A0" available="true">
 <url>https://b2b.isoft-shop.kz/skanery-dokumentov/tproduct/658676713424-shirokoformatnii-skaner-canon-scanner-z3</url>

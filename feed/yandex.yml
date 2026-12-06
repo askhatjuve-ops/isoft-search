@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-06 06:34">
+<yml_catalog date="2026-12-06 20:36">
 <shop>
 <name>iSoft</name>
 <company>iSoft</company>
@@ -14167,7 +14167,7 @@
 <name>IP видеокамера Dahua DH-IPC-EBW5641-AS</name>
 <vendor>Dahua</vendor>
 <vendorCode>IS2F2CF834B7</vendorCode>
-<description>Тип устройства IP-камера · Разрешение камеры 6 МП · Тип корпуса Купольная · Дальность ИК-подсветки 15 м</description>
+<description>Тип устройства IP-камера · Тип корпуса Купольная · Дальность ИК-подсветки 15 м · Разрешение камеры 6 МП</description>
 </offer>
 <offer id="IS2FF26E33A2" available="true">
 <url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/674973493184-hdcvi-videokamera-dahua-dh-hac-t1a51p-u</url>
@@ -48824,7 +48824,7 @@
 <name>Оперативная память DIMM DDR3 8 GB 1600MHz Netac Basic, NTBSD3P16SP-08, CL11</name>
 <vendor>NETAC</vendor>
 <vendorCode>IS5DE9A468CD</vendorCode>
-<description>Тип памяти DDR3 · Частота 1600 МГц · Форм-фактор DIMM · Объём 8 ГБ · Тайминги CL11</description>
+<description>Объём 8 ГБ · Тайминги CL11 · Тип памяти DDR3 · Форм-фактор DIMM · Частота 1600 МГц</description>
 </offer>
 <offer id="IS5E6590957A" available="true">
 <url>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/457991361674-komplekt-modulei-pamyati-gskill-f5-5600j</url>
@@ -64711,7 +64711,7 @@
 <name>Системный блок Pulser, Core i7-14700KF, 3.4 ГГц, B760, 32 ГБ ОЗУ, SSD 1 ТБ M.2, RTX 5070, 12 ГБ, без DVD, БП 850 Вт, монитор Sanc 27-inch</name>
 <vendor>Pulser</vendor>
 <vendorCode>IS15CA585BBA</vendorCode>
-<description>Диагональ 27″ · Ёмкость 1 ТБ · Оперативная память 32 ГБ · Видеокарта RTX 5070</description>
+<description>Видеокарта RTX 5070 · Диагональ 27″ · Ёмкость 1 ТБ · Оперативная память 32 ГБ</description>
 </offer>
 <offer id="IS1AE3E88DC5" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/346731806604-sistemnii-blok-pulser-core-ultra-5-245kf</url>

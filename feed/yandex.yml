@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-06 20:36">
+<yml_catalog date="2026-12-07 06:29">
 <shop>
 <name>iSoft</name>
 <company>iSoft</company>
@@ -7173,21 +7173,6 @@
 <vendorCode>IS79F40DD491</vendorCode>
 <description>Графический процессор RTX 5060 · Объём видеопамяти 8 ГБ · Серия видеокарты GeForce RTX 5000 · Разрядность шины 128 бит · Видеовыходы HDMI / DP x 3 · Тип видеопамяти GDDR7</description>
 </offer>
-<offer id="IS82A70C5C57" available="true">
-<url>https://b2b.isoft-shop.kz/videokarty/tproduct/562178326374-videokarta-gigabyte-geforce-rtx-5060ti-w</url>
-<price>352000</price>
-<currencyId>KZT</currencyId>
-<categoryId>784666503994</categoryId>
-<picture>https://static.tildacdn.com/stor3666-3139-4438-b935-376630373335/87e786e9f6e95c2b05703b5cedd97ead.jpg</picture>
-<picture>https://static.tildacdn.com/stor3962-3632-4236-b635-366461316232/0cc562141f0aed3348dd1fc966e98293.jpg</picture>
-<picture>https://static.tildacdn.com/tild3263-3665-4963-a466-613265353637/562178326374_1.jpg</picture>
-<picture>https://static.tildacdn.com/tild3533-6336-4266-a261-326630363339/562178326374_2.jpg</picture>
-<picture>https://static.tildacdn.com/tild3935-3561-4466-b332-386465663761/562178326374_3.jpg</picture>
-<name>Видеокарта Gigabyte GeForce RTX 5060TI WINDFORCE OC 8 ГБ</name>
-<vendor>Gigabyte</vendor>
-<vendorCode>GV-N506TWF2OC-8GD</vendorCode>
-<description>RTX5060Ti WINDFORCE OC 8G (GV-N506TWF2OC-8GD) 4719331356057, GDDR7, 128bit, 1-HDMI, 3-DP, Windforce 2X Fan, 208*120*40 мм, Цветная коробка</description>
-</offer>
 <offer id="IS86EF1946FA" available="true">
 <url>https://b2b.isoft-shop.kz/videokarty/tproduct/453809938504-videokarta-nvidia-2-gb-ocpc-gt-1030-ocvn</url>
 <price>58000</price>
@@ -14158,17 +14143,6 @@
 <vendorCode>IPC-T249HA-LU</vendorCode>
 <description>Партномер: IPC-T249HA-LU</description>
 </offer>
-<offer id="IS2F2CF834B7" available="true">
-<url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/870247003204-ip-videokamera-dahua-dh-ipc-ebw5641-as</url>
-<price>149000</price>
-<currencyId>KZT</currencyId>
-<categoryId>593618245944</categoryId>
-<picture>https://static.tildacdn.com/tila3438-3337-4835-b233-313832393066/IS2F2CF834B7_1.jpg</picture>
-<name>IP видеокамера Dahua DH-IPC-EBW5641-AS</name>
-<vendor>Dahua</vendor>
-<vendorCode>IS2F2CF834B7</vendorCode>
-<description>Тип устройства IP-камера · Тип корпуса Купольная · Дальность ИК-подсветки 15 м · Разрешение камеры 6 МП</description>
-</offer>
 <offer id="IS2FF26E33A2" available="true">
 <url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/674973493184-hdcvi-videokamera-dahua-dh-hac-t1a51p-u</url>
 <price>14000</price>
@@ -16064,6 +16038,18 @@
 <vendor>Dahua</vendor>
 <vendorCode>ISC9B9F06EC8</vendorCode>
 <description>Тип устройства IP-камера</description>
+</offer>
+<offer id="ISCAE8C01A8C" available="true">
+<url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/467206477244-ip-videokamera-dahua-dh-ipc-hdbw2241rp-z</url>
+<price>38000</price>
+<currencyId>KZT</currencyId>
+<categoryId>593618245944</categoryId>
+<picture>https://static.tildacdn.com/stor3036-6362-4537-b134-623061653933/5a53aebb4e3efdd543ca2cb479674418.jpg</picture>
+<picture>https://static.tildacdn.com/tild3332-6264-4363-a163-383164383263/467206477244_1.jpg</picture>
+<name>IP видеокамера Dahua DH-IPC-HDBW2241RP-ZS-27135</name>
+<vendor>Dahua</vendor>
+<vendorCode>ISCAE8C01A8C</vendorCode>
+<description>Тип устройства IP-камера · Разрешение камеры 2 МП · Тип корпуса Купольная</description>
 </offer>
 <offer id="ISCC69D10D22" available="true">
 <url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/478120068264-tsilindricheskaya-videokamera-dahua-dh-h</url>
@@ -20506,17 +20492,6 @@
 <vendorCode>ISD91776603A</vendorCode>
 <description>Клавиатура, Genius, Smart KB-117, USB, Длина кабеля 1.4 метра, Англ/ Рус, 44.3 х 3.3 х 13.7 см, Влагозащита, Пластик, Черный</description>
 </offer>
-<offer id="ISDA5CA9F4F5" available="true">
-<url>https://b2b.isoft-shop.kz/klaviatury/tproduct/972925625214-klaviatura-ajazz-ak820-as-red-switch-bel</url>
-<price>18000</price>
-<currencyId>KZT</currencyId>
-<categoryId>723843374454</categoryId>
-<picture>https://static.tildacdn.com/tila3538-3364-4163-a537-303536373530/ISDA5CA9F4F5_1.jpg</picture>
-<name>Клавиатура Ajazz AK820-AS Red Switch Белый AK820/Red/GW</name>
-<vendor>AJAZZ</vendor>
-<vendorCode>ISDA5CA9F4F5</vendorCode>
-<description>Форм-фактор Компактная · Цвет Белый · Тип устройства клавиатура · Тип клавиатуры механическая · Раскладка русская/английская · Подключение Проводное · Материал Пластик</description>
-</offer>
 <offer id="ISDC26E3720B" available="true">
 <url>https://b2b.isoft-shop.kz/klaviatury/tproduct/909869196384-klaviatura-steelseries-apex-3-tkl-us-648</url>
 <price>31000</price>
@@ -21089,17 +21064,6 @@
 <vendor>Ship</vendor>
 <vendorCode>IS3E8D7E0F2D</vendorCode>
 <description>Тип разъёма RJ45 · Тип устройства кримпер</description>
-</offer>
-<offer id="IS58371A1033" available="true">
-<url>https://b2b.isoft-shop.kz/konnektory-i-instrument/tproduct/830420459674-stripper-reguliruemii-dlya-provoda-jonar</url>
-<price>9200</price>
-<currencyId>KZT</currencyId>
-<categoryId>413683996174</categoryId>
-<picture>https://static.tildacdn.com/tila3964-3331-4535-b935-393736366164/IS58371A1033_1.jpg</picture>
-<name>Стриппер регулируемый для провода Jonard Tools WS-5</name>
-<vendor>Jonard Tools</vendor>
-<vendorCode>IS58371A1033</vendorCode>
-<description>Тип устройства стриппер/съёмник изоляции</description>
 </offer>
 <offer id="IS6AC4EE4834" available="true">
 <url>https://b2b.isoft-shop.kz/konnektory-i-instrument/tproduct/934315560344-stripper-dlya-optovolokna-jic-125</url>
@@ -21864,19 +21828,6 @@
 <vendor>Deepcool</vendor>
 <vendorCode>IS37B7D8E72A</vendorCode>
 <description>Форм-фактор E-ATX · Интерфейс USB 3.0 · Тип устройства Корпус · Цвет Чёрный</description>
-</offer>
-<offer id="IS381665957A" available="true">
-<url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/342309147844-kompyuternii-korpus-cougar-cfv235-bez-bp</url>
-<price>62000</price>
-<currencyId>KZT</currencyId>
-<categoryId>976729823024</categoryId>
-<picture>https://static.tildacdn.com/stor3865-3235-4338-a162-653665333262/2eae94ac8f927ec90347a57be10a8727.jpg</picture>
-<picture>https://static.tildacdn.com/tild3866-6165-4164-b438-653234626634/342309147844_1.jpg</picture>
-<picture>https://static.tildacdn.com/tild3264-6539-4433-b935-336137633964/342309147844_2.jpg</picture>
-<name>Компьютерный корпус Cougar CFV235 без Б/П 382DA40.0001</name>
-<vendor>Cougar</vendor>
-<vendorCode>IS381665957A</vendorCode>
-<description>Форм-фактор ATX · Цвет Чёрный · Макс. длина видеокарты 430 мм · Макс. высота кулера 175 мм · Тип устройства Корпус · Гарантия 1 год</description>
 </offer>
 <offer id="IS3890773FB3" available="true">
 <url>https://b2b.isoft-shop.kz/korpusa-i-bloki-pitaniya/tproduct/209156310314-korpus-fsp-s380-ba-mid-tower-m-atx-mini</url>
@@ -32134,19 +32085,6 @@
 <vendorCode>IS30AF4CE029</vendorCode>
 <description>Время отклика 1 мс · Диагональ 27″ · Размер экрана 27–29″ · Разрешение 1920×1080 · Тип матрицы IPS · Частота обновления 144 Гц</description>
 </offer>
-<offer id="IS3100F28AD3" available="true">
-<url>https://b2b.isoft-shop.kz/monitory/tproduct/156409524404-monitor-241-inch-zowie-xl2566x-dark-grey</url>
-<price>482000</price>
-<currencyId>KZT</currencyId>
-<categoryId>929335537584</categoryId>
-<picture>https://static.tildacdn.com/stor3338-3564-4731-a364-386662376437/6e6f149e9e9a328b6655bc9d20ea72e1.jpg</picture>
-<picture>https://static.tildacdn.com/tild3435-3462-4334-b364-393935313638/156409524404.jpg</picture>
-<picture>https://static.tildacdn.com/tild3762-6462-4132-b465-343237316135/156409524404_2.jpg</picture>
-<name>Монитор 24.1-inch ZOWIE XL2566X+ Dark Grey 9H.LMRLB.QB</name>
-<vendor>Zowie</vendor>
-<vendorCode>IS3100F28AD3</vendorCode>
-<description>Диагональ 24,1″ · Тип матрицы TN · Яркость 320 кд/м² · Размер экрана 23–24″ · Частота обновления 400 Гц · Контрастность 1000:1 · Разрешение 1920×1080 · Соотношение сторон 16:9 · Угол обзора 178° · VESA 100×100</description>
-</offer>
 <offer id="IS346B30D048" available="true">
 <url>https://b2b.isoft-shop.kz/monitory/tproduct/756109305224-monitor-27-inch-lg-27gs95qe-b</url>
 <price>517000</price>
@@ -35601,17 +35539,6 @@
 <vendor>ASUS</vendor>
 <vendorCode>ISDDFB183842</vendorCode>
 <description>Ёмкость 512 ГБ · Оперативная память 8 ГБ · Процессор Intel Core 3 100U · Тип накопителя SSD · Накопитель 512 ГБ · Операционная система Windows 11 · Диагональ 23,8″</description>
-</offer>
-<offer id="ISE2AF13E7C7" available="true">
-<url>https://b2b.isoft-shop.kz/monobloki/tproduct/391197012024-monoblok-hp-eliteone-840-g9-nt-fhdi5-145</url>
-<price>799000</price>
-<currencyId>KZT</currencyId>
-<categoryId>692700299904</categoryId>
-<picture>https://static.tildacdn.com/stor3536-3733-4237-b232-653231656633/e7aa0db7a16917aab8f76f47f9d12a5a.jpg</picture>
-<name>Моноблок HP EliteOne 840 G9 NT FHD,i5-14500,16G D5,512G SSD Value,W11P,1yw|3Y SU,655 Wrls kbd + mse,HAS,WiFi6E Vpro+BT5.3 A0YY5EA_S</name>
-<vendor>HP</vendor>
-<vendorCode>ISE2AF13E7C7</vendorCode>
-<description>Bluetooth 5.3 · Wi-Fi Wi-Fi 6E · Линейка процессора Core i5 · Оперативная память 16 ГБ · Операционная система Windows 11 · Процессор i5-14500</description>
 </offer>
 <offer id="IS004528503D" available="true">
 <url>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/403693095654-kompyuternaya-mish-razer-deathadder-v3-r</url>
@@ -42413,17 +42340,6 @@
 <vendorCode>IS158DA67876</vendorCode>
 <description>Тип устройства Гарнитура · Цвет Чёрный · Тип подключения Беспроводное · Длина кабеля 1,3 м · Интерфейс USB-C</description>
 </offer>
-<offer id="IS158E0CAC57" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/906103275274-garnitura-edifier-gx-serii-gx-grey</url>
-<price>32000</price>
-<currencyId>KZT</currencyId>
-<categoryId>813446092544</categoryId>
-<picture>https://static.tildacdn.com/tild3438-3732-4863-b163-326337373836/IS158E0CAC57_1.jpg</picture>
-<name>Гарнитура Edifier GX Серый GX Grey</name>
-<vendor>Edifier</vendor>
-<vendorCode>IS158E0CAC57</vendorCode>
-<description>Тип устройства Гарнитура · Цвет Серый · Тип подключения Проводное · Длина кабеля 1,4 м</description>
-</offer>
 <offer id="IS16204DB803" available="true">
 <url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/794427139654-naushniki-razer-hammerhead-true-2021-rz1</url>
 <price>49000</price>
@@ -48183,6 +48099,21 @@
 <vendorCode>ISF68D2843D3</vendorCode>
 <description>Диагональ 18″ · Разрешение 2560×1600 · Тип матрицы IPS · Частота обновления 300 Гц · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Core i9 · Тип памяти DDR5</description>
 </offer>
+<offer id="ISF7115E9487" available="true">
+<url>https://b2b.isoft-shop.kz/noutbuki/tproduct/195218004404-noutbuk-asus-zenbook-14-ux3480aa-u1559w</url>
+<price>776000</price>
+<currencyId>KZT</currencyId>
+<categoryId>293087419414</categoryId>
+<picture>https://static.tildacdn.com/tila6430-3232-4363-a161-636330653232/195218004404_1.jpg</picture>
+<picture>https://static.tildacdn.com/tila3235-3965-4537-a333-643661323337/195218004404_2.jpg</picture>
+<picture>https://static.tildacdn.com/tila6338-3930-4233-b436-313166326431/195218004404_3.jpg</picture>
+<picture>https://static.tildacdn.com/tila6633-6562-4265-a433-333266653166/195218004404_4.jpg</picture>
+<picture>https://static.tildacdn.com/tila3161-6261-4636-b936-316331363339/195218004404_5.jpg</picture>
+<name>Ноутбук ASUS Zenbook 14 UX3480AA-U1559W, Core U5 325-2.1/512GB SSD/16GB/14-inch WUXGA Oled/Win11</name>
+<vendor>ASUS</vendor>
+<vendorCode>ISF7115E9487</vendorCode>
+<description>Диагональ 14″ · Разрешение 1920×1200 · Ёмкость 512 ГБ · Процессор U5 325 · Оперативная память 16 ГБ · Операционная система Windows 11 · Тип матрицы OLED · Семья ОС Windows 11 · Линейка процессора Core Ultra 5</description>
+</offer>
 <offer id="ISF765E74539" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/962008593964-noutbuk-hp-e1se8ea-omnibook-x-laptop-nex</url>
 <price>737000</price>
@@ -48634,6 +48565,17 @@
 <vendorCode>IS39D2CAEF74</vendorCode>
 <description>Форм-фактор DIMM · Оперативная память 32 ГБ · Тип памяти DDR5 · Объём 32 ГБ · Тайминги CL52</description>
 </offer>
+<offer id="IS3E9E2B7323" available="true">
+<url>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/723660829424-operativnaya-pamyat-dlya-noutbuka-apacer</url>
+<price>16000</price>
+<currencyId>KZT</currencyId>
+<categoryId>160131640904</categoryId>
+<picture>https://static.tildacdn.com/tila6630-3639-4837-b066-353930363432/IS3E9E2B7323_1.jpg</picture>
+<name>Оперативная память для ноутбука Apacer DS.08G2K.KAM</name>
+<vendor>Apacer</vendor>
+<vendorCode>IS3E9E2B7323</vendorCode>
+<description>Частота 1600 МГц · Тип памяти DDR3 · Оперативная память 8 ГБ · Форм-фактор SO-DIMM · Модулей в комплекте 1</description>
+</offer>
 <offer id="IS4261351CA3" available="true">
 <url>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/220427616364-operativnaya-pamyat-adata-premier-16gb-d</url>
 <price>187000</price>
@@ -48824,7 +48766,7 @@
 <name>Оперативная память DIMM DDR3 8 GB 1600MHz Netac Basic, NTBSD3P16SP-08, CL11</name>
 <vendor>NETAC</vendor>
 <vendorCode>IS5DE9A468CD</vendorCode>
-<description>Объём 8 ГБ · Тайминги CL11 · Тип памяти DDR3 · Форм-фактор DIMM · Частота 1600 МГц</description>
+<description>Объём 8 ГБ · Тайминги CL11 · Тип памяти DDR3 · Форм-фактор DIMM · Частота 1600 МГц · Оперативная память 8 ГБ</description>
 </offer>
 <offer id="IS5E6590957A" available="true">
 <url>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/457991361674-komplekt-modulei-pamyati-gskill-f5-5600j</url>
@@ -49629,19 +49571,6 @@
 <vendor>e0f77476-3e3f-11ed-a806-002590a8d631</vendor>
 <vendorCode>ISE13118129E</vendorCode>
 <description>Форм-фактор DIMM · Оперативная память 16 ГБ · Тип памяти DDR4 · Объём 16 ГБ · Модулей в комплекте 2 · Частота 3200 МГц</description>
-</offer>
-<offer id="ISE2E8CF4AF4" available="true">
-<url>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/100618530884-komplekt-modulei-pamyati-kingston-fury-b</url>
-<price>233000</price>
-<currencyId>KZT</currencyId>
-<categoryId>160131640904</categoryId>
-<picture>https://static.tildacdn.com/stor3464-3336-4438-b932-316437333939/2082b005c74d48d81c361a3c3625c551.jpg</picture>
-<picture>https://static.tildacdn.com/tild3762-6636-4133-b733-396330373364/100618530884_1.jpg</picture>
-<picture>https://static.tildacdn.com/tild6535-6538-4531-a433-366663663531/100618530884_2.jpg</picture>
-<name>Комплект модулей памяти Kingston FURY Beast KF432C16BB1K2/32WP DDR4 32GB (2x16GB) 3200MHz Чёрный</name>
-<vendor>Kingston</vendor>
-<vendorCode>KF432C16BB1K2/32WP</vendorCode>
-<description>Оперативная память Kingston KF432C16BB1K2/32WP: Тип памяти DDR4 · Объём 32 ГБ · Частота 3200 МГц · Форм-фактор DIMM · Модулей в комплекте 2. Цена с НДС, безналичный расчёт для организаций.</description>
 </offer>
 <offer id="ISE36075F1CE" available="true">
 <url>https://b2b.isoft-shop.kz/operativnaya-pamyat/tproduct/135780085074-operativnaya-pamyat-dimm-ddr5-16-gb-5600</url>
@@ -56677,6 +56606,17 @@
 <vendorCode>IS3BEB124173</vendorCode>
 <description>Категория кабеля Cat5e · Количество портов 1 · Монтаж встраиваемая/модуль · Тип разъёма RJ45</description>
 </offer>
+<offer id="IS3CE711FC7B" available="true">
+<url>https://b2b.isoft-shop.kz/rozetki-i-moduli/tproduct/342401238624-rozetka-nastennaya-telekommunikatsionnay</url>
+<price>1300</price>
+<currencyId>KZT</currencyId>
+<categoryId>323347597754</categoryId>
+<picture>https://static.tildacdn.com/tila3932-3662-4332-a333-613332643533/IS3CE711FC7B_1.jpg</picture>
+<name>Розетка Настенная телекоммуникационная 1 Модуль SHIP A185-1</name>
+<vendor>Ship</vendor>
+<vendorCode>IS3CE711FC7B</vendorCode>
+<description>Количество портов 1 · Монтаж накладная</description>
+</offer>
 <offer id="IS405F453412" available="true">
 <url>https://b2b.isoft-shop.kz/rozetki-i-moduli/tproduct/580418766544-rozetka-1xrj45-cat6-ftp-legrand-mosaic-0</url>
 <price>8100</price>
@@ -56885,6 +56825,17 @@
 <vendor>Legrand</vendor>
 <vendorCode>IS7AC64F0B37</vendorCode>
 <description>Категория кабеля Cat5e · Количество портов 2 · Тип разъёма RJ45 · Цвет антрацит</description>
+</offer>
+<offer id="IS7D4E84A557" available="true">
+<url>https://b2b.isoft-shop.kz/rozetki-i-moduli/tproduct/607684720834-rozetka-nastennaya-telekommunikatsionnay</url>
+<price>1300</price>
+<currencyId>KZT</currencyId>
+<categoryId>323347597754</categoryId>
+<picture>https://static.tildacdn.com/stor3064-3766-4030-b332-323262643163/8536e45886203c8adfb238d35a606900.jpg</picture>
+<name>Розетка Настенная телекоммуникационная 1 Модуль SHIP A184-1</name>
+<vendor>Ship</vendor>
+<vendorCode>IS7D4E84A557</vendorCode>
+<description>Количество портов 1 · Монтаж накладная</description>
 </offer>
 <offer id="IS806C41C683" available="true">
 <url>https://b2b.isoft-shop.kz/rozetki-i-moduli/tproduct/276860684684-rozetka-1xrj45-cat5-legrand-mosaic-2-pos</url>
@@ -57149,6 +57100,17 @@
 <vendor>Legrand</vendor>
 <vendorCode>ISAF5C0CBD35</vendorCode>
 <description>Категория кабеля Cat6 · Количество портов 1 · Тип разъёма RJ45 · Цвет белый</description>
+</offer>
+<offer id="ISB12E03064A" available="true">
+<url>https://b2b.isoft-shop.kz/rozetki-i-moduli/tproduct/392975806384-rozetka-nastennaya-telekommunikatsionnay</url>
+<price>2000</price>
+<currencyId>KZT</currencyId>
+<categoryId>323347597754</categoryId>
+<picture>https://static.tildacdn.com/tila3534-3565-4531-b739-333838343832/ISB12E03064A_1.jpg</picture>
+<name>Розетка Настенная телекоммуникационная 2 Модуля SHIP A185-2</name>
+<vendor>Ship</vendor>
+<vendorCode>ISB12E03064A</vendorCode>
+<description>Количество портов 2 · Монтаж накладная</description>
 </offer>
 <offer id="ISB1607B747F" available="true">
 <url>https://b2b.isoft-shop.kz/rozetki-i-moduli/tproduct/698673534714-commscope-face-plate-225x45-for-1-modula</url>
@@ -64711,7 +64673,7 @@
 <name>Системный блок Pulser, Core i7-14700KF, 3.4 ГГц, B760, 32 ГБ ОЗУ, SSD 1 ТБ M.2, RTX 5070, 12 ГБ, без DVD, БП 850 Вт, монитор Sanc 27-inch</name>
 <vendor>Pulser</vendor>
 <vendorCode>IS15CA585BBA</vendorCode>
-<description>Видеокарта RTX 5070 · Диагональ 27″ · Ёмкость 1 ТБ · Оперативная память 32 ГБ</description>
+<description>Оперативная память 32 ГБ · Видеокарта RTX 5070 · Диагональ 27″ · Ёмкость 1 ТБ · Процессор Intel Core i7-14700KF · Тип накопителя SSD · Блок питания 850 Вт · Накопитель 1 ТБ</description>
 </offer>
 <offer id="IS1AE3E88DC5" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/346731806604-sistemnii-blok-pulser-core-ultra-5-245kf</url>
@@ -65195,6 +65157,19 @@
 <vendorCode>IS85384EAD13</vendorCode>
 <description>Оперативная память 8 ГБ · Процессор Intel Core i3-12100 · Ёмкость 256 ГБ · Накопитель 256 ГБ · Блок питания 300 Вт · Тип накопителя SSD</description>
 </offer>
+<offer id="IS8654D45E51" available="true">
+<url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/495302133384-sistemnii-blok-pulser-ryzen-9-9900x-44-g</url>
+<price>2241000</price>
+<currencyId>KZT</currencyId>
+<categoryId>763638053684</categoryId>
+<picture>https://static.tildacdn.com/tila3832-6263-4433-b333-303866633433/495302133384_1.jpg</picture>
+<picture>https://static.tildacdn.com/tila6531-3762-4565-b336-653935376165/495302133384_2.jpg</picture>
+<picture>https://static.tildacdn.com/tila6462-3734-4031-b261-323333386461/495302133384_3.jpg</picture>
+<name>Системный блок Pulser Ryzen 9 9900X, 4.4 ГГц, X870, 32 ГБ ОЗУ, SSD 1 ТБ M.2, RTX 5070, 12 ГБ, без DVD, БП 1000 Вт</name>
+<vendor>Pulser</vendor>
+<vendorCode>IS8654D45E51</vendorCode>
+<description>Ёмкость 1 ТБ · Оперативная память 32 ГБ · Видеокарта RTX 5070 · Блок питания 1000 Вт</description>
+</offer>
 <offer id="IS86A0AEC1C4" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/283798045904-sistemnii-blok-pulser-core-i3-12100-33-g</url>
 <price>253000</price>
@@ -65228,6 +65203,19 @@
 <vendor>Pulser</vendor>
 <vendorCode>IS8BB5B74B78</vendorCode>
 <description>Оперативная память 8 ГБ · Процессор AMD Ryzen 5 5600GT · Линейка процессора Ryzen 5 · Тип накопителя SSD · Ёмкость 512 ГБ · Блок питания 400 Вт · Накопитель 512 ГБ</description>
+</offer>
+<offer id="IS90D33B0225" available="true">
+<url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/821713179244-sistemnii-blok-pulser-core-i7-14700kf-34</url>
+<price>2113000</price>
+<currencyId>KZT</currencyId>
+<categoryId>763638053684</categoryId>
+<picture>https://static.tildacdn.com/tila3833-3833-4564-a633-356136373931/821713179244_1.jpg</picture>
+<picture>https://static.tildacdn.com/tila6563-3039-4538-b462-353530396436/821713179244_2.jpg</picture>
+<picture>https://static.tildacdn.com/tila3037-3836-4739-b262-343731393365/821713179244_3.jpg</picture>
+<name>Системный блок Pulser Core i7-14700KF, 3.4 ГГц, Z790, 32 ГБ ОЗУ, SSD 1 ТБ M.2, RTX 5070 Ti, 16 ГБ, без DVD, БП 850 Вт</name>
+<vendor>Pulser</vendor>
+<vendorCode>IS90D33B0225</vendorCode>
+<description>Ёмкость 1 ТБ · Оперативная память 32 ГБ · Блок питания 850 Вт</description>
 </offer>
 <offer id="IS926F045317" available="true">
 <url>https://b2b.isoft-shop.kz/sistemnye-bloki/tproduct/294766773024-sistemnii-blok-pulser-core-i5-10400-29-g</url>

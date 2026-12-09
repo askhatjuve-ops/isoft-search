@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-09 12:06">
+<yml_catalog date="2026-12-09 20:44">
 <shop>
 <name>iSoft</name>
 <company>iSoft</company>
@@ -2462,6 +2462,17 @@
 <vendor>Dell</vendor>
 <vendorCode>345-BGSQ</vendorCode>
 <description>Ёмкость 960 ГБ · Форм-фактор 2.5" · Интерфейс SATA · Партномер: 345-BGSQ</description>
+</offer>
+<offer id="ISE9F0B76093" available="true">
+<url>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/330417558974-ssd-ssd-nakopitel-synology-sat5221-3840g</url>
+<price>2112000</price>
+<currencyId>KZT</currencyId>
+<categoryId>615429773604</categoryId>
+<picture>https://static.tildacdn.com/tila3965-6137-4937-a334-643661306462/ISE9F0B76093_1.jpg</picture>
+<name>Ssd SSD-накопитель Synology SAT5221-3840G</name>
+<vendor>Synology</vendor>
+<vendorCode>ISE9F0B76093</vendorCode>
+<description>Ёмкость 3.84 ТБ</description>
 </offer>
 <offer id="ISEF495EA2F9" available="true">
 <url>https://b2b.isoft-shop.kz/ssd-nakopiteli/tproduct/752056373094-ssd-ssd-nakopitel-sata-2-tb-hiksemi-hikv</url>
@@ -6693,6 +6704,17 @@
 <vendorCode>IS3E57211F7C</vendorCode>
 <description>Объём видеопамяти 2 ГБ · Графический процессор GT1030 · Тип видеопамяти DDR4 · Разрядность шины 64 бит · Видеовыходы HDMI / DVI · Серия видеокарты GeForce GTX / GT</description>
 </offer>
+<offer id="IS4864D22F1C" available="true">
+<url>https://b2b.isoft-shop.kz/videokarty/tproduct/850224474194-videokarta-pny-nvidia-rtx-pro-4500-black</url>
+<price>3410000</price>
+<currencyId>KZT</currencyId>
+<categoryId>784666503994</categoryId>
+<picture>https://static.tildacdn.com/tila6335-6265-4464-a639-336533653231/IS4864D22F1C_1.png</picture>
+<name>Видеокарта PNY NVIDIA RTX PRO 4500 Blackwell Server Edition, Passive, PCI-Express x16 Gen 5.0, 32 GB GDDR6 ECC 384-bit, Single Slot</name>
+<vendor>PNY</vendor>
+<vendorCode>IS4864D22F1C</vendorCode>
+<description>Объём видеопамяти 32 ГБ · Тип видеопамяти GDDR6 · Разрядность шины 384 бит</description>
+</offer>
 <offer id="IS4A1F077C7B" available="true">
 <url>https://b2b.isoft-shop.kz/videokarty/tproduct/703007001714-videokarta-sapphire-pure-amd-radeon-rx-9</url>
 <price>647000</price>
@@ -10181,6 +10203,17 @@
 <vendorCode>UTC850E</vendorCode>
 <description>Полная мощность 850 ВА, активная 425 Вт. Вольт-амперы показывают габарит прибора, а подключаемую технику считают по ваттам из её паспорта: их сумма не должна превышать 425 Вт. Такой запас закрывает рабочее место с двумя мониторами либо кассовый узел вместе с сетевым оборудованием. Линейно-интерактивный тип: небольшие просадки и скачки в сети прибор выправляет сам, не трогая заряд, а на батарею техника переходит только когда свет пропал совсем. На выходе две розетки Schuko. Schuko — обычная европейская розетка, в неё компьютер, монитор или сетевой шкаф включаются без переходника. Внутри одна батарея 12 В на 5,5 А·ч. Стабилизатор напряжения, в спецификациях его обозначают AVR, держит выход в норме при входном от 165 до 290 В: пока сеть в этих границах, заряд батареи не расходуется. Напольное исполнение. Состояние показывают индикаторы. Корпус чёрный. · Партномер: UTC850E</description>
 </offer>
+<offer id="IS272138B6BA" available="true">
+<url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/618102146814-ibp-eaton-9e-3000i</url>
+<price>527000</price>
+<currencyId>KZT</currencyId>
+<categoryId>622117808604</categoryId>
+<picture>https://static.tildacdn.com/tila3366-3039-4532-b830-623537653535/IS272138B6BA_1.jpg</picture>
+<name>ИБП Eaton 9E 3000i</name>
+<vendor>Eaton</vendor>
+<vendorCode>IS272138B6BA</vendorCode>
+<description>ИБП Eaton 9E 3000i (Eaton)</description>
+</offer>
 <offer id="IS276A168131" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/296292466174-ibp-apc-back-ups-950va-230v-avr-schuko-s</url>
 <price>80000</price>
@@ -10506,6 +10539,17 @@
 <vendor>SVC</vendor>
 <vendorCode>V-500-L</vendorCode>
 <description>Тип устройства ИБП · Мощность 500 · Форма выходного сигнала Ступенчатая синусоида · Ёмкость батареи 12В/4.5Ач · Время переключения 3 мс · Партномер: V-500-L</description>
+</offer>
+<offer id="IS47C56CED8E" available="true">
+<url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/679149247274-ibp-eaton-5px-3000i-rt3u-g2</url>
+<price>955000</price>
+<currencyId>KZT</currencyId>
+<categoryId>622117808604</categoryId>
+<picture>https://static.tildacdn.com/tild6136-3062-4332-b965-373938303233/IS398359AF06_1.jpg</picture>
+<name>ИБП Eaton 5PX 3000i RT3U G2</name>
+<vendor>Eaton</vendor>
+<vendorCode>IS47C56CED8E</vendorCode>
+<description>ИБП Eaton 5PX 3000i RT3U G2 (Eaton)</description>
 </offer>
 <offer id="IS4828781706" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/581360329184-komplekt-dlya-montazha-ippon-rm-kit-dlya</url>
@@ -11484,6 +11528,17 @@
 <vendorCode>ISB7A628708D</vendorCode>
 <description>Интерфейс USB, RS-232 · Рабочая температура от 0 до 40 °С · Топология On-Line · Мощность 1000 ВА / 900 Вт · Розеток 3 · Размещение Стоечный · Класс мощности до 1 кВА · Форма выходного сигнала Синусоида · Время переключения 0 мс · Типоразмер (U) 2U</description>
 </offer>
+<offer id="ISBA35CD6C1A" available="true">
+<url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/877499754794-ibp-eaton-5px-2200i-rt3u-g2</url>
+<price>738000</price>
+<currencyId>KZT</currencyId>
+<categoryId>622117808604</categoryId>
+<picture>https://static.tildacdn.com/tila3665-3031-4634-a364-313530313763/ISDB4B9F4465_1.jpg</picture>
+<name>ИБП Eaton 5PX 2200i RT3U G2</name>
+<vendor>Eaton</vendor>
+<vendorCode>ISBA35CD6C1A</vendorCode>
+<description>ИБП Eaton 5PX 2200i RT3U G2 (Eaton)</description>
+</offer>
 <offer id="ISBABC0D4BD0" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/159402040014-ibp-eaton-9e10ki</url>
 <price>1812000</price>
@@ -11640,6 +11695,17 @@
 <vendorCode>ISC7657C6706</vendorCode>
 <description>Гарантия 1 год · Топология Линейно-интерактивный · Мощность 800 ВА / 480 Вт · Розеток 3 · Размещение Напольный · Форма выходного сигнала Ступенчатая синусоида · Время переключения 3 мс · Ёмкость батареи 12В/9Ач · Цвет Чёрный · Рабочая температура от 0 до 40 °С</description>
 </offer>
+<offer id="ISC925E08943" available="true">
+<url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/686904460574-ibp-cyberpower-ol6kert3upm</url>
+<price>1904000</price>
+<currencyId>KZT</currencyId>
+<categoryId>622117808604</categoryId>
+<picture>https://static.tildacdn.com/tila6464-3337-4462-b438-313732353839/ISC925E08943_1.jpg</picture>
+<name>ИБП CyberPower OL6KERT3UPM</name>
+<vendor>CyberPower</vendor>
+<vendorCode>ISC925E08943</vendorCode>
+<description>ИБП CyberPower OL6KERT3UPM (CyberPower)</description>
+</offer>
 <offer id="ISC939A98A2F" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/204359141574-ibp-apc-easy-ups-srv2kil</url>
 <price>561000</price>
@@ -11726,6 +11792,17 @@
 <vendorCode>ISD0B55F71C7</vendorCode>
 <description>Гарантия 2 года · Топология On-Line · Мощность 3000 ВА / 2400 Вт · Розеток 7 · Размещение Напольный · Форма выходного сигнала Синусоида · Время переключения 0 мс · Цвет Чёрный · Рабочая температура от 0 до 40 °С · Класс мощности 3 кВА</description>
 </offer>
+<offer id="ISD0DDA7F4CD" available="true">
+<url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/191309184084-ibp-eaton-9sx-1000i</url>
+<price>470000</price>
+<currencyId>KZT</currencyId>
+<categoryId>622117808604</categoryId>
+<picture>https://static.tildacdn.com/tila3236-3862-4936-a438-353964363734/ISD0DDA7F4CD_1.jpg</picture>
+<name>ИБП Eaton 9SX 1000i</name>
+<vendor>Eaton</vendor>
+<vendorCode>ISD0DDA7F4CD</vendorCode>
+<description>ИБП Eaton 9SX 1000i (Eaton)</description>
+</offer>
 <offer id="ISD17DA1ECFE" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/383585167224-ibp-apc-sua500pdri</url>
 <price>306000</price>
@@ -11736,6 +11813,17 @@
 <vendor>APC</vendor>
 <vendorCode>ISD17DA1ECFE</vendorCode>
 <description>Гарантия 2 года · Топология Линейно-интерактивный · Мощность 500 ВА / 325 Вт · Форма выходного сигнала Ступенчатая синусоида · Время переключения 10 мс · Цвет Чёрный · Рабочая температура от 0 до 40 °С · Тип устройства ИБП</description>
+</offer>
+<offer id="ISD2C20F5A3E" available="true">
+<url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/814262509824-ibp-apc-smart-ups-srt5krmxli</url>
+<price>2059000</price>
+<currencyId>KZT</currencyId>
+<categoryId>622117808604</categoryId>
+<picture>https://static.tildacdn.com/tila6337-3436-4766-b135-323232346238/ISD2C20F5A3E_1.jpg</picture>
+<name>ИБП APC Smart-UPS SRT5KRMXLI</name>
+<vendor>APC</vendor>
+<vendorCode>ISD2C20F5A3E</vendorCode>
+<description>ИБП APC Smart-UPS SRT5KRMXLI (APC)</description>
 </offer>
 <offer id="ISD38F23EC54" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/294672987824-ibp-apc-easy-ups-bvg700i-gr</url>
@@ -11895,6 +11983,17 @@
 <vendor>Eaton</vendor>
 <vendorCode>ISE41160302F</vendorCode>
 <description>Гарантия 2 года · В комплекте Модуль питания, батарейный модуль, набор для монтажа, кабель RS232, кабель USB · Топология On-Line · Мощность 11000 ВА / 10000 Вт · Интерфейс USB, RS-232 · Размещение Стоечный · Форма выходного сигнала Чистая синусоида · Время переключения 0 мс · Ёмкость батареи 12В/7Ач х 20 · Типоразмер (U) 6U</description>
+</offer>
+<offer id="ISE4FBE79241" available="true">
+<url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/286471262044-ibp-eaton-93px-20kw-power-module-3u-93px</url>
+<price>3532000</price>
+<currencyId>KZT</currencyId>
+<categoryId>622117808604</categoryId>
+<picture>https://static.tildacdn.com/tila6566-6665-4162-b663-653130616431/ISE4FBE79241_1.jpg</picture>
+<name>ИБП Eaton 93PX 20kW Power Module 3U 93PX20KIPM</name>
+<vendor>Eaton</vendor>
+<vendorCode>ISE4FBE79241</vendorCode>
+<description>Мощность 20000 Вт · Класс мощности от 15 кВА</description>
 </offer>
 <offer id="ISE5B87915D6" available="true">
 <url>https://b2b.isoft-shop.kz/ibp-i-zashchita-pitaniya/tproduct/983459759174-ibp-apc-easy-ups-bv-1000va-avr-schuko-ou</url>
@@ -12299,7 +12398,7 @@
 </offer>
 <offer id="IS2AAED3BDE6" available="true">
 <url>https://b2b.isoft-shop.kz/kabel-vitaya-para/tproduct/437651585144-kabel-vitaya-para-dkc-rn5euukpebk-cat5e</url>
-<price>400</price>
+<price>600</price>
 <currencyId>KZT</currencyId>
 <categoryId>154472711814</categoryId>
 <picture>https://static.tildacdn.com/tila6239-3435-4732-b737-663430343138/IS2AAED3BDE6_1.jpg</picture>
@@ -12483,6 +12582,17 @@
 <vendor>CABLEXPERT</vendor>
 <vendorCode>IS92689E2A59</vendorCode>
 <description>Экранирование UTP · Длина бухты 100 м</description>
+</offer>
+<offer id="IS9329CB996A" available="true">
+<url>https://b2b.isoft-shop.kz/kabel-vitaya-para/tproduct/275081645044-kabel-setevoi-ship-d226-p-cat5e-ftp-30v</url>
+<price>116000</price>
+<currencyId>KZT</currencyId>
+<categoryId>154472711814</categoryId>
+<picture>https://static.tildacdn.com/tila6464-3965-4864-a133-376161626233/IS9329CB996A_1.jpg</picture>
+<name>Кабель сетевой SHIP D226-P Cat.5e FTP 30В РЕ</name>
+<vendor>Ship</vendor>
+<vendorCode>IS9329CB996A</vendorCode>
+<description>Категория кабеля 5e · Экранирование FTP</description>
 </offer>
 <offer id="IS97139AB169" available="true">
 <url>https://b2b.isoft-shop.kz/kabel-vitaya-para/tproduct/115443705064-kabel-setevoi-aampp-apc030501cuccs</url>
@@ -13770,6 +13880,17 @@
 <vendorCode>IS3385235A6A</vendorCode>
 <description>Тип устройства IP-камера · Тип корпуса Цилиндрическая</description>
 </offer>
+<offer id="IS3530BE1BC5" available="true">
+<url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/305621857874-povorotnaya-videokamera-dahua-dh-sd4e425</url>
+<price>459000</price>
+<currencyId>KZT</currencyId>
+<categoryId>593618245944</categoryId>
+<picture>https://static.tildacdn.com/tild6261-6364-4961-b137-663061303066/IS3530BE1BC5_1.jpg</picture>
+<name>Поворотная видеокамера Dahua DH-SD4E425MB-HNR-A-PV1</name>
+<vendor>Dahua</vendor>
+<vendorCode>IS3530BE1BC5</vendorCode>
+<description>Тип устройства Поворотная камера</description>
+</offer>
 <offer id="IS356BD4E3C5" available="true">
 <url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/318635677814-ip-videokamera-hilook-ptz-n4225i-deh</url>
 <price>187000</price>
@@ -14601,6 +14722,17 @@
 <name>IP-камера TP-Link Tapo C202</name>
 <vendor>TP-Link</vendor>
 <vendorCode>IS7AF786423F</vendorCode>
+<description>Тип устройства IP-камера</description>
+</offer>
+<offer id="IS7B85153956" available="true">
+<url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/190371777234-ip-videokamera-hikvision-ds-2cd1143g2-li</url>
+<price>47000</price>
+<currencyId>KZT</currencyId>
+<categoryId>593618245944</categoryId>
+<picture>https://static.tildacdn.com/tila3233-3165-4366-b761-653561323835/IS7B85153956_1.jpg</picture>
+<name>IP видеокамера Hikvision DS-2CD1143G2-LIU</name>
+<vendor>Hikvision</vendor>
+<vendorCode>IS7B85153956</vendorCode>
 <description>Тип устройства IP-камера</description>
 </offer>
 <offer id="IS7BDA991DE9" available="true">
@@ -15593,7 +15725,7 @@
 <name>IP видеокамера Dahua DH-IPC-HDBW2241RP-ZS-27135</name>
 <vendor>Dahua</vendor>
 <vendorCode>ISCAE8C01A8C</vendorCode>
-<description>Тип устройства IP-камера · Разрешение камеры 2 МП · Тип корпуса Купольная</description>
+<description>Тип устройства IP-камера · Тип корпуса Купольная · Разрешение камеры 2 МП</description>
 </offer>
 <offer id="ISCC69D10D22" available="true">
 <url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/478120068264-tsilindricheskaya-videokamera-dahua-dh-h</url>
@@ -15724,6 +15856,17 @@
 <name>IP видеокамера Hikvision DS-2CD1367G3-LIU</name>
 <vendor>Hikvision</vendor>
 <vendorCode>ISE007289D71</vendorCode>
+<description>Тип устройства IP-камера</description>
+</offer>
+<offer id="ISE09980B241" available="true">
+<url>https://b2b.isoft-shop.kz/videonablyudenie/tproduct/363817881034-ip-videokamera-hilook-ipc-b140ha-lufc</url>
+<price>34000</price>
+<currencyId>KZT</currencyId>
+<categoryId>593618245944</categoryId>
+<picture>https://static.tildacdn.com/tila3536-3031-4662-a362-323663393635/ISE09980B241_1.jpg</picture>
+<name>IP Видеокамера HiLook IPC-B140HA-LUFC</name>
+<vendor>HiLook</vendor>
+<vendorCode>ISE09980B241</vendorCode>
 <description>Тип устройства IP-камера</description>
 </offer>
 <offer id="ISE3497CD90E" available="true">
@@ -24202,7 +24345,7 @@
 <description>Тип устройства МФУ · Формат A3 · Интерфейсы USB 2.0 · Технология печати лазерный · Цветность ч/б · Скорость печати 20 стр/мин · Класс скорости печати до 22 стр/мин</description>
 </offer>
 <offer id="IS0DB17B6A84" available="true">
-<url>https://b2b.isoft-shop.kz/mfu-lazernye-cvetnye/tproduct/497477776354-mfu-pantum-bm5100adw-kopir-printer-tsv-s</url>
+<url>https://b2b.isoft-shop.kz/mfu/tproduct/497477776354-mfu-pantum-bm5100adw-kopir-printer-tsv-s</url>
 <price>188000</price>
 <currencyId>KZT</currencyId>
 <categoryId>910558779244</categoryId>
@@ -25671,6 +25814,17 @@
 <vendorCode>IS3950972167</vendorCode>
 <description>Портов 1</description>
 </offer>
+<offer id="IS3AE3823F14" available="true">
+<url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/445005542534-router-marshrutizator-asus-gt-be1900-90i</url>
+<price>200000</price>
+<currencyId>KZT</currencyId>
+<categoryId>424596428574</categoryId>
+<picture>https://static.tildacdn.com/tila3632-6435-4537-b063-623233396566/IS3AE3823F14_1.jpg</picture>
+<name>Роутер Маршрутизатор ASUS GT-BE1900 90IG0850-MO9A0V</name>
+<vendor>ASUS</vendor>
+<vendorCode>IS3AE3823F14</vendorCode>
+<description>Класс Wi-Fi BE1900</description>
+</offer>
 <offer id="IS3B2BA534EF" available="true">
 <url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/526010215914-marshrutizator-tp-link-archer-ax3000</url>
 <price>49000</price>
@@ -25823,6 +25977,17 @@
 <vendor>D-Link</vendor>
 <vendorCode>IS4C1EE0268C</vendorCode>
 <description>Гарантия 1 год · Вид роутера Wi-Fi роутер (дом/офис) · Скорость портов 1 Гбит/с (Gigabit) · Скорость 10/100/1000 Мбит/с · Портов 4 · Поколение Wi-Fi Wi-Fi 5 · Wi-Fi 802.11a/b/g/n/ac · Класс Wi-Fi AC1200 · Сотовая связь LTE</description>
+</offer>
+<offer id="IS4EED2E665A" available="true">
+<url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/896848515114-router-besprovodnoi-marshrutizator-ubiqu</url>
+<price>245000</price>
+<currencyId>KZT</currencyId>
+<categoryId>424596428574</categoryId>
+<picture>https://static.tildacdn.com/tila3537-6261-4632-b666-303730366132/IS4EED2E665A_1.jpg</picture>
+<name>Роутер Беспроводной маршрутизатор Ubiquiti Wave-MLO5</name>
+<vendor>Ubiquiti</vendor>
+<vendorCode>IS4EED2E665A</vendorCode>
+<description>Роутер Беспроводной маршрутизатор Ubiquiti Wave-MLO5 (Ubiquiti)</description>
 </offer>
 <offer id="IS50D07030AF" available="true">
 <url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/470455869654-besprovodnoi-marshrutizator-ubiquiti-lbe</url>
@@ -27227,6 +27392,17 @@
 <vendorCode>ISCC6864DEBF</vendorCode>
 <description>Гарантия 1 год · Вид роутера Корпоративный / проводной · Поколение Wi-Fi Wi-Fi 5 · Wi-Fi 802.11a/b/g/n/ac</description>
 </offer>
+<offer id="ISCCDBFF9039" available="true">
+<url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/569897591894-router-besprovodnoi-marshrutizator-ubiqu</url>
+<price>56000</price>
+<currencyId>KZT</currencyId>
+<categoryId>424596428574</categoryId>
+<picture>https://static.tildacdn.com/tila6562-6562-4933-b563-316132643861/ISCCDBFF9039_1.jpg</picture>
+<name>Роутер Беспроводной маршрутизатор Ubiquiti LAP-120</name>
+<vendor>Ubiquiti</vendor>
+<vendorCode>ISCCDBFF9039</vendorCode>
+<description>Роутер Беспроводной маршрутизатор Ubiquiti LAP-120 (Ubiquiti)</description>
+</offer>
 <offer id="ISCD3BA71F56" available="true">
 <url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/229629185374-setevoe-oborudovanie-marshrutizator-mikr</url>
 <price>55000</price>
@@ -27737,6 +27913,17 @@
 <vendor>ASUS</vendor>
 <vendorCode>ISF26BF10FE1</vendorCode>
 <description>Вид роутера Wi-Fi роутер (дом/офис) · Скорость портов 1 Гбит/с (Gigabit) · Гарантия 1 год · Поколение Wi-Fi Wi-Fi 6 · Класс Wi-Fi AX5400 · Скорость 10/100/1000 Мбит/с · Wi-Fi 802.11/n/ac/ax</description>
+</offer>
+<offer id="ISF299717FC7" available="true">
+<url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/861644052454-router-setevoi-marshrutizator-ubiquiti-u</url>
+<price>180000</price>
+<currencyId>KZT</currencyId>
+<categoryId>424596428574</categoryId>
+<picture>https://static.tildacdn.com/tila3235-6534-4830-b563-633734373835/ISF299717FC7_1.jpg</picture>
+<name>Роутер Сетевой маршрутизатор Ubiquiti UCG-Max</name>
+<vendor>Ubiquiti</vendor>
+<vendorCode>ISF299717FC7</vendorCode>
+<description>Роутер Сетевой маршрутизатор Ubiquiti UCG-Max (Ubiquiti)</description>
 </offer>
 <offer id="ISF2BF3F1F9E" available="true">
 <url>https://b2b.isoft-shop.kz/marshrutizatory/tproduct/281072837644-marshrutizator-tp-link-tl-wr841n</url>
@@ -30083,6 +30270,17 @@
 <vendorCode>ISEC51CCCC95</vendorCode>
 <description>Сокет AM5 · Тип памяти DDR5 · Чипсет A620 · Форм-фактор Micro-ATX · Слотов памяти 4 · Видеовыходы HDMI / VGA / DP · Разъёмов M.2 1 · Разъёмов SATA 4 · Интерфейс SATA / PCI-E 3.0 / PCI-E 4.0</description>
 </offer>
+<offer id="ISEF20364AE9" available="true">
+<url>https://b2b.isoft-shop.kz/materinskie-platy/tproduct/205762766674-materinskaya-plata-gigabyte-b850m-force</url>
+<price>104000</price>
+<currencyId>KZT</currencyId>
+<categoryId>248907277044</categoryId>
+<picture>https://static.tildacdn.com/tila3531-3635-4530-b163-336161323634/ISEF20364AE9_1.jpg</picture>
+<name>Материнская плата Gigabyte B850M FORCE WIFI6E B850M FORCE WF6E</name>
+<vendor>Gigabyte</vendor>
+<vendorCode>ISEF20364AE9</vendorCode>
+<description>Чипсет B850</description>
+</offer>
 <offer id="ISF104CB0E29" available="true">
 <url>https://b2b.isoft-shop.kz/materinskie-platy/tproduct/221566077164-materinskaya-plata-asus-tuf-gaming-x870e</url>
 <price>182000</price>
@@ -30398,6 +30596,28 @@
 <vendorCode>IS2DCFFFC461</vendorCode>
 <description>Тип памяти DDR5 · Комплектация Готовый (ОЗУ и накопитель в комплекте) · Процессор Intel Core i3-14100T · Линейка процессора Core i3 / Core 3 · Семья ОС Windows · Операционная система Windows 11 Pro · Оперативная память 8 ГБ · Ёмкость 256 ГБ · Тип накопителя SSD</description>
 </offer>
+<offer id="IS3AD1847277" available="true">
+<url>https://b2b.isoft-shop.kz/mini-pk-i-rabochie-stancii/tproduct/344691496194-mini-pk-mac-mini-apple-m6-a3534-cpu-12-y</url>
+<price>826000</price>
+<currencyId>KZT</currencyId>
+<categoryId>322713034454</categoryId>
+<picture>https://static.tildacdn.com/tila3832-3239-4334-b335-303938313461/IS0A18E5A027_1.png</picture>
+<name>Мини-пк Mac mini: Apple M6 A3534, CPU 12 ядер, GPU 12 ядер, 16GB, 512GB SSD, 16GB, 512GB SSD, MODEL</name>
+<vendor>APPLE</vendor>
+<vendorCode>IS3AD1847277</vendorCode>
+<description>Количество ядер процессора 12 · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Процессор Apple M6</description>
+</offer>
+<offer id="IS7C260C299F" available="true">
+<url>https://b2b.isoft-shop.kz/mini-pk-i-rabochie-stancii/tproduct/749222190244-mini-pk-apple-mac-studio-silver-model-a3</url>
+<price>4570000</price>
+<currencyId>KZT</currencyId>
+<categoryId>322713034454</categoryId>
+<picture>https://static.tildacdn.com/tila3333-3062-4639-b164-393234656330/IS7C260C299F_1.png</picture>
+<name>Мини-пк APPLE Mac Studio, Silver, модель A3546,M5 ULTRA 30C CPU, 64C GPU,96GB UNIFIED MEMORY APPLE MAC STUDIO, SILVER, MODEL A3546, M5 ULTRA 30C CPU, 64C GPU,96GB UNIFIED MEMORY, 2TB SSD STORAGE,10 GIGABIT ETHERNET, 6 TBT,2 USB-A, HDMI, SD, COUNTRY KIT-UKR</name>
+<vendor>APPLE</vendor>
+<vendorCode>IS7C260C299F</vendorCode>
+<description>Ёмкость 2 ТБ · Оперативная память 96 ГБ · Порты USB-A, HDMI</description>
+</offer>
 <offer id="IS8D73D29A29" available="true">
 <url>https://b2b.isoft-shop.kz/mini-pk-i-rabochie-stancii/tproduct/650970227544-asus-nuc-barebone-nuc15-pro-core-5-210h</url>
 <price>314000</price>
@@ -30460,6 +30680,17 @@
 <vendor>ASUS</vendor>
 <vendorCode>ISB483511C82</vendorCode>
 <description>Тип памяти DDR5 · Процессор Intel Core 3 100U · Порты USB-C, Thunderbolt, DisplayPort, RJ-45 · Wi-Fi Wi-Fi 6E · Линейка процессора Core i3 / Core 3 · Комплектация Barebone (без ОЗУ и накопителя) · Семья ОС Без ОС · Количество ядер процессора 6 · Видеокарта Intel Graphics · Операционная система без ОС</description>
+</offer>
+<offer id="ISB7E24B125A" available="true">
+<url>https://b2b.isoft-shop.kz/mini-pk-i-rabochie-stancii/tproduct/125903172944-mini-pk-apple-mac-mini-silver-model-a353</url>
+<price>2433000</price>
+<currencyId>KZT</currencyId>
+<categoryId>322713034454</categoryId>
+<picture>https://static.tildacdn.com/tila3832-3239-4334-b335-303938313461/IS0A18E5A027_1.png</picture>
+<name>Мини-пк APPLE Mac mini, Silver, модель A3535,M5 PRO WITH 18C CPU APPLE MAC MINI, SILVER, MODEL A3535, M5 PRO WITH 18C CPU, 20C GPU,64GB UNIFIED MEMORY,2.5GB ETHERNET PORT,1TB SSD STORAGE, THREE THUNDERBOLT 5 PORTS, COUNTRY KIT-UKR</name>
+<vendor>APPLE</vendor>
+<vendorCode>ISB7E24B125A</vendorCode>
+<description>Ёмкость 1 ТБ · Оперативная память 64 ГБ</description>
 </offer>
 <offer id="ISC0DBDF4F3A" available="true">
 <url>https://b2b.isoft-shop.kz/mini-pk-i-rabochie-stancii/tproduct/191752374664-mini-pk-asus-nuc-15-prornuc15crkc500002c</url>
@@ -31448,7 +31679,7 @@
 <name>Монитор 24.1-inch ZOWIE XL2566X+ Dark Grey 9H.LMRLB.QB</name>
 <vendor>Zowie</vendor>
 <vendorCode>IS3100F28AD3</vendorCode>
-<description>Диагональ 24,1″ · Разрешение 1920×1080 · Частота обновления 400 Гц · Время отклика 1 мс · Яркость 320 кд/м² · Тип матрицы TN · Соотношение сторон 16:9 · VESA 100×100 · Контрастность 1000:1 · Угол обзора 178°</description>
+<description>Диагональ 24,1″ · Тип матрицы TN · Яркость 320 кд/м² · Размер экрана 23–24″ · Частота обновления 400 Гц · Контрастность 1000:1 · Разрешение 1920×1080 · Соотношение сторон 16:9 · Угол обзора 178° · VESA 100×100</description>
 </offer>
 <offer id="IS346B30D048" available="true">
 <url>https://b2b.isoft-shop.kz/monitory/tproduct/756109305224-monitor-27-inch-lg-27gs95qe-b</url>
@@ -32194,6 +32425,17 @@
 <vendor>iiyama</vendor>
 <vendorCode>IS6EBC285260</vendorCode>
 <description>Диагональ 24″ · Размер экрана 23–24″ · Разрешение 1920×1080 · Тип матрицы IPS · Время отклика 4 мс · Яркость 300 кд/м² · Соотношение сторон 16:9 · Контрастность 1000:1 · Угол обзора 178° · VESA 100×100</description>
+</offer>
+<offer id="IS6F703DFC31" available="true">
+<url>https://b2b.isoft-shop.kz/monitory/tproduct/482868890444-monitor-apple-studio-display-xdr-standar</url>
+<price>2519000</price>
+<currencyId>KZT</currencyId>
+<categoryId>929335537584</categoryId>
+<picture>https://static.tildacdn.com/tila3734-3264-4635-b635-336235323135/IS6F703DFC31_1.png</picture>
+<name>Монитор APPLE Studio Display XDR - Standard glass - Tilt- and height-adjustable stand, модель A3348 APPLE STUDIO DISPLAY XDR - STANDARD GLASS - TILT- AND HEIGHT-ADJUSTABLE STAND, MODEL A3348</name>
+<vendor>APPLE</vendor>
+<vendorCode>IS6F703DFC31</vendorCode>
+<description>Монитор APPLE Studio Display XDR - Standard glass - Tilt- and height-adjustable stand, модель A3348 APPLE STUDIO DISPLAY XDR - STANDARD GLASS - TILT- AND HEIGHT-ADJUSTABLE STAND, MODEL A3348 (APPLE)</description>
 </offer>
 <offer id="IS70D25D417E" available="true">
 <url>https://b2b.isoft-shop.kz/monitory/tproduct/821932131034-monitor-dell-24-video-conferencing-monit</url>
@@ -34460,6 +34702,17 @@
 <vendorCode>XG27JCG</vendorCode>
 <description>Диагональ 27″ · Разрешение 5120×2880 · Тип матрицы IPS · Частота обновления 180 Гц · Время отклика 0,3 мс · Яркость 350 кд/м² · Партномер: XG27JCG</description>
 </offer>
+<offer id="ISFE877CF422" available="true">
+<url>https://b2b.isoft-shop.kz/monitory/tproduct/827113616834-monitor-xiaomi-2k-gaming-monitor-g27qi-2</url>
+<price>110000</price>
+<currencyId>KZT</currencyId>
+<categoryId>929335537584</categoryId>
+<picture>https://static.tildacdn.com/tila3663-3762-4430-b766-346135383333/ISFE877CF422_1.jpg</picture>
+<name>Монитор Xiaomi 2K Gaming Monitor G27Qi 2026 27-inch P27QDB-RGGL</name>
+<vendor>Xiaomi</vendor>
+<vendorCode>ISFE877CF422</vendorCode>
+<description>Диагональ 27″ · Размер экрана 27–29″</description>
+</offer>
 <offer id="ISFF8744FF42" available="true">
 <url>https://b2b.isoft-shop.kz/monitory/tproduct/786758886704-monitor-27-inch-xg-oled27</url>
 <price>203000</price>
@@ -34522,6 +34775,17 @@
 <vendor>Pulser</vendor>
 <vendorCode>IS241EC277CA</vendorCode>
 <description>Диагональ 23,8″ · Оперативная память 16 ГБ · Тип матрицы IPS · Процессор Intel Core i3-14100</description>
+</offer>
+<offer id="IS2B7F39FBF1" available="true">
+<url>https://b2b.isoft-shop.kz/monobloki/tproduct/889740694444-monoblok-24-inch-imac-with-retina-4-a359</url>
+<price>1325000</price>
+<currencyId>KZT</currencyId>
+<categoryId>692700299904</categoryId>
+<picture>https://static.tildacdn.com/tila3533-6465-4133-b036-643936646362/IS507EE05D86_1.png</picture>
+<name>Моноблок 24-inch iMac with Retina 4. A3590, 5K дисплей: Apple M6, CPU 12 ядер, GPU 12 ядер, 16GB, 256GB SSD - Blue, APPLE M6, 16GB, MODEL</name>
+<vendor>APPLE</vendor>
+<vendorCode>IS2B7F39FBF1</vendorCode>
+<description>Ёмкость 256 ГБ · Процессор Apple M6 · Оперативная память 16 ГБ · Количество ядер процессора 12 · Линейка процессора Apple M</description>
 </offer>
 <offer id="IS2CEEE33A23" available="true">
 <url>https://b2b.isoft-shop.kz/monobloki/tproduct/126809014564-238-inch-monoblok-acer-aspire-c24-dqbpre</url>
@@ -34695,6 +34959,39 @@
 <vendorCode>IS7C940A80F1</vendorCode>
 <description>Оперативная память 16 ГБ · Операционная система Windows 11 · Процессор i5-14500 · Линейка процессора Core i5</description>
 </offer>
+<offer id="IS7E9E111989" available="true">
+<url>https://b2b.isoft-shop.kz/monobloki/tproduct/416096595174-monoblok-24-inch-imac-with-retina-4-a359</url>
+<price>1325000</price>
+<currencyId>KZT</currencyId>
+<categoryId>692700299904</categoryId>
+<picture>https://static.tildacdn.com/tila3735-3864-4631-a332-626331336464/IS85299D43DE_1.png</picture>
+<name>Моноблок 24-inch iMac with Retina 4. A3590, 5K дисплей: Apple M6, CPU 12 ядер, GPU 12 ядер, 16GB, 256GB SSD - Green, APPLE M6, 16GB, MODEL</name>
+<vendor>APPLE</vendor>
+<vendorCode>IS7E9E111989</vendorCode>
+<description>Количество ядер процессора 12 · Ёмкость 256 ГБ · Оперативная память 16 ГБ · Процессор Apple M6 · Линейка процессора Apple M</description>
+</offer>
+<offer id="IS85299D43DE" available="true">
+<url>https://b2b.isoft-shop.kz/monobloki/tproduct/662345429764-monoblok-24-inch-imac-with-retina-4-a358</url>
+<price>1169000</price>
+<currencyId>KZT</currencyId>
+<categoryId>692700299904</categoryId>
+<picture>https://static.tildacdn.com/tila3735-3864-4631-a332-626331336464/IS85299D43DE_1.png</picture>
+<name>Моноблок 24-inch iMac with Retina 4. A3589, 5K дисплей: Apple M6, CPU 10 ядер, GPU 10 ядер, 16GB, 256GB SSD - Green, APPLE M6, 16GB, MODEL</name>
+<vendor>APPLE</vendor>
+<vendorCode>IS85299D43DE</vendorCode>
+<description>Ёмкость 256 ГБ · Процессор Apple M6 · Оперативная память 16 ГБ · Количество ядер процессора 10 · Линейка процессора Apple M</description>
+</offer>
+<offer id="IS8ED0178AB8" available="true">
+<url>https://b2b.isoft-shop.kz/monobloki/tproduct/452801976654-monoblok-24-inch-imac-with-retina-4-a359</url>
+<price>1481000</price>
+<currencyId>KZT</currencyId>
+<categoryId>692700299904</categoryId>
+<picture>https://static.tildacdn.com/tila3533-6465-4133-b036-643936646362/IS507EE05D86_1.png</picture>
+<name>Моноблок 24-inch iMac with Retina 4. A3590, 5K дисплей: Apple M6, CPU 12 ядер, GPU 12 ядер, 16GB, 512GB SSD - Blue, APPLE M6, 16GB, MODEL</name>
+<vendor>APPLE</vendor>
+<vendorCode>IS8ED0178AB8</vendorCode>
+<description>Количество ядер процессора 12 · Ёмкость 512 ГБ · Оперативная память 16 ГБ · Процессор Apple M6 · Линейка процессора Apple M</description>
+</offer>
 <offer id="IS974C40430B" available="true">
 <url>https://b2b.isoft-shop.kz/monobloki/tproduct/948833227814-monoblok-asus-v440vak-wpc2370-90pt03xa-m</url>
 <price>626000</price>
@@ -34809,6 +35106,17 @@
 <vendorCode>ISCA2F57C726</vendorCode>
 <description>Процессор Intel Core Ultra 5 115U · Оперативная память 16 ГБ · Операционная система без ОС · Диагональ 27″ · Wi-Fi Wi-Fi 6E · Линейка процессора Core Ultra 5 · Частота обновления 120 Гц · Ёмкость 512 ГБ · Тип накопителя SSD · Накопитель 512 ГБ</description>
 </offer>
+<offer id="ISCE46DF0F67" available="true">
+<url>https://b2b.isoft-shop.kz/monobloki/tproduct/907622358384-monoblok-24-inch-imac-with-retina-4-a358</url>
+<price>1169000</price>
+<currencyId>KZT</currencyId>
+<categoryId>692700299904</categoryId>
+<picture>https://static.tildacdn.com/tila6461-3766-4364-b935-633863346630/IS8ED0178AB8_1.png</picture>
+<name>Моноблок 24-inch iMac with Retina 4. A3589, 5K дисплей: Apple M6, CPU 10 ядер, GPU 10 ядер, 16GB, 256GB SSD - Blue, APPLE M6, 16GB, MODEL</name>
+<vendor>APPLE</vendor>
+<vendorCode>ISCE46DF0F67</vendorCode>
+<description>Ёмкость 256 ГБ · Процессор Apple M6 · Оперативная память 16 ГБ · Количество ядер процессора 10 · Линейка процессора Apple M</description>
+</offer>
 <offer id="ISD39CC6A411" available="true">
 <url>https://b2b.isoft-shop.kz/monobloki/tproduct/572976162494-monoblok-238-inch-xg-zeus-gl40</url>
 <price>163000</price>
@@ -34835,6 +35143,28 @@
 <vendor>ASUS</vendor>
 <vendorCode>ISDDFB183842</vendorCode>
 <description>Ёмкость 512 ГБ · Оперативная память 8 ГБ · Процессор Intel Core 3 100U · Тип накопителя SSD · Накопитель 512 ГБ · Операционная система Windows 11 · Диагональ 23,8″</description>
+</offer>
+<offer id="ISE09959DADA" available="true">
+<url>https://b2b.isoft-shop.kz/monobloki/tproduct/431198909974-monoblok-24-inch-imac-with-retina-4-a358</url>
+<price>1169000</price>
+<currencyId>KZT</currencyId>
+<categoryId>692700299904</categoryId>
+<picture>https://static.tildacdn.com/tila3035-3438-4638-b364-613763633935/ISE09959DADA_1.png</picture>
+<name>Моноблок 24-inch iMac with Retina 4. A3589, 5K дисплей: Apple M6, CPU 10 ядер, GPU 10 ядер, 16GB, 256GB SSD - Pink, APPLE M6, 16GB, MODEL</name>
+<vendor>APPLE</vendor>
+<vendorCode>ISE09959DADA</vendorCode>
+<description>Количество ядер процессора 10 · Ёмкость 256 ГБ · Оперативная память 16 ГБ · Процессор Apple M6 · Линейка процессора Apple M</description>
+</offer>
+<offer id="ISE1926935EF" available="true">
+<url>https://b2b.isoft-shop.kz/monobloki/tproduct/782511820844-monoblok-24-inch-imac-with-retina-4-a359</url>
+<price>1325000</price>
+<currencyId>KZT</currencyId>
+<categoryId>692700299904</categoryId>
+<picture>https://static.tildacdn.com/tila3035-3438-4638-b364-613763633935/ISE09959DADA_1.png</picture>
+<name>Моноблок 24-inch iMac with Retina 4. A3590, 5K дисплей: Apple M6, CPU 12 ядер, GPU 12 ядер, 16GB, 256GB SSD - Pink, APPLE M6, 16GB, MODEL</name>
+<vendor>APPLE</vendor>
+<vendorCode>ISE1926935EF</vendorCode>
+<description>Ёмкость 256 ГБ · Процессор Apple M6 · Оперативная память 16 ГБ · Количество ядер процессора 12 · Линейка процессора Apple M</description>
 </offer>
 <offer id="IS004528503D" available="true">
 <url>https://b2b.isoft-shop.kz/klaviatury-i-myshi/tproduct/403693095654-kompyuternaya-mish-razer-deathadder-v3-r</url>
@@ -42116,6 +42446,17 @@
 <vendorCode>IS42DD35715A</vendorCode>
 <description>Тип устройства Гарнитура · Звучание Стерео</description>
 </offer>
+<offer id="IS44257E76CB" available="true">
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/103229113554-igrovaya-garnitura-lenovo-naushniki-leno</url>
+<price>24000</price>
+<currencyId>KZT</currencyId>
+<categoryId>813446092544</categoryId>
+<picture>https://static.tildacdn.com/tila6231-3534-4636-b333-333137316638/IS44257E76CB_1.png</picture>
+<name>Игровая гарнитура Lenovo Наушники Lenovo H210 GXD1P46880</name>
+<vendor>Lenovo</vendor>
+<vendorCode>IS44257E76CB</vendorCode>
+<description>Назначение Игровое · Тип устройства Наушники</description>
+</offer>
 <offer id="IS444C37C1AA" available="true">
 <url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/525524106484-naushniki-edifier-x1-lite-black-x1-black</url>
 <price>8000</price>
@@ -42554,7 +42895,7 @@
 <description>Тип устройства Гарнитура</description>
 </offer>
 <offer id="IS6BC80F6114" available="true">
-<url>https://b2b.isoft-shop.kz/naushniki/tproduct/932320894614-garnitura-besprovodnaya-igrovaya-logitec</url>
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/932320894614-garnitura-besprovodnaya-igrovaya-logitec</url>
 <price>43000</price>
 <currencyId>KZT</currencyId>
 <categoryId>813446092544</categoryId>
@@ -44151,6 +44492,17 @@
 <vendorCode>ISD83467D4DF</vendorCode>
 <description>Интерфейс 3,5 мм · Тип устройства Гарнитура · Цвет Чёрный · Тип подключения Проводное · Звучание Стерео</description>
 </offer>
+<offer id="ISD9F666470B" available="true">
+<url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/791705442104-igrovaya-garnitura-lenovo-naushniki-leno</url>
+<price>19000</price>
+<currencyId>KZT</currencyId>
+<categoryId>813446092544</categoryId>
+<picture>https://static.tildacdn.com/tila6335-3834-4634-b230-646362326562/ISD9F666470B_1.png</picture>
+<name>Игровая гарнитура Lenovo Наушники Lenovo H110 GXD1P46879</name>
+<vendor>Lenovo</vendor>
+<vendorCode>ISD9F666470B</vendorCode>
+<description>Тип устройства Наушники · Назначение Игровое</description>
+</offer>
 <offer id="ISDA2268261A" available="true">
 <url>https://b2b.isoft-shop.kz/naushniki-i-garnitury/tproduct/929587312904-bluetooth-headphone-aula-a700-btcableusb</url>
 <price>23000</price>
@@ -44802,6 +45154,17 @@
 <vendorCode>IS05290F565E</vendorCode>
 <description>Диагональ 14″ · Разрешение 1920×1200 · Тип матрицы OLED · Частота обновления 60 Гц · Ёмкость 256 ГБ · Оперативная память 16 ГБ · Операционная система Windows 11 · Семья ОС Windows 11 · Линейка процессора Ryzen 5 · Тип памяти LPDDR5X</description>
 </offer>
+<offer id="IS076B8D0BC8" available="true">
+<url>https://b2b.isoft-shop.kz/noutbuki/tproduct/867745581504-noutbuk-asus-b5406fma-u60218xc5-32016g51</url>
+<price>732000</price>
+<currencyId>KZT</currencyId>
+<categoryId>293087419414</categoryId>
+<picture>https://static.tildacdn.com/tila3862-3035-4333-b866-376561383537/IS076B8D0BC8_1.jpg</picture>
+<name>Ноутбук ASUS B5406FMA-U60218X/C5 320/16G/512G PCIE G4/14 WUXGA 16:10 300nt/50WH/Wi-Fi 6E/W11P/1yw/Bl kbd KZ/FPS/FHD IR 90NX0AK1-M007M0</name>
+<vendor>ASUS</vendor>
+<vendorCode>IS076B8D0BC8</vendorCode>
+<description>Диагональ 14″ · Разрешение 1920×1200 · Ёмкость 512 ГБ · Процессор C5 320 · Оперативная память 16 ГБ · Операционная система Windows 11 Pro · Wi-Fi Wi-Fi 6E · Ёмкость батареи 50 Вт·ч · Подсветка клавиатуры есть · Камера IR + FHD</description>
+</offer>
 <offer id="IS09883F9DAF" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/177642982904-noutbuk-asus-s5652ma-tk179w-90nb1961-m00</url>
 <price>574000</price>
@@ -44977,7 +45340,7 @@
 <name>Ноутбук 13-inch MacBook Air: Apple M5, CPU 10 ядер, GPU 8 ядер, 16GB, 512GB SSD - Starlight, модель A3449</name>
 <vendor>APPLE</vendor>
 <vendorCode>IS11A407C150</vendorCode>
-<description>Диагональ 13,6″ · Разрешение 2560×1664 · Ёмкость 512 ГБ · Процессор Apple M5 · Оперативная память 16 ГБ · Накопитель 512 ГБ · Видеокарта Встроенная · Операционная система macOS · Тип матрицы IPS · Wi-Fi Wi-Fi 7</description>
+<description>В комплекте Адаптер питания USB-C, кабель USB-C на MagSafe 3 (2 м) · Ёмкость 512 ГБ · Диагональ 13,6″ · Оперативная память 16 ГБ · Операционная система macOS · Разрешение 2560×1664 · Линейка процессора Apple M · Процессор Apple M5 · Накопитель 512 ГБ · Количество ядер процессора 10</description>
 </offer>
 <offer id="IS12E93C4A45" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/544021867964-noutbuk-gigabyte-gaming-a18-wqxga-165hz</url>
@@ -45028,6 +45391,17 @@
 <vendor>MSI</vendor>
 <vendorCode>IS199B89715F</vendorCode>
 <description>Диагональ 17,3″ · Оперативная память 16 ГБ · Процессор Intel Core i5-13420H · Видеокарта RTX 5060 · Ёмкость 512 ГБ · Операционная система без ОС · Разрешение 1920×1080 · Частота обновления 144 Гц · Линейка процессора Core i5 · Семья ОС Без ОС</description>
+</offer>
+<offer id="IS1BBC5E7C6C" available="true">
+<url>https://b2b.isoft-shop.kz/noutbuki/tproduct/134689442964-noutbuk-asus-pm5406cka-ly1076wr5-33016gb</url>
+<price>728000</price>
+<currencyId>KZT</currencyId>
+<categoryId>293087419414</categoryId>
+<picture>https://static.tildacdn.com/tila6236-3831-4432-a233-373663323731/ISFB6BFCDCC7_1.jpg</picture>
+<name>Ноутбук ASUS PM5406CKA-LY1076W/R5-330/16GB D5/1TB PCIE 4.0/WUXGA 1920x1200 AG 300NT/1080p FHD IR/WiFi7/KBD BL KZ/1yw 90NX0971-M019N0</name>
+<vendor>ASUS</vendor>
+<vendorCode>IS1BBC5E7C6C</vendorCode>
+<description>Wi-Fi Wi-Fi 7 · Камера IR + FHD · Ёмкость 1 ТБ · Оперативная память 16 ГБ · Процессор R5-330 · Разрешение 1920×1200 · Линейка процессора Ryzen 5</description>
 </offer>
 <offer id="IS1D6F2BC0A2" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/450134797334-noutbuk-macbook-apple-air-13-inch-silver</url>
@@ -46757,6 +47131,17 @@
 <vendorCode>90NR0KW8-M00DU0</vendorCode>
 <description>Ноутбук ASUS 90NR0KW8-M00DU0: Ноутбук линейки Asus ROG Strix G16. Процессор AMD Ryzen 9 8940HX. Оперативной памяти 16 ГБ. Накопитель SSD на 512 ГБ. Экран 16 дюймов, 2560×1600, матрица IPS, 300 Гц. Видеокарта дискретная: NVIDIA GeForce RTX 5060. Предустановлена Windows 11 Home.. Цена с НДС, безналичный расчёт для организаций.</description>
 </offer>
+<offer id="ISCB6F767C35" available="true">
+<url>https://b2b.isoft-shop.kz/noutbuki/tproduct/341483612614-noutbuk-14-inch-macbook-pro-with-proled</url>
+<price>1903000</price>
+<currencyId>KZT</currencyId>
+<categoryId>293087419414</categoryId>
+<picture>https://static.tildacdn.com/tila6161-3034-4539-a162-646438353438/ISCB6F767C35_1.png</picture>
+<name>Ноутбук 14-inch MacBook Pro with PROLED XDR дисплей: Apple M5 чип 15 A3468, core CPU and 16-core GPU, 24GB, 24GB, 1TB SSD - SPACE BLACK</name>
+<vendor>APPLE</vendor>
+<vendorCode>ISCB6F767C35</vendorCode>
+<description>Количество ядер процессора 15 · Ёмкость 1 ТБ · Оперативная память 24 ГБ · Процессор APPLE M5 PRO · Линейка процессора Apple M</description>
+</offer>
 <offer id="ISCCA0ECD3C3" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/179669782274-noutbuk-lenovo-thinkbook-16-g8-ial-21sk0</url>
 <price>795000</price>
@@ -47077,6 +47462,17 @@
 <vendorCode>ISE7A28F65D6</vendorCode>
 <description>Гарантия 3 года · Тип памяти DDR4 · Диагональ 15,6″ · Оперативная память 16 ГБ · Операционная система Windows 11 Pro · Процессор Intel Core i7-1365U · Ёмкость 512 ГБ · Камера IR · Линейка процессора Core i7 · Тип накопителя SSD</description>
 </offer>
+<offer id="ISE84924878A" available="true">
+<url>https://b2b.isoft-shop.kz/noutbuki/tproduct/405532962384-noutbuk-asus-p3406cma-ly0186xc5-32016g51</url>
+<price>693000</price>
+<currencyId>KZT</currencyId>
+<categoryId>293087419414</categoryId>
+<picture>https://static.tildacdn.com/tila6233-6637-4932-b730-633138393538/ISE84924878A_1.jpg</picture>
+<name>Ноутбук ASUS P3406CMA-LY0186X/C5 320/16G/512 PCIe/14.0 WUXGA 1920X1080 AG 300nt/W11P/WiFi 6/1080p FHD IR/1yw/BL KBD 90NX0B22-M00720</name>
+<vendor>ASUS</vendor>
+<vendorCode>ISE84924878A</vendorCode>
+<description>Wi-Fi Wi-Fi 6 · Диагональ 14″ · Камера IR + FHD · Оперативная память 16 ГБ · Операционная система Windows 11 Pro · Подсветка клавиатуры есть · Процессор C5 320 · Разрешение 1920×1080 · Линейка процессора Core 5 · Семья ОС Windows 11</description>
+</offer>
 <offer id="ISE8EEFF4FF6" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/100944919204-noutbuk-13-inch-macbook-air-apple-m5-a34</url>
 <price>1057000</price>
@@ -47236,6 +47632,17 @@
 <vendor>Acer</vendor>
 <vendorCode>NH.QXNER.001</vendorCode>
 <description>Ноутбук Acer NH.QXNER.001: Ноутбук линейки Acer Nitro. Процессор AMD Ryzen AI 7 350. Оперативной памяти 16 ГБ DDR5. Накопитель SSD на 1 ТБ. Экран 16 дюймов, матрица IPS, 180 Гц. Видеокарта дискретная: NVIDIA GeForce RTX 5070. Операционной системы в комплекте нет.. Цена с НДС, безналичный расчёт для организаций.</description>
+</offer>
+<offer id="ISF481736E11" available="true">
+<url>https://b2b.isoft-shop.kz/noutbuki/tproduct/363826356734-noutbuk-16-inch-macbook-pro-with-proled</url>
+<price>3149000</price>
+<currencyId>KZT</currencyId>
+<categoryId>293087419414</categoryId>
+<picture>https://static.tildacdn.com/tila6535-3631-4661-a535-363039393561/IS8E735AB423_1.png</picture>
+<name>Ноутбук 16-inch MacBook Pro with PROLED XDR дисплей: Apple M5 Max чип 18 A3376, core CPU and 32-core GPU, 36GB, 36GB, 2TB SSD - SILVER</name>
+<vendor>APPLE</vendor>
+<vendorCode>ISF481736E11</vendorCode>
+<description>Количество ядер процессора 18 · Ёмкость 2 ТБ · Процессор Apple M5 Max · Линейка процессора Apple M</description>
 </offer>
 <offer id="ISF57EC19CBE" available="true">
 <url>https://b2b.isoft-shop.kz/noutbuki/tproduct/675861696534-16-inch-noutbuk-hp-probook-4-g1a-a23q5ea</url>
@@ -51403,6 +51810,17 @@
 <vendorCode>ISC05F7FD323</vendorCode>
 <description>Форм-фактор 140 мм · Уровень шума 34,3 дБА · Интерфейс 4-pin · Скорость вращения 500–2000 об/мин · Тип устройства Вентилятор для корпуса · Воздушный поток 62,23 CFM · Количество вентиляторов 1 · Цвет Чёрный · Гарантия 1 год</description>
 </offer>
+<offer id="ISC11D9B9F03" available="true">
+<url>https://b2b.isoft-shop.kz/ohlazhdenie/tproduct/881103361304-ohlazhdenie-kuler-dlya-protsessora-deepc</url>
+<price>18000</price>
+<currencyId>KZT</currencyId>
+<categoryId>831063569394</categoryId>
+<picture>https://static.tildacdn.com/tila3134-3433-4061-b139-333535323561/ISC11D9B9F03_1.jpg</picture>
+<name>Охлаждение Кулер для процессора Deepcool AG620 G2 R-AG620-BKNPMG2-G</name>
+<vendor>Deepcool</vendor>
+<vendorCode>ISC11D9B9F03</vendorCode>
+<description>Тип устройства Кулер для процессора</description>
+</offer>
 <offer id="ISC2672A6EE2" available="true">
 <url>https://b2b.isoft-shop.kz/ohlazhdenie/tproduct/979651803564-ohlazhdenie-ventilyator-dlya-kompyuterno</url>
 <price>3300</price>
@@ -52854,6 +53272,17 @@
 <vendorCode>IS638AADEBF2</vendorCode>
 <description>Цвет серый · Длина кабеля 2 м · Экранирование UTP</description>
 </offer>
+<offer id="IS63927E37F6" available="true">
+<url>https://b2b.isoft-shop.kz/patch-kordy/tproduct/111963971414-patch-kord-ship-cat5e-ftp-lszh-rj-45-15</url>
+<price>1000</price>
+<currencyId>KZT</currencyId>
+<categoryId>177508312494</categoryId>
+<picture>https://static.tildacdn.com/tila3439-3937-4035-a232-323537303235/IS7AA159EAAA_1.jpg</picture>
+<name>Патч-корд SHIP Cat.5e FTP LSZH RJ-45 1.5 м S4025RD0150-P</name>
+<vendor>Ship</vendor>
+<vendorCode>IS63927E37F6</vendorCode>
+<description>Длина кабеля 15 м · Категория кабеля 5e · Оболочка кабеля LSZH · Цвет красный · Экранирование FTP</description>
+</offer>
 <offer id="IS65D3198F64" available="true">
 <url>https://b2b.isoft-shop.kz/patch-kordy/tproduct/760819364414-patch-kord-ship-cat6-utp-lszh-rj-45-75-m</url>
 <price>4200</price>
@@ -53316,6 +53745,17 @@
 <vendorCode>ISB31AB600EC</vendorCode>
 <description>Категория кабеля Cat5e · Оболочка кабеля LSZH · Экранирование FTP · Длина кабеля 1 м · Цвет чёрный</description>
 </offer>
+<offer id="ISB31ADCC493" available="true">
+<url>https://b2b.isoft-shop.kz/patch-kordy/tproduct/569696308904-patch-kord-ship-cat6-ftp-lszh-rj-45-1-m</url>
+<price>1100</price>
+<currencyId>KZT</currencyId>
+<categoryId>177508312494</categoryId>
+<picture>https://static.tildacdn.com/tila3366-3434-4265-b566-333938363961/IS86B60AE8DF_1.jpg</picture>
+<name>Патч-корд SHIP Cat.6 FTP LSZH RJ-45 1 м S7025BK0100-P</name>
+<vendor>Ship</vendor>
+<vendorCode>ISB31ADCC493</vendorCode>
+<description>Цвет чёрный · Длина кабеля 1 м · Категория кабеля 6 · Оболочка кабеля LSZH · Экранирование FTP</description>
+</offer>
 <offer id="ISBC6FAF68D4" available="true">
 <url>https://b2b.isoft-shop.kz/patch-kordy/tproduct/566379875184-patch-kord-ship-cat5e-utp-lszh-rj-45-75</url>
 <price>3900</price>
@@ -53701,7 +54141,7 @@
 <name>Патч-корд SHIP Cat.6 UTP LSZH RJ-45 5 м S6025BK0500-P</name>
 <vendor>Ship</vendor>
 <vendorCode>ISECBE757FB9</vendorCode>
-<description>Цвет чёрный · Длина кабеля 5 м · Категория кабеля 6 · Оболочка кабеля LSZH · Экранирование UTP</description>
+<description>Длина кабеля 5 м · Категория кабеля 6 · Оболочка кабеля LSZH · Цвет чёрный · Экранирование UTP</description>
 </offer>
 <offer id="ISEE3C90E543" available="true">
 <url>https://b2b.isoft-shop.kz/patch-kordy/tproduct/810023649304-patch-kord-ship-cat5e-utp-lszh-rj-45-3-m</url>
@@ -54268,6 +54708,17 @@
 <vendorCode>ISAEC5262345</vendorCode>
 <description>Тип устройства Принтер · Цветность цветной · Формат A4 · Скорость печати 25 стр/мин · Интерфейсы USB 2.0, Ethernet, Wi-Fi · Технология печати лазерный</description>
 </offer>
+<offer id="ISBDC05D3DE2" available="true">
+<url>https://b2b.isoft-shop.kz/printery/tproduct/700854935294-tsvetnoi-printer-xerox-c320dni-c320vdni</url>
+<price>354000</price>
+<currencyId>KZT</currencyId>
+<categoryId>883275389424</categoryId>
+<picture>https://static.tildacdn.com/tila3131-3838-4362-b531-663534336361/ISBDC05D3DE2_1.jpg</picture>
+<name>Цветной принтер Xerox C320DNI C320V_DNI</name>
+<vendor>Xerox</vendor>
+<vendorCode>ISBDC05D3DE2</vendorCode>
+<description>Цветной принтер Xerox C320DNI C320V_DNI (Xerox)</description>
+</offer>
 <offer id="ISC0DD272FB0" available="true">
 <url>https://b2b.isoft-shop.kz/printery/tproduct/216757033374-printer-lazernii-monohromnii-hp-laserjet</url>
 <price>80000</price>
@@ -54300,6 +54751,17 @@
 <vendor>HP</vendor>
 <vendorCode>ISC97C2A5DA6</vendorCode>
 <description>Тип устройства Принтер · Формат A4 · Интерфейсы USB</description>
+</offer>
+<offer id="ISD7B9964528" available="true">
+<url>https://b2b.isoft-shop.kz/printery/tproduct/169798524264-printer-hp-laserjet-pro-4003n-a4-40-ppm</url>
+<price>166000</price>
+<currencyId>KZT</currencyId>
+<categoryId>883275389424</categoryId>
+<picture>https://static.tildacdn.com/tila3437-3665-4431-b832-613465343832/ISD7B9964528_1.jpg</picture>
+<name>Принтер HP LaserJet Pro 4003n (A4), 40 ppm, 256MB, 1.2 MHz, tray 100+250 pages, USB+Etherneti, Duty - 80K pages 2Z611A</name>
+<vendor>HP</vendor>
+<vendorCode>ISD7B9964528</vendorCode>
+<description>Принтер HP LaserJet Pro 4003n (A4), 40 ppm, 256MB, 1.2 MHz, tray 100+250 pages, USB+Etherneti, Duty - 80K pages 2Z611A (HP)</description>
 </offer>
 <offer id="ISE49C8A2AFD" available="true">
 <url>https://b2b.isoft-shop.kz/printery/tproduct/177947654354-tsvetnoi-printer-xerox-versalink-c7000dn</url>
@@ -58595,6 +59057,17 @@
 <vendorCode>IS3FB3DB7C82</vendorCode>
 <description>Тип устройства Коммутатор · Портов 24 · Скорость 10/100/1000 Мбит/с · Слотов SFP 4 · Уровень L3 · Управление Управляемый · Класс по числу портов 23–40 портов</description>
 </offer>
+<offer id="IS405BF0AE38" available="true">
+<url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/726762098724-kommutator-huawei-s620-24t16x8y2cz</url>
+<price>948000</price>
+<currencyId>KZT</currencyId>
+<categoryId>737078043964</categoryId>
+<picture>https://static.tildacdn.com/tila3430-6531-4532-b430-316364396334/IS405BF0AE38_1.jpg</picture>
+<name>Коммутатор Huawei S620-24T16X8Y2CZ</name>
+<vendor>HUAWEI eKit</vendor>
+<vendorCode>IS405BF0AE38</vendorCode>
+<description>Коммутатор Huawei S620-24T16X8Y2CZ (HUAWEI eKit)</description>
+</offer>
 <offer id="IS406260B9FA" available="true">
 <url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/767294481984-kommutator-d-link-dgs-1018pb1a</url>
 <price>131000</price>
@@ -60195,6 +60668,17 @@
 <vendorCode>IS89252ED17A</vendorCode>
 <description>Тип устройства Коммутатор · Портов 8 · Скорость 10/100 Мбит/с · PoE Есть · Бюджет PoE 66 Вт · Класс по числу портов До 10 портов</description>
 </offer>
+<offer id="IS899A500B5F" available="true">
+<url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/999872127934-kommutator-huawei-s310-48p4x-m</url>
+<price>626000</price>
+<currencyId>KZT</currencyId>
+<categoryId>737078043964</categoryId>
+<picture>https://static.tildacdn.com/tila6338-6133-4865-b662-333066376564/IS899A500B5F_1.jpg</picture>
+<name>Коммутатор Huawei S310-48P4X-M</name>
+<vendor>HUAWEI eKit</vendor>
+<vendorCode>IS899A500B5F</vendorCode>
+<description>Коммутатор Huawei S310-48P4X-M (HUAWEI eKit)</description>
+</offer>
 <offer id="IS8A2A5443ED" available="true">
 <url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/696172582724-kommutator-hikvision-ds-3t0506hp-ehs</url>
 <price>44000</price>
@@ -60637,6 +61121,17 @@
 <vendor>MikroTik</vendor>
 <vendorCode>IS9F5D1055F0</vendorCode>
 <description>Тип устройства Коммутатор · Портов 16 · Скорость 10/100 Мбит/с · Класс по числу портов 11–22 порта · Слотов SFP 2</description>
+</offer>
+<offer id="ISA000587B2C" available="true">
+<url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/159043423424-kommutator-huawei-s530-48s4xe</url>
+<price>679000</price>
+<currencyId>KZT</currencyId>
+<categoryId>737078043964</categoryId>
+<picture>https://static.tildacdn.com/tila3136-3639-4163-a261-633361393365/ISA000587B2C_1.jpg</picture>
+<name>Коммутатор Huawei S530-48S4XE</name>
+<vendor>HUAWEI eKit</vendor>
+<vendorCode>ISA000587B2C</vendorCode>
+<description>Коммутатор Huawei S530-48S4XE (HUAWEI eKit)</description>
 </offer>
 <offer id="ISA1162CE44E" available="true">
 <url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/330987037314-kommutator-h3c-ls-1600v2-26p-gl</url>
@@ -62576,6 +63071,17 @@
 <vendor>Dahua</vendor>
 <vendorCode>ISFE4051F1E3</vendorCode>
 <description>Портов 8 · Управление Управляемый · Уровень L2</description>
+</offer>
+<offer id="ISFEADB35509" available="true">
+<url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/548821961054-kommutator-mikrotik-crs317-1g-16srm</url>
+<price>275000</price>
+<currencyId>KZT</currencyId>
+<categoryId>737078043964</categoryId>
+<picture>https://static.tildacdn.com/tila3333-6238-4332-b739-616161643239/ISFEADB35509_1.jpg</picture>
+<name>Коммутатор MikroTik CRS317-1G-16S+RM</name>
+<vendor>MikroTik</vendor>
+<vendorCode>ISFEADB35509</vendorCode>
+<description>Коммутатор MikroTik CRS317-1G-16S+RM (MikroTik)</description>
 </offer>
 <offer id="ISFF4DF3980B" available="true">
 <url>https://b2b.isoft-shop.kz/setevoe-oborudovanie/tproduct/386181727574-kommutator-ruijie-rg-s2952g-e-v3</url>
@@ -64684,6 +65190,17 @@
 <vendorCode>IS009F7D2386</vendorCode>
 <description>Форм-фактор 2U</description>
 </offer>
+<offer id="IS041DDB06A3" available="true">
+<url>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/828152886574-sistema-hraneniya-dannih-server-synology</url>
+<price>2902000</price>
+<currencyId>KZT</currencyId>
+<categoryId>168824029674</categoryId>
+<picture>https://static.tildacdn.com/tila6365-6634-4461-a563-396361323963/IS041DDB06A3_1.jpg</picture>
+<name>Система хранения данных (сервер) Synology RS2825RP+</name>
+<vendor>Synology</vendor>
+<vendorCode>IS041DDB06A3</vendorCode>
+<description>Система хранения данных (сервер) Synology RS2825RP+ (Synology)</description>
+</offer>
 <offer id="IS1069B559BB" available="true">
 <url>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/911811441644-sistema-hraneniya-materinskaya-plata-ada</url>
 <price>174000</price>
@@ -64800,6 +65317,17 @@
 <vendor>HUAWEI eKit</vendor>
 <vendorCode>IS3F3E1D2722</vendorCode>
 <description>Интерфейс SAS · Отсеков 25 · Форм-фактор 2U</description>
+</offer>
+<offer id="IS408BAA07B0" available="true">
+<url>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/673680250074-sistema-hraneniya-dannih-server-synology</url>
+<price>3933000</price>
+<currencyId>KZT</currencyId>
+<categoryId>168824029674</categoryId>
+<picture>https://static.tildacdn.com/tila3065-3233-4137-b065-386433663637/IS408BAA07B0_1.jpg</picture>
+<name>Система хранения данных (сервер) Synology RS1626xs+</name>
+<vendor>Synology</vendor>
+<vendorCode>IS408BAA07B0</vendorCode>
+<description>Система хранения данных (сервер) Synology RS1626xs+ (Synology)</description>
 </offer>
 <offer id="IS448D5403E4" available="true">
 <url>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/694748564694-sistema-hraneniya-western-digital-hdd-na</url>
@@ -64968,6 +65496,17 @@
 <vendorCode>IS7E1E12EE49</vendorCode>
 <description>Тип устройства NAS · Отсеков 12 · Оперативная память 16 ГБ</description>
 </offer>
+<offer id="IS91C62D3F78" available="true">
+<url>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/454545101884-sistema-hraneniya-huawei-oceanstor-5120</url>
+<price>3472000</price>
+<currencyId>KZT</currencyId>
+<categoryId>168824029674</categoryId>
+<picture>https://static.tildacdn.com/tila3965-3766-4631-a332-336336633431/IS91C62D3F78_1.png</picture>
+<name>Система хранения HUAWEI OceanStor 5120-S-L-64G-AC (2U, 12*3.5 SAS, Dual Controllers, 64GB Cache, 8*1GE, 4*10GE SFP+, LIC-5120V6-BP) 02356FRU</name>
+<vendor>Huawei</vendor>
+<vendorCode>IS91C62D3F78</vendorCode>
+<description>Интерфейс SAS · Кэш-память 64 ГБ · Отсеков 12 · Форм-фактор 2U</description>
+</offer>
 <offer id="ISB244519F70" available="true">
 <url>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/369790137954-sistema-hraneniya-dannih-server-synology</url>
 <price>219000</price>
@@ -64990,6 +65529,17 @@
 <vendor>SilverStone</vendor>
 <vendorCode>ISBA41526551</vendorCode>
 <description>Отсеков 5</description>
+</offer>
+<offer id="ISCE7483E05F" available="true">
+<url>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/465059808964-sistema-hraneniya-dannih-server-synology</url>
+<price>448000</price>
+<currencyId>KZT</currencyId>
+<categoryId>168824029674</categoryId>
+<picture>https://static.tildacdn.com/tila3733-3162-4238-b166-636431386261/ISCE7483E05F_1.jpg</picture>
+<name>Система хранения данных (сервер) Synology DS620slim</name>
+<vendor>Synology</vendor>
+<vendorCode>ISCE7483E05F</vendorCode>
+<description>Система хранения данных (сервер) Synology DS620slim (Synology)</description>
 </offer>
 <offer id="ISD142FD8DDD" available="true">
 <url>https://b2b.isoft-shop.kz/servery-i-shd/tproduct/695056726664-sistema-hraneniya-dannih-lenovo-7y75-thi</url>
